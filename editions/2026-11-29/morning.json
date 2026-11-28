@@ -1,0 +1,1275 @@
+{
+ "schema_version": 2,
+ "edition_id": "2026-11-29-morning",
+ "date": "2026-11-29",
+ "slot": "morning",
+ "generated_at": "2026-11-29T07:37:02.612963+09:00",
+ "market_open": false,
+ "baseline": {
+  "date": "2026-11-29",
+  "price_type": "open"
+ },
+ "sources": [
+  {
+   "source_id": "SRC-EDINET-LIST",
+   "url": "https://api.edinet-fsa.go.jp/api/v2/documents.json?date=2026-11-29&type=2",
+   "publisher": "金融庁",
+   "publisher_type": "company_disclosure",
+   "title": "EDINET 書類一覧（2026年11月29日）",
+   "published_at": "2026-11-29",
+   "fetched_at": "2026-11-29T07:32:01+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "e4f96213daf758eb0c62b2c24254a738c326731cf27d696d893739ce3b375313",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/）をもとに本サイト作成",
+   "published_date_only": true,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/"
+  },
+  {
+   "source_id": "SRC-EDINET-LIST-PREV",
+   "url": "https://api.edinet-fsa.go.jp/api/v2/documents.json?date=2026-11-27&type=2",
+   "publisher": "金融庁",
+   "publisher_type": "company_disclosure",
+   "title": "EDINET 書類一覧（2026年11月27日）",
+   "published_at": "2026-11-27",
+   "fetched_at": "2026-11-29T07:32:07+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "639f0f7f2c37fa64dc9b91d16d91f0020a71c59e7f97ec05438898baf5682d52",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/）をもとに本サイト作成",
+   "published_date_only": true,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/"
+  },
+  {
+   "source_id": "SRC-001",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZKL8?type=1",
+   "publisher": "株式会社みずほフィナンシャルグループ",
+   "publisher_type": "company_disclosure",
+   "title": "半期報告書－第25期(2026/04/01－2027/03/31)（株式会社みずほフィナンシャルグループ）",
+   "published_at": "2026-11-27T13:22:00+09:00",
+   "fetched_at": "2026-11-29T07:33:16+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "875d9f32580aec84974fcf82ea8fb7b978192ff3a39fe26194191577c48c1aa8",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKL8）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKL8）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKL8"
+  },
+  {
+   "source_id": "SRC-002",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZK83?type=1",
+   "publisher": "株式会社三井住友フィナンシャルグループ",
+   "publisher_type": "company_disclosure",
+   "title": "半期報告書－第25期(2026/04/01－2027/03/31)（株式会社三井住友フィナンシャルグループ）",
+   "published_at": "2026-11-27T15:37:00+09:00",
+   "fetched_at": "2026-11-29T07:33:24+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "c53fbb50e37e193419b4c37fb26d0ee6bd802567f2e74972665a442677f9f603",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZK83）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZK83）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZK83"
+  },
+  {
+   "source_id": "SRC-003",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZK9T?type=1",
+   "publisher": "株式会社ふくおかフィナンシャルグループ",
+   "publisher_type": "company_disclosure",
+   "title": "半期報告書－第20期(2026/04/01－2027/03/31)（株式会社ふくおかフィナンシャルグループ）",
+   "published_at": "2026-11-27T15:39:00+09:00",
+   "fetched_at": "2026-11-29T07:33:31+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "35599e2439469bab1a02600bae2cf349034b50f069d79e5588ba3f0f024df2aa",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZK9T）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZK9T）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZK9T"
+  },
+  {
+   "source_id": "SRC-007",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZKFJ?type=1",
+   "publisher": "株式会社技術承継機構",
+   "publisher_type": "company_disclosure",
+   "title": "臨時報告書（株式会社技術承継機構）",
+   "published_at": "2026-11-27T16:01:00+09:00",
+   "fetched_at": "2026-11-29T07:33:55+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "a56cac994319beb4b0f5b8802aaa7fee7429221c6b07c527583bf73fefaca072",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKFJ）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKFJ）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKFJ"
+  },
+  {
+   "source_id": "SRC-008",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZKH5?type=1",
+   "publisher": "東洋紡株式会社",
+   "publisher_type": "company_disclosure",
+   "title": "発行登録追補書類（株券､社債券等）（東洋紡株式会社）",
+   "published_at": "2026-11-27T10:16:00+09:00",
+   "fetched_at": "2026-11-29T07:34:01+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "66a312d9a22d567fff478df424dff6a3a4463babac88ee679f1c083ef5bfcda5",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKH5）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKH5）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKH5"
+  }
+ ],
+ "sections": [
+  {
+   "section_id": "big",
+   "title": "大きな出来事",
+   "articles": [
+    {
+     "article_id": "ART-2026-11-29-001",
+     "event_id": "EVT-2026-11-29-001",
+     "headline": "みずほフィナンシャルグループの半期報告書：資金利益は前年同期より1,186億円増えて7,712億円、中間純利益は8,964億円（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-001-01",
+       "text": "みずほフィナンシャルグループは11月27日に半期報告書を提出し、4月から9月までの資金利益が前年同期より1,186億円増えて7,712億円になったと書いた。増えた理由には、貸出金の利息や有価証券の利息・配当金の増加を挙げている。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 1186,
+         "unit": "億円",
+         "label": "資金利益の前年同期からの増加額"
+        },
+        {
+         "value": 7712,
+         "unit": "億円",
+         "label": "資金利益（2026年4月〜9月）"
+        }
+       ],
+       "source_ref": "SRC-001",
+       "excerpt": "資金利益は、貸出金利息や有価証券利息配当金の増加等により、前中間連結会計期間比1,186億円増加し、7,712億円となりました。",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKL8）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKL8）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-02",
+       "text": "資金利益は、貸出などで受け取る利息から、預金などに払う利息を差し引いたもので、銀行の本業のもうけにあたる。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-03",
+       "text": "手数料などの役務取引等利益は、預金や貸出の業務に関わる手数料の増加などで904億円増え、5,578億円になった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 904,
+         "unit": "億円",
+         "label": "役務取引等利益の前年同期からの増加額"
+        },
+        {
+         "value": 5578,
+         "unit": "億円",
+         "label": "役務取引等利益（2026年4月〜9月）"
+        }
+       ],
+       "source_ref": "SRC-001",
+       "excerpt": "役務取引等利益は、預金・貸出業務関連手数料の増加等により、前中間連結会計期間比904億円増加し、5,578億円となりました。",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKL8）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKL8）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-04",
+       "text": "持っている株の売却などによる株式等関係損益は、政策保有株式の売却益の増加などで745億円増え、2,050億円の利益になった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 745,
+         "unit": "億円",
+         "label": "株式等関係損益の前年同期からの増加額"
+        },
+        {
+         "value": 2050,
+         "unit": "億円",
+         "label": "株式等関係損益（2026年4月〜9月）"
+        }
+       ],
+       "source_ref": "SRC-001",
+       "excerpt": "株式等関係損益は、政策保有株式売却益の増加等により、前中間連結会計期間比745億円増加し、2,050億円の利益となりました。",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKL8）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKL8）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-07",
+       "text": "政策保有株式は、取引関係の維持など、投資以外の目的で持つ株のことである。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-05",
+       "text": "親会社株主に帰属する中間純利益は、前年同期より2,065億円増えて8,964億円になった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 2065,
+         "unit": "億円",
+         "label": "中間純利益の前年同期からの増加額"
+        },
+        {
+         "value": 8964,
+         "unit": "億円",
+         "label": "親会社株主に帰属する中間純利益（2026年4月〜9月）"
+        }
+       ],
+       "source_ref": "SRC-001",
+       "excerpt": "親会社株主に帰属する中間純利益は、前中間連結会計期間比2,065億円増加し、8,964億円となりました。",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKL8）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKL8）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-06",
+       "text": "1株あたりの中間配当は、当初の予想の75円から25円増やして100円にした。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 75,
+         "unit": "円",
+         "label": "中間配当の当初予想（1株あたり）"
+        },
+        {
+         "value": 25,
+         "unit": "円",
+         "label": "中間配当の増額分（1株あたり）"
+        },
+        {
+         "value": 100,
+         "unit": "円",
+         "label": "中間配当（1株あたり）"
+        }
+       ],
+       "source_ref": "SRC-001",
+       "excerpt": "当初予想の75円00銭から25円00銭増額し、100円00銭としました。",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKL8）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKL8）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-11-29-001-1",
+       "text": "政策金利の引き上げが続けば、大手銀行の資金利益は下半期も前年を上回る可能性がある。",
+       "falsifier": "大手銀行グループの2026年度の通期決算で、資金利益が前年度を下回れば、この見方は成り立たない。",
+       "check_metric": "大手銀行グループの2026年度通期の有価証券報告書にある資金利益",
+       "check_by": "2027-06-30"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    },
+    {
+     "article_id": "ART-2026-11-29-002",
+     "event_id": "EVT-2026-11-29-002",
+     "headline": "三井住友フィナンシャルグループの半期報告書：大企業向けの部門の連結業務純益は1,348億円増えて6,211億円（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-002-01",
+       "text": "三井住友フィナンシャルグループも11月27日に半期報告書を提出した。報告書は、日本銀行が6月と9月の金融政策決定会合で政策金利を引き上げ、短期の市場金利が9月末にかけて1.2％台で動いたと説明している。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 1.2,
+         "unit": "%",
+         "label": "短期市場金利の水準（2026年9月末にかけて）"
+        }
+       ],
+       "source_ref": "SRC-002",
+       "excerpt": "日本銀行が、2026年６月と９月の金融政策決定会合で政策金利を引き上げたことから、短期市場金利は期末にかけて1.2％台で推移しました。",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZK83）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZK83）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-02",
+       "text": "大企業などを受け持つ部門では、貸出金の残高と預金の残高が積み上がって預貸金の収益が増え、連結業務純益が前年同期より1,348億円増えて6,211億円になった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 1348,
+         "unit": "億円",
+         "label": "大企業などの部門の連結業務純益の増加額"
+        },
+        {
+         "value": 6211,
+         "unit": "億円",
+         "label": "大企業などの部門の連結業務純益（2026年4月〜9月）"
+        }
+       ],
+       "source_ref": "SRC-002",
+       "excerpt": "大企業を中心に貸出金残高が堅調に推移したことに加え、預金残高の着実な積み上がりにより預貸金収益が増加し、連結業務純益は前中間連結会計期間比1,348億円増益の6,211億円",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZK83）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZK83）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-03",
+       "text": "個人向けの部門では、預金の積み上げと、資産運用や決済などの事業の好調で、連結業務純益が975億円増えて2,755億円になった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 975,
+         "unit": "億円",
+         "label": "個人向け部門の連結業務純益の増加額"
+        },
+        {
+         "value": 2755,
+         "unit": "億円",
+         "label": "個人向け部門の連結業務純益（2026年4月〜9月）"
+        }
+       ],
+       "source_ref": "SRC-002",
+       "excerpt": "「Ｏｌｉｖｅ」を軸に預金残高を積み上げたことに加え、資産運用ビジネスや決済・コンシューマーファイナンスビジネスが好調に推移したことから、連結業務純益は前中間連結会計期間比975億円増益の2,755億円",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZK83）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZK83）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-04",
+       "text": "与信関係費用は、貸したお金が返ってこないおそれに備えて積む費用などのことである。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-05",
+       "text": "与信関係費用は、前の年度に三井住友銀行で計上した大口の戻入益がなくなったことなどで、434億円増えて1,335億円になった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 434,
+         "unit": "億円",
+         "label": "与信関係費用の前年同期からの増加額"
+        },
+        {
+         "value": 1335,
+         "unit": "億円",
+         "label": "与信関係費用（2026年4月〜9月）"
+        }
+       ],
+       "source_ref": "SRC-002",
+       "excerpt": "与信関係費用は、前年度に株式会社三井住友銀行において計上した大口の戻入益の剥落等により、同434億円増加の1,335億円となりました。",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZK83）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZK83）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-06",
+       "text": "その結果、経常利益は前年同期より1,175億円増えた。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 1175,
+         "unit": "億円",
+         "label": "経常利益の前年同期からの増加額"
+        }
+       ],
+       "source_ref": "SRC-002",
+       "excerpt": "経常利益は同1,175億円増益の",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZK83）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZK83）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-11-29-002-1",
+       "text": "大企業向けの貸出が伸びている背景には、設備投資や企業の買収に使うお金の需要があり、銀行業の預貸金の収益を下支えしている可能性がある。",
+       "falsifier": "国内銀行の貸出残高の伸びが、今後の数か月で前年比マイナスに転じれば、この見方は成り立たない。",
+       "check_metric": "日本銀行「貸出・預金動向」の銀行貸出残高の前年比",
+       "check_by": "2027-03-31"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    }
+   ]
+  },
+  {
+   "section_id": "change",
+   "title": "新しい変化",
+   "articles": []
+  },
+  {
+   "section_id": "ripple",
+   "title": "波及を追う",
+   "articles": [
+    {
+     "article_id": "ART-2026-11-29-003",
+     "event_id": "EVT-2026-11-29-003",
+     "headline": "波及を追う：地方の銀行グループの半期──ふくおかフィナンシャルグループ、貸出金は政府向けの減少などで7,109億円減る（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-003-01",
+       "text": "福岡県などで銀行を営むふくおかフィナンシャルグループの半期報告書は、日本銀行が6月と9月に、無担保コールレート（銀行どうしが1日だけお金を貸し借りする金利）の誘導目標を1.0％程度、1.25％程度へ引き上げたと説明している。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 1.0,
+         "unit": "%",
+         "label": "誘導目標（6月の引き上げ後）"
+        },
+        {
+         "value": 1.25,
+         "unit": "%",
+         "label": "誘導目標（9月の引き上げ後）"
+        }
+       ],
+       "source_ref": "SRC-003",
+       "excerpt": "無担保コールレート（オーバーナイト物）の誘導目標をそれぞれ1.0％程度、1.25％程度へ引き上げ",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZK9T）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZK9T）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-003-02",
+       "text": "同グループの貸出金は、一般の法人と個人向けは堅調だったが、政府向けの貸出金の減少などで、前の年度末より7,109億円減った。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 7109,
+         "unit": "億円",
+         "label": "貸出金の前年度末からの減少額"
+        }
+       ],
+       "source_ref": "SRC-003",
+       "excerpt": "一般法人及び個人向け貸出金は堅調に推移しましたが、政府向け貸出金の減少等により、前年度末比7,109億円減少し",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZK9T）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZK9T）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-003-03",
+       "text": "譲渡性預金を含む預金等は、前の年度末より2,274億円減った。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 2274,
+         "unit": "億円",
+         "label": "預金等の前年度末からの減少額"
+        }
+       ],
+       "source_ref": "SRC-003",
+       "excerpt": "預金等(譲渡性預金を含む)は、前年度末比2,274億円減少し",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZK9T）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZK9T）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-003-04",
+       "text": "報告書は、日経平均株価が9月末に66,753円だったとも書いている。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 66753,
+         "unit": "円",
+         "label": "日経平均株価（2026年9月末）"
+        }
+       ],
+       "source_ref": "SRC-003",
+       "excerpt": "日経平均株価は、ＡＩ・半導体関連需要への期待等から上昇し、６月に史上最高値を更新後、期待感の調整等による変動を伴いながら推移し、９月末には66,753円となりました。",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZK9T）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZK9T）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-003-05",
+       "text": "譲渡性預金は、他の人に譲り渡すことができる預金で、企業などが大きなお金を短い期間預けるときに使われる。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-11-29-003-1",
+       "text": "政策金利の引き上げで、地方銀行は預金に払う利息も増え、貸出の利息が増える効果の一部が打ち消される可能性がある。",
+       "falsifier": "地方銀行の2026年度通期決算で、資金利益の増加額が預金利息の増加額を大きく上回り続ければ、打ち消しの影響は小さいことになる。",
+       "check_metric": "地方銀行各行の2026年度通期決算の資金利益と預金利息",
+       "check_by": "2027-06-30"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    },
+    {
+     "article_id": "ART-2026-11-29-004",
+     "event_id": "EVT-2026-11-29-004",
+     "headline": "波及を追う：東洋紡、無担保社債を6,500百万円発行へ：利率は年2.574％、古い社債の償還に充てる（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-004-01",
+       "text": "東洋紡は11月27日に、社債を発行するための書類（発行登録追補書類）を提出した。発行価額の総額は6,500百万円。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 6500,
+         "unit": "百万円",
+         "label": "社債の発行価額の総額"
+        }
+       ],
+       "source_ref": "SRC-008",
+       "excerpt": "発行価額の総額（円） 金6,500百万円",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKH5）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKH5）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-004-02",
+       "text": "利率は年2.574％。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 2.574,
+         "unit": "%",
+         "label": "社債の利率（年）"
+        }
+       ],
+       "source_ref": "SRC-008",
+       "excerpt": "利率（％） 年2.574％",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKH5）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKH5）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-004-03",
+       "text": "元金は2030年12月3日に全額を償還する。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 2030,
+         "unit": "年",
+         "label": "日付（償還する年）"
+        }
+       ],
+       "source_ref": "SRC-008",
+       "excerpt": "本社債の元金は、2030年12月３日にその総額を償還する。",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKH5）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKH5）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-004-04",
+       "text": "手取りの概算額6,464百万円は、全額を12月11日に償還する予定の第42回無担保社債（10,000百万円）の償還資金の一部に充てる予定。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 6464,
+         "unit": "百万円",
+         "label": "差引手取概算額"
+        },
+        {
+         "value": 10000,
+         "unit": "百万円",
+         "label": "償還予定の社債の額"
+        }
+       ],
+       "source_ref": "SRC-008",
+       "excerpt": "上記差引手取概算額6,464百万円は、全額を2026年12月11日に償還予定の第42回無担保社債（10,000百万円）の償還資金の一部に充当する予定であります。",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKH5）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKH5）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-004-05",
+       "text": "社債は、会社が投資家からお金を借りるために出す債券で、決めた日に元金を返し、それまで決めた利率で利息を払う。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-11-29-004-1",
+       "text": "金利の上昇が続けば、満期を迎えた社債を新しい社債で借り換える会社では、利息の支払いが増える可能性がある。",
+       "falsifier": "今後発行される事業会社の社債の利率が、償還される社債の利率と同じくらいにとどまれば、この見方は成り立たない。",
+       "check_metric": "日本証券業協会「公社債発行額・償還額」と各社の社債の利率",
+       "check_by": "2027-03-31"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    }
+   ]
+  },
+  {
+   "section_id": "deep",
+   "title": "深掘り",
+   "articles": [
+    {
+     "article_id": "ART-2026-11-29-005",
+     "event_id": "EVT-2026-11-29-005",
+     "headline": "深掘り：会社を買い取って技術を残す──技術承継機構、農業用の粉砕機やポンプを作るカルイを子会社に（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-005-01",
+       "text": "技術承継機構は、連結子会社を通じて山形市のカルイの全株式を取得することを11月27日に決め、臨時報告書を提出した。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 27,
+         "unit": "日",
+         "label": "日付（決定日）"
+        }
+       ],
+       "source_ref": "SRC-007",
+       "excerpt": "当社は、以下の連結子会社が子会社を取得することを2026年11月27日付で決定いたしました。",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKFJ）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKFJ）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-02",
+       "text": "臨時報告書は、子会社の取得など、投資家の判断に関わる出来事が起きたときに会社が出す法定の書類である。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-03",
+       "text": "カルイの純資産の額は1,291百万円（2026年4月30日現在）。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 1291,
+         "unit": "百万円",
+         "label": "カルイの純資産の額"
+        }
+       ],
+       "source_ref": "SRC-007",
+       "excerpt": "純資産の額 1,291百万円",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKFJ）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKFJ）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-04",
+       "text": "総資産の額は1,776百万円（同）。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 1776,
+         "unit": "百万円",
+         "label": "カルイの総資産の額"
+        }
+       ],
+       "source_ref": "SRC-007",
+       "excerpt": "総資産の額 1,776百万円",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKFJ）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKFJ）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-05",
+       "text": "売上高は、2024年4月期から2026年4月期にかけて1,060百万円、1,025百万円、950百万円と推移した。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 1060,
+         "unit": "百万円",
+         "label": "カルイの売上高（2024年4月期）"
+        },
+        {
+         "value": 1025,
+         "unit": "百万円",
+         "label": "カルイの売上高（2025年4月期）"
+        },
+        {
+         "value": 950,
+         "unit": "百万円",
+         "label": "カルイの売上高（2026年4月期）"
+        }
+       ],
+       "source_ref": "SRC-007",
+       "excerpt": "売上高 1,060百万円 1,025百万円 950百万円",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKFJ）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKFJ）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-06",
+       "text": "当期純利益は同じ3期で140百万円、118百万円、137百万円だった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 140,
+         "unit": "百万円",
+         "label": "カルイの当期純利益（2024年4月期）"
+        },
+        {
+         "value": 118,
+         "unit": "百万円",
+         "label": "カルイの当期純利益（2025年4月期）"
+        },
+        {
+         "value": 137,
+         "unit": "百万円",
+         "label": "カルイの当期純利益（2026年4月期）"
+        }
+       ],
+       "source_ref": "SRC-007",
+       "excerpt": "当期純利益 140百万円 118百万円 137百万円",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKFJ）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKFJ）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-07",
+       "text": "取得後、技術承継機構の議決権の割合は100％になる。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 100,
+         "unit": "%",
+         "label": "取得後の議決権の割合"
+        }
+       ],
+       "source_ref": "SRC-007",
+       "excerpt": "異動後 100％",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKFJ）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKFJ）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-08",
+       "text": "カルイの資本金の額が技術承継機構の資本金の額の100分の10以上にあたるため、特定子会社にあたるという。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 100,
+         "unit": "分の",
+         "label": "基準の分母"
+        },
+        {
+         "value": 10,
+         "unit": "以上",
+         "label": "基準の分子"
+        }
+       ],
+       "source_ref": "SRC-007",
+       "excerpt": "カルイの資本金の額は当社の資本金の額の100分の10以上に相当することから、特定子会社に該当いたします。",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKFJ）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKFJ）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-09",
+       "text": "特定子会社は、資本金の大きさなどの基準を超える子会社のことで、新たに加わったり外れたりすると臨時報告書を出す決まりになっている。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-11-29-005-1",
+       "text": "後継者のいない中小の製造業の会社を、上場会社が買い取って事業を続ける動きが、機械や部品の業種で広がる可能性がある。",
+       "falsifier": "中小企業の事業承継を目的とするM&Aの件数が前年を下回れば、この見方は成り立たない。",
+       "check_metric": "中小企業庁「中小企業白書」の事業承継に関わるM&Aの件数",
+       "check_by": "2027-07-31"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    }
+   ]
+  }
+ ],
+ "baseline_late": false,
+ "verification": {
+  "script_version": "2.0.0",
+  "run_at": "2026-11-29T07:37:02.612963+09:00",
+  "first_run": {
+   "run_at": "2026-11-29T07:37:02.612963+09:00",
+   "baseline_late": false,
+   "market_open_reported": null,
+   "source_policy_overwritten": 7,
+   "generated_at_reported": null,
+   "generated_at_parsed": false,
+   "generated_at_drift_minutes": null,
+   "hypotheses_generated_at_reported": null,
+   "hypotheses_generated_at_parsed": false,
+   "hypotheses_generated_at_drift_minutes": null
+  },
+  "lines_total": 32,
+  "passed": 25,
+  "unverified": 0,
+  "reported_unverified": 0,
+  "explainer": 7,
+  "recommendation_stop_hits": 0,
+  "recommendation_stop_removed": 0,
+  "recommendation_warn_hits": 0,
+  "recommendation_warnings": [],
+  "stale_source_hits": 0,
+  "stale_source_hits_by_kind": {
+   "timed": 0,
+   "date_only": 0
+  },
+  "unknown_published_at_hits": 0,
+  "stale_check_skipped": 0,
+  "inference_dropped": 0,
+  "inference_company_name_removed": {
+   "count": 0,
+   "removed": []
+  },
+  "inference_company_name_check_skipped": false,
+  "hypothesis_violations": 0,
+  "unverified_reasons": {},
+  "ticker_crosscheck": "applied",
+  "edinet_doclist_partial": [],
+  "edinet_published_at_overwritten": 7,
+  "edinet_other_url_hits": 0,
+  "edinet_doc_files": {
+   "SRC-001": {
+    "files": [
+     "XBRL/PublicDoc/0101010_honbun_jpcrp040300-ssr-001_E03615-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0102010_honbun_jpcrp040300-ssr-001_E03615-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0104010_honbun_jpcrp040300-ssr-001_E03615-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0105000_honbun_jpcrp040300-ssr-001_E03615-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0105010_honbun_jpcrp040300-ssr-001_E03615-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0105020_honbun_jpcrp040300-ssr-001_E03615-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0105025_honbun_jpcrp040300-ssr-001_E03615-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0105040_honbun_jpcrp040300-ssr-001_E03615-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0105050_honbun_jpcrp040300-ssr-001_E03615-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0105100_honbun_jpcrp040300-ssr-001_E03615-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0105110_honbun_jpcrp040300-ssr-001_E03615-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0105120_honbun_jpcrp040300-ssr-001_E03615-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0105310_honbun_jpcrp040300-ssr-001_E03615-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0105320_honbun_jpcrp040300-ssr-001_E03615-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0105330_honbun_jpcrp040300-ssr-001_E03615-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0105400_honbun_jpcrp040300-ssr-001_E03615-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0105410_honbun_jpcrp040300-ssr-001_E03615-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0201010_honbun_jpcrp040300-ssr-001_E03615-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp040300-ssr-001_E03615-000_2026-09-30_01_2026-11-27_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-002": {
+    "files": [
+     "XBRL/PublicDoc/0101010_honbun_jpcrp040300-ssr-001_E03614-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0102010_honbun_jpcrp040300-ssr-001_E03614-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0104010_honbun_jpcrp040300-ssr-001_E03614-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0105000_honbun_jpcrp040300-ssr-001_E03614-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0105010_honbun_jpcrp040300-ssr-001_E03614-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0105020_honbun_jpcrp040300-ssr-001_E03614-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0105025_honbun_jpcrp040300-ssr-001_E03614-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0105040_honbun_jpcrp040300-ssr-001_E03614-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0105050_honbun_jpcrp040300-ssr-001_E03614-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0105100_honbun_jpcrp040300-ssr-001_E03614-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0105110_honbun_jpcrp040300-ssr-001_E03614-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0105310_honbun_jpcrp040300-ssr-001_E03614-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0105320_honbun_jpcrp040300-ssr-001_E03614-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0105330_honbun_jpcrp040300-ssr-001_E03614-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0105400_honbun_jpcrp040300-ssr-001_E03614-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0105410_honbun_jpcrp040300-ssr-001_E03614-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0201010_honbun_jpcrp040300-ssr-001_E03614-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp040300-ssr-001_E03614-000_2026-09-30_01_2026-11-27_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-003": {
+    "files": [
+     "XBRL/PublicDoc/0101010_honbun_jpcrp040300-ssr-001_E03624-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0102010_honbun_jpcrp040300-ssr-001_E03624-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0104010_honbun_jpcrp040300-ssr-001_E03624-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0105000_honbun_jpcrp040300-ssr-001_E03624-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0105010_honbun_jpcrp040300-ssr-001_E03624-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0105020_honbun_jpcrp040300-ssr-001_E03624-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0105040_honbun_jpcrp040300-ssr-001_E03624-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0105050_honbun_jpcrp040300-ssr-001_E03624-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0105100_honbun_jpcrp040300-ssr-001_E03624-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0105310_honbun_jpcrp040300-ssr-001_E03624-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0105320_honbun_jpcrp040300-ssr-001_E03624-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0105330_honbun_jpcrp040300-ssr-001_E03624-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0105400_honbun_jpcrp040300-ssr-001_E03624-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0201010_honbun_jpcrp040300-ssr-001_E03624-000_2026-09-30_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp040300-ssr-001_E03624-000_2026-09-30_01_2026-11-27_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-007": {
+    "files": [
+     "XBRL/PublicDoc/0101010_honbun_jpcrp050300-esr-001_E40269-000_2026-11-27_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp050300-esr-001_E40269-000_2026-11-27_01_2026-11-27_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-008": {
+    "files": [
+     "XBRL/PublicDoc/0101010_honbun_jpcrp120000-rep-001_E00525-000_2026-11-27_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp120000-rep-001_E00525-000_2026-11-27_01_2026-11-27_ixbrl.htm"
+    ],
+    "fallback": false
+   }
+  },
+  "edinet_view_url_count": 7,
+  "attribution_overwritten": 32,
+  "attribution_generation_skipped": 0,
+  "baseline_late": false,
+  "slot_expected": "morning",
+  "slot_mismatch": false,
+  "source_usage_invalid_hits": 0,
+  "source_policy_applied": true,
+  "source_policy_overwritten": 7,
+  "source_policy_unlisted_domains": [],
+  "market_open_source": "calendar",
+  "market_open_overwritten": true,
+  "market_open_reported": null,
+  "codelist_unavailable": false,
+  "baseline_date_check_skipped": 0,
+  "evidence_filer_name_overridden": 0,
+  "evidence_doc_type_overridden": 0,
+  "impact_kind_overridden": 0,
+  "impact_kind_source_counts": {},
+  "impact_kind_undetermined_by_doc_type": {},
+  "edinet_url_unparsed": 0,
+  "edinet_doclist_unavailable": false,
+  "horizon_overridden": 0,
+  "deadline_uncomputable": 0,
+  "horizon_recount_mismatch": 0,
+  "horizon_recount_skipped": 0,
+  "tob_side_subject_code_missing": 0,
+  "check11_removed": [],
+  "name_match_stage": {
+   "raw": 0,
+   "nfkc": 0,
+   "match_name": 0
+  },
+  "check11_longer_name_check_skipped": 0,
+  "check37_removed": [],
+  "check37_line_ids_trimmed": [],
+  "primary_line_ids_trimmed": [],
+  "corrections_removed": 0,
+  "deprecated_keys_removed": {
+   "direction": 0,
+   "evidence_excerpt": 0,
+   "falsifier": 0
+  },
+  "field_type_invalid_removed": [],
+  "industry_pick_field_type_invalid_removed": [],
+  "published_date_not_found": {
+   "count": 0,
+   "source_ids": [],
+   "reasons": {},
+   "dropped_line_ids": []
+  },
+  "published_timed_date_not_found": {
+   "count": 0,
+   "source_ids": [],
+   "reasons": {},
+   "dropped_line_ids": []
+  },
+  "published_at_unverified_hits": 0,
+  "published_at_unverified_sources": [],
+  "sources_published_at_null": {
+   "count": 0,
+   "source_ids": []
+  },
+  "number_coverage": {
+   "text_number_tokens": 71,
+   "numbers_declared": 41,
+   "gap": 30,
+   "by_mark": {
+    "source_number_match": {
+     "text_number_tokens": 71,
+     "numbers_declared": 41
+    },
+    "explainer": {
+     "text_number_tokens": 0,
+     "numbers_declared": 0
+    }
+   }
+  },
+  "rerun_detected": false,
+  "date_only_number_lines": {
+   "count": 2,
+   "line_ids": [
+    "L-004-03",
+    "L-005-01"
+   ]
+  },
+  "self_declared_unverified": {
+   "count": 0,
+   "line_ids": []
+  },
+  "banned_word_hits": [],
+  "speculative_word_counts": {
+   "relation_text": {
+    "恩恵": 0,
+    "見込まれる": 0,
+    "意識される": 0,
+    "なりやすい": 0
+   },
+   "impact_reason": {
+    "恩恵": 0,
+    "見込まれる": 0,
+    "意識される": 0,
+    "なりやすい": 0
+   }
+  },
+  "change_verified_lines_by_section": {
+   "big": 10,
+   "change": 0,
+   "ripple": 8,
+   "deep": 7
+  },
+  "recent_headlines_failed": false,
+  "published_date_only_sources": {
+   "count": 2,
+   "source_ids": [
+    "SRC-EDINET-LIST",
+    "SRC-EDINET-LIST-PREV"
+   ]
+  },
+  "empty_title_or_url_refs": {
+   "count": 0,
+   "line_ids": []
+  },
+  "reported_without_source": {
+   "count": 0,
+   "line_ids": []
+  },
+  "excerpt_spans_lines": {
+   "count": 0,
+   "line_ids": []
+  },
+  "excerpt_line_check_skipped": {
+   "count": 0,
+   "source_ids": []
+  },
+  "excerpt_check_log": {
+   "status": "ok",
+   "problems": {
+    "unreadable_lines": 0,
+    "other_edition_lines": 0
+   },
+   "run_count": 2,
+   "first_run_at": "2026-11-29T07:36:49.467900+09:00",
+   "last_run_at": "2026-11-29T07:36:59.519495+09:00",
+   "edited_after_last_check": false,
+   "removed_line_ids": [
+    "L-001-03b"
+   ],
+   "added_line_ids": [
+    "L-001-07"
+   ],
+   "changed_marks": [],
+   "numbers_removed": [],
+   "last_counts": {
+    "ok": 25,
+    "spans_lines": 0,
+    "excerpt_not_found": 0,
+    "number_missing": 0,
+    "skipped": 0,
+    "body_check_failed": 0,
+    "reported_source_not_snippet": 0
+   },
+   "last_exit_code": 0
+  },
+  "upper_trading_between": [],
+  "unregistered_numbers": {
+   "lines_with_unregistered": 3,
+   "total_unregistered": 3,
+   "excluded_date_time_tokens": 30,
+   "lines": [
+    {
+     "line_id": "L-001-06",
+     "values": [
+      "1"
+     ]
+    },
+    {
+     "line_id": "L-004-04",
+     "values": [
+      "42"
+     ]
+    },
+    {
+     "line_id": "L-005-06",
+     "values": [
+      "3"
+     ]
+    }
+   ]
+  },
+  "short_excerpts": {
+   "threshold": 3,
+   "count": 2,
+   "zero_letter_count": 0,
+   "lines": [
+    {
+     "line_id": "L-004-02",
+     "letters": 3
+    },
+    {
+     "line_id": "L-005-07",
+     "letters": 3
+    }
+   ]
+  },
+  "reported_name_in_snippet": [],
+  "relation_text_role_mismatch": [],
+  "industry_picks_not_shown": [],
+  "industries_shown_status": "market_closed",
+  "source_body_check": {
+   "machine_saved": {
+    "count": 0,
+    "source_ids": []
+   },
+   "not_machine_saved": {
+    "count": 0,
+    "source_ids": []
+   },
+   "reconvert_mismatch": {
+    "count": 0,
+    "source_ids": [],
+    "details": []
+   },
+   "reconvert_skipped": {
+    "count": 0,
+    "source_ids": []
+   }
+  },
+  "source_body_downgraded": {
+   "count": 0,
+   "line_ids": [],
+   "by_reason": {}
+  },
+  "reported_source_not_snippet": {
+   "count": 0,
+   "line_ids": []
+  },
+  "reported_relation_text_mismatch": {
+   "count": 0,
+   "hypothesis_ids": []
+  },
+  "recent_editions_index_unavailable": false,
+  "recent_editions_unreadable": [],
+  "cross_edition_duplicates": {
+   "count": 0,
+   "duplicates": []
+  },
+  "followup_counts": {
+   "followup": 0,
+   "not_followup": 5
+  },
+  "followup_without_new_source": {
+   "count": 0,
+   "article_ids": []
+  },
+  "url_normalized_matches": {
+   "count": 0,
+   "matches": []
+  },
+  "followup_headline_mismatch": {
+   "count": 0,
+   "articles": []
+  },
+  "industry_picks_discarded": 0,
+  "legacy_substring_rule_dropped": {
+   "count": 0,
+   "names": []
+  },
+  "generic_name_dropped": {
+   "count": 0,
+   "names": []
+  }
+ }
+}
