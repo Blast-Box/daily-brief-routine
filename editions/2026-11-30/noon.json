@@ -1,0 +1,1645 @@
+{
+ "schema_version": 2,
+ "edition_id": "2026-11-30-noon",
+ "date": "2026-11-30",
+ "slot": "noon",
+ "generated_at": "2026-11-30T13:15:17.005608+09:00",
+ "market_open": true,
+ "baseline": {
+  "date": "2026-11-30",
+  "price_type": "observed"
+ },
+ "sources": [
+  {
+   "source_id": "SRC-EDINET-LIST",
+   "url": "https://api.edinet-fsa.go.jp/api/v2/documents.json?date=2026-11-30&type=2",
+   "publisher": "金融庁",
+   "publisher_type": "company_disclosure",
+   "title": "EDINET 書類一覧（2026年11月30日）",
+   "published_at": "2026-11-30",
+   "fetched_at": "2026-11-30T13:08:12+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "b2964c153eb9aa31d8f6d50702ec0bc3fd599192e71864b8af1d2a4a24b9c3c7",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/）をもとに本サイト作成",
+   "published_date_only": true,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/"
+  },
+  {
+   "source_id": "SRC-EDINET-LIST-PREV",
+   "url": "https://api.edinet-fsa.go.jp/api/v2/documents.json?date=2026-11-27&type=2",
+   "publisher": "金融庁",
+   "publisher_type": "company_disclosure",
+   "title": "EDINET 書類一覧（2026年11月27日）",
+   "published_at": "2026-11-27",
+   "fetched_at": "2026-11-30T13:08:18+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "99d91a02013f946f85525dc6b6bfab4ac93243dc4c9dbbe465b141db4edb9392",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/）をもとに本サイト作成",
+   "published_date_only": true,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/"
+  },
+  {
+   "source_id": "SRC-003",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZK2O?type=1",
+   "publisher": "シキボウ株式会社",
+   "publisher_type": "company_disclosure",
+   "title": "臨時報告書（シキボウ株式会社）",
+   "published_at": "2026-11-30T09:10:00+09:00",
+   "fetched_at": "2026-11-30T13:08:52+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "cbe61265fb2e4411688464ab7487a4a605bcb0bbe9429601220019d7e6d2982f",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZK2O）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZK2O）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZK2O"
+  },
+  {
+   "source_id": "SRC-004",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZK9X?type=1",
+   "publisher": "株式会社トーセ",
+   "publisher_type": "company_disclosure",
+   "title": "臨時報告書（株式会社トーセ）",
+   "published_at": "2026-11-30T09:31:00+09:00",
+   "fetched_at": "2026-11-30T13:08:57+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "105279f6bacd3baabf2e3458304bbead0206d8a501419bb871cd0baf685a6b9c",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZK9X）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZK9X）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZK9X"
+  },
+  {
+   "source_id": "SRC-005",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZKUH?type=1",
+   "publisher": "ミクロン精密株式会社",
+   "publisher_type": "company_disclosure",
+   "title": "臨時報告書（ミクロン精密株式会社）",
+   "published_at": "2026-11-30T12:05:00+09:00",
+   "fetched_at": "2026-11-30T13:09:03+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "962a07c546ac0324266b4e89f69a2261a1bceb19585da4772221e1f0507f26d5",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKUH）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKUH）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKUH"
+  },
+  {
+   "source_id": "SRC-007",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZKTG?type=1",
+   "publisher": "オープングループ株式会社",
+   "publisher_type": "company_disclosure",
+   "title": "臨時報告書（オープングループ株式会社）",
+   "published_at": "2026-11-30T10:46:00+09:00",
+   "fetched_at": "2026-11-30T13:09:14+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "0be0c2404b31d76ff10239485cf028274266057c4494fc45c142ecb151d343dd",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKTG）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKTG）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKTG"
+  },
+  {
+   "source_id": "SRC-008",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZKUN?type=1",
+   "publisher": "株式会社ヒト・コミュニケーションズ・ホールディングス",
+   "publisher_type": "company_disclosure",
+   "title": "臨時報告書（株式会社ヒト・コミュニケーションズ・ホールディングス）",
+   "published_at": "2026-11-30T12:36:00+09:00",
+   "fetched_at": "2026-11-30T13:09:20+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "0ff5c40d9a4fbf8897a0e7a1742ed3f67f79ca7abeddd7038506996fd787924b",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKUN）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKUN）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKUN"
+  },
+  {
+   "source_id": "SRC-010",
+   "url": "https://www.boj.or.jp/statistics/set/kess/release/2026/kess2610.pdf",
+   "publisher": "日本銀行",
+   "publisher_type": "central_bank",
+   "title": "決済動向（２０２６年１０月）",
+   "published_at": "2026-11-30",
+   "fetched_at": "2026-11-30T13:09:55+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "9747e747b373a1c457d0f0a66de67d41ee0df0acc8bb84fb1cc399e2b3ebb25c",
+   "usage": "quotable",
+   "attribution": "出典：日本銀行「決済動向（２０２６年１０月）」（https://www.boj.or.jp/statistics/set/kess/release/2026/kess2610.pdf）",
+   "processing_note": "日本銀行「決済動向（２０２６年１０月）」（https://www.boj.or.jp/statistics/set/kess/release/2026/kess2610.pdf）をもとに本サイト作成",
+   "published_date_only": true,
+   "view_url": null
+  },
+  {
+   "source_id": "SRC-011",
+   "url": "https://www.boj.or.jp/about/press/koen_2026/data/ko261130a1.pdf",
+   "publisher": "日本銀行",
+   "publisher_type": "central_bank",
+   "title": "最近の金融経済情勢と金融政策運営 ── 名古屋での経済界代表者との懇談における挨拶",
+   "published_at": "2026-11-30",
+   "fetched_at": "2026-11-30T13:10:03+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "83129901290d27d887f50c79e8ec6ad8b135ecc430dddf2cf5af9d38a366ab43",
+   "usage": "quotable",
+   "attribution": "出典：日本銀行「最近の金融経済情勢と金融政策運営 ── 名古屋での経済界代表者との懇談における挨拶」（https://www.boj.or.jp/about/press/koen_2026/data/ko261130a1.pdf）",
+   "processing_note": "日本銀行「最近の金融経済情勢と金融政策運営 ── 名古屋での経済界代表者との懇談における挨拶」（https://www.boj.or.jp/about/press/koen_2026/data/ko261130a1.pdf）をもとに本サイト作成",
+   "published_date_only": true,
+   "view_url": null
+  },
+  {
+   "source_id": "SRC-012",
+   "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261130.htm",
+   "publisher": "財務省",
+   "publisher_type": "government_statistics",
+   "title": "2年利付国債（第491回）の入札結果（令和8年11月30日入札）",
+   "published_at": "2026-11-30",
+   "fetched_at": "2026-11-30T13:11:12+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "36e1e82b51aa37965020b6746784a49b738bbde2032fb017efcd5d6abc7272a1",
+   "usage": "quotable",
+   "attribution": "出典：財務省「2年利付国債（第491回）の入札結果（令和8年11月30日入札）」（https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261130.htm）",
+   "processing_note": "財務省「2年利付国債（第491回）の入札結果（令和8年11月30日入札）」（https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261130.htm）をもとに本サイト作成",
+   "published_date_only": true,
+   "view_url": null
+  }
+ ],
+ "sections": [
+  {
+   "section_id": "big",
+   "title": "大きな出来事",
+   "articles": [
+    {
+     "article_id": "ART-2026-11-30-001",
+     "event_id": "EVT-2026-11-30-001",
+     "headline": "日本銀行の総裁が名古屋で挨拶：政策金利は1.25％程度、消費者物価は年度末にかけて3％を超える可能性も（日本銀行）",
+     "lines": [
+      {
+       "line_id": "L-001-01",
+       "text": "日本銀行の総裁は11月30日、名古屋での経済界の代表者との懇談で挨拶し、現在の政策金利は1.25％程度だと述べた。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 1.25,
+         "unit": "%",
+         "label": "政策金利（程度）"
+        }
+       ],
+       "source_ref": "SRC-011",
+       "excerpt": "現在の政策金利は、1.25％程度となっています",
+       "attribution": "出典：日本銀行「最近の金融経済情勢と金融政策運営 ── 名古屋での経済界代表者との懇談における挨拶」（https://www.boj.or.jp/about/press/koen_2026/data/ko261130a1.pdf）",
+       "processing_note": "日本銀行「最近の金融経済情勢と金融政策運営 ── 名古屋での経済界代表者との懇談における挨拶」（https://www.boj.or.jp/about/press/koen_2026/data/ko261130a1.pdf）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-02",
+       "text": "政策金利は、銀行どうしがごく短い期間お金を貸し借りするときの金利の目安で、これが上がると預金や貸出の金利にも広がりやすい。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-03",
+       "text": "挨拶では、日本銀行が2024年3月に、10年以上に及んだ大規模な金融緩和の枠組みを見直したことにも触れた。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 10,
+         "unit": "年",
+         "label": "大規模な金融緩和が続いた期間（以上）"
+        }
+       ],
+       "source_ref": "SRC-011",
+       "excerpt": "2024 年３月に、10 年以上に及んだ大規模な金融緩和の枠組みを見直し",
+       "attribution": "出典：日本銀行「最近の金融経済情勢と金融政策運営 ── 名古屋での経済界代表者との懇談における挨拶」（https://www.boj.or.jp/about/press/koen_2026/data/ko261130a1.pdf）",
+       "processing_note": "日本銀行「最近の金融経済情勢と金融政策運営 ── 名古屋での経済界代表者との懇談における挨拶」（https://www.boj.or.jp/about/press/koen_2026/data/ko261130a1.pdf）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-04",
+       "text": "国内企業物価（企業どうしの取引の値段）については、前年比で7％程度の高い伸びが続いていると説明した。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 7,
+         "unit": "%",
+         "label": "国内企業物価の前年比（程度）"
+        }
+       ],
+       "source_ref": "SRC-011",
+       "excerpt": "前年比で７％程度の高い伸びが続いています",
+       "attribution": "出典：日本銀行「最近の金融経済情勢と金融政策運営 ── 名古屋での経済界代表者との懇談における挨拶」（https://www.boj.or.jp/about/press/koen_2026/data/ko261130a1.pdf）",
+       "processing_note": "日本銀行「最近の金融経済情勢と金融政策運営 ── 名古屋での経済界代表者との懇談における挨拶」（https://www.boj.or.jp/about/press/koen_2026/data/ko261130a1.pdf）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-05",
+       "text": "生鮮食品を除いた消費者物価の前年比は、2％台前半までプラス幅が広がっていると述べた。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 2,
+         "unit": "%",
+         "label": "生鮮食品を除く消費者物価の前年比（2％台前半）"
+        }
+       ],
+       "source_ref": "SRC-011",
+       "excerpt": "生鮮食品を除いた消費者物価の前年比は、２％台前半まで",
+       "attribution": "出典：日本銀行「最近の金融経済情勢と金融政策運営 ── 名古屋での経済界代表者との懇談における挨拶」（https://www.boj.or.jp/about/press/koen_2026/data/ko261130a1.pdf）",
+       "processing_note": "日本銀行「最近の金融経済情勢と金融政策運営 ── 名古屋での経済界代表者との懇談における挨拶」（https://www.boj.or.jp/about/press/koen_2026/data/ko261130a1.pdf）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-06",
+       "text": "日本銀行は、今年度を通した消費者物価の伸び率を、政策委員の見通しの中央値で2.5％と予想している。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 2.5,
+         "unit": "%",
+         "label": "今年度の消費者物価の伸び率の見通し（政策委員の中央値）"
+        }
+       ],
+       "source_ref": "SRC-011",
+       "excerpt": "名の政策委員の中央値で 2.5％と予想していますが",
+       "attribution": "出典：日本銀行「最近の金融経済情勢と金融政策運営 ── 名古屋での経済界代表者との懇談における挨拶」（https://www.boj.or.jp/about/press/koen_2026/data/ko261130a1.pdf）",
+       "processing_note": "日本銀行「最近の金融経済情勢と金融政策運営 ── 名古屋での経済界代表者との懇談における挨拶」（https://www.boj.or.jp/about/press/koen_2026/data/ko261130a1.pdf）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-07",
+       "text": "総裁は、単月の数字では、年度末にかけて消費者物価の伸びが3％を超える可能性もあると述べた。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 3,
+         "unit": "%",
+         "label": "年度末にかけての消費者物価の単月の伸び率"
+        }
+       ],
+       "source_ref": "SRC-011",
+       "excerpt": "度末にかけて３％を超える可能性もあると考えています",
+       "attribution": "出典：日本銀行「最近の金融経済情勢と金融政策運営 ── 名古屋での経済界代表者との懇談における挨拶」（https://www.boj.or.jp/about/press/koen_2026/data/ko261130a1.pdf）",
+       "processing_note": "日本銀行「最近の金融経済情勢と金融政策運営 ── 名古屋での経済界代表者との懇談における挨拶」（https://www.boj.or.jp/about/press/koen_2026/data/ko261130a1.pdf）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-08",
+       "text": "基調的な物価上昇率は、天候の影響や政府の補助などの一時的な要因を取り除いて見た、物価の基本的な動きのことである。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-11-30-001-1",
+       "text": "政策金利の引き上げが続けば、銀行業では貸出の利ざやが広がる一方、借入れの多い業種では利息の負担が増える可能性がある。",
+       "falsifier": "次回以降の金融政策決定会合で政策金利が1.25％程度に据え置かれ続ければ、この見方は当面成り立たない。",
+       "check_metric": "日本銀行 金融政策決定会合の公表文に書かれた政策金利",
+       "check_by": "2027-01-31"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    }
+   ]
+  },
+  {
+   "section_id": "change",
+   "title": "新しい変化",
+   "articles": [
+    {
+     "article_id": "ART-2026-11-30-002",
+     "event_id": "EVT-2026-11-30-002",
+     "headline": "2年国債の入札、平均の利回りは1.820％：応募額は7兆3,855億円（財務省）",
+     "lines": [
+      {
+       "line_id": "L-002-01",
+       "text": "財務省は11月30日、2年利付国債（第491回）の入札を行い、結果を公表した。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 2,
+         "unit": "年",
+         "label": "国債の年限"
+        },
+        {
+         "value": 491,
+         "unit": "回",
+         "label": "国債の回号"
+        }
+       ],
+       "source_ref": "SRC-012",
+       "excerpt": "2年利付国債（第491回）の入札結果（令和8年11月30日入札）",
+       "attribution": "出典：財務省「2年利付国債（第491回）の入札結果（令和8年11月30日入札）」（https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261130.htm）",
+       "processing_note": "財務省「2年利付国債（第491回）の入札結果（令和8年11月30日入札）」（https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261130.htm）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-02",
+       "text": "値段を競う入札（価格競争入札）の応募額は7兆3,855億円だった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 7,
+         "unit": "兆円",
+         "label": "応募額の兆の部分"
+        },
+        {
+         "value": 3855,
+         "unit": "億円",
+         "label": "応募額の億の部分"
+        }
+       ],
+       "source_ref": "SRC-012",
+       "excerpt": "(1)応募額 7兆3,855億円",
+       "attribution": "出典：財務省「2年利付国債（第491回）の入札結果（令和8年11月30日入札）」（https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261130.htm）",
+       "processing_note": "財務省「2年利付国債（第491回）の入札結果（令和8年11月30日入札）」（https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261130.htm）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-03",
+       "text": "実際に発行を決めた額（募入決定額）は2兆1,236億円だった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 2,
+         "unit": "兆円",
+         "label": "募入決定額の兆の部分"
+        },
+        {
+         "value": 1236,
+         "unit": "億円",
+         "label": "募入決定額の億の部分"
+        }
+       ],
+       "source_ref": "SRC-012",
+       "excerpt": "(2)募入決定額 2兆1,236億円",
+       "attribution": "出典：財務省「2年利付国債（第491回）の入札結果（令和8年11月30日入札）」（https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261130.htm）",
+       "processing_note": "財務省「2年利付国債（第491回）の入札結果（令和8年11月30日入札）」（https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261130.htm）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-04",
+       "text": "落札された値段の平均に当たる利回り（募入平均利回り）は1.820％だった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 1.82,
+         "unit": "%",
+         "label": "募入平均利回り"
+        }
+       ],
+       "source_ref": "SRC-012",
+       "excerpt": "（募入平均利回り） （1.820％）",
+       "attribution": "出典：財務省「2年利付国債（第491回）の入札結果（令和8年11月30日入札）」（https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261130.htm）",
+       "processing_note": "財務省「2年利付国債（第491回）の入札結果（令和8年11月30日入札）」（https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261130.htm）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-05",
+       "text": "落札された中で最も高い利回り（募入最高利回り）は1.831％だった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 1.831,
+         "unit": "%",
+         "label": "募入最高利回り"
+        }
+       ],
+       "source_ref": "SRC-012",
+       "excerpt": "（募入最高利回り） （1.831％）",
+       "attribution": "出典：財務省「2年利付国債（第491回）の入札結果（令和8年11月30日入札）」（https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261130.htm）",
+       "processing_note": "財務省「2年利付国債（第491回）の入札結果（令和8年11月30日入札）」（https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261130.htm）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-06",
+       "text": "国債の利回りは、国にお金を貸したときに受け取れる利息の割合の目安で、期間の短い国債ほど政策金利の先行きの見方の影響を受けやすい。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-11-30-002-1",
+       "text": "期間の短い国債の利回りが高い水準で続けば、銀行が企業に貸すときの短い期間の金利にも反映されていく可能性がある。",
+       "falsifier": "次回の2年利付国債の入札で平均利回りが1.820％を大きく下回れば、この見方は弱まる。",
+       "check_metric": "財務省 2年利付国債の入札結果の募入平均利回り",
+       "check_by": "2026-12-31"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    },
+    {
+     "article_id": "ART-2026-11-30-003",
+     "event_id": "EVT-2026-11-30-003",
+     "headline": "デビットカードの決済、7〜9月は429百万件で前年より18.8％増える：IC型の電子マネーは9月に10.9％減（日本銀行の決済動向）",
+     "lines": [
+      {
+       "line_id": "L-003-01",
+       "text": "日本銀行が11月30日に公表した「決済動向」によると、2026年7〜9月のデビットカードの決済件数は429百万件で、前年より18.8％増えた。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 429,
+         "unit": "百万件",
+         "label": "デビットカードの決済件数"
+        },
+        {
+         "value": 18.8,
+         "unit": "%",
+         "label": "デビットカードの決済件数の前年比"
+        }
+       ],
+       "source_ref": "SRC-010",
+       "excerpt": "7-9 429 ( +18.8 ) 16,612 ( +18.5 )",
+       "attribution": "出典：日本銀行「決済動向（２０２６年１０月）」（https://www.boj.or.jp/statistics/set/kess/release/2026/kess2610.pdf）",
+       "processing_note": "日本銀行「決済動向（２０２６年１０月）」（https://www.boj.or.jp/statistics/set/kess/release/2026/kess2610.pdf）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-003-02",
+       "text": "同じ期間のデビットカードの決済金額は16,612億円で、前年より18.5％増えた。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 16612,
+         "unit": "億円",
+         "label": "デビットカードの決済金額"
+        },
+        {
+         "value": 18.5,
+         "unit": "%",
+         "label": "デビットカードの決済金額の前年比"
+        }
+       ],
+       "source_ref": "SRC-010",
+       "excerpt": "7-9 429 ( +18.8 ) 16,612 ( +18.5 )",
+       "attribution": "出典：日本銀行「決済動向（２０２６年１０月）」（https://www.boj.or.jp/statistics/set/kess/release/2026/kess2610.pdf）",
+       "processing_note": "日本銀行「決済動向（２０２６年１０月）」（https://www.boj.or.jp/statistics/set/kess/release/2026/kess2610.pdf）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-003-03",
+       "text": "デビットカードの1件あたりの決済金額は3,870円だった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 3870,
+         "unit": "円",
+         "label": "デビットカードの1件あたり決済金額"
+        }
+       ],
+       "source_ref": "SRC-010",
+       "excerpt": "7-9 429 ( +18.8 ) 16,612 ( +18.5 ) 3,870",
+       "attribution": "出典：日本銀行「決済動向（２０２６年１０月）」（https://www.boj.or.jp/statistics/set/kess/release/2026/kess2610.pdf）",
+       "processing_note": "日本銀行「決済動向（２０２６年１０月）」（https://www.boj.or.jp/statistics/set/kess/release/2026/kess2610.pdf）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-003-04",
+       "text": "一方、日本銀行が調べている前払い式のIC型の電子マネーは、9月の決済件数が435百万件で、前年より10.9％減った。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 435,
+         "unit": "百万件",
+         "label": "電子マネーの決済件数"
+        },
+        {
+         "value": -10.9,
+         "unit": "%",
+         "label": "電子マネーの決済件数の前年比"
+        }
+       ],
+       "source_ref": "SRC-010",
+       "excerpt": "9 435 ( -10.9 ) 4,401 ( -8.8 )",
+       "attribution": "出典：日本銀行「決済動向（２０２６年１０月）」（https://www.boj.or.jp/statistics/set/kess/release/2026/kess2610.pdf）",
+       "processing_note": "日本銀行「決済動向（２０２６年１０月）」（https://www.boj.or.jp/statistics/set/kess/release/2026/kess2610.pdf）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-003-05",
+       "text": "9月の電子マネーの決済金額は4,401億円で、前年より8.8％減った。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 4401,
+         "unit": "億円",
+         "label": "電子マネーの決済金額"
+        },
+        {
+         "value": -8.8,
+         "unit": "%",
+         "label": "電子マネーの決済金額の前年比"
+        }
+       ],
+       "source_ref": "SRC-010",
+       "excerpt": "9 435 ( -10.9 ) 4,401 ( -8.8 )",
+       "attribution": "出典：日本銀行「決済動向（２０２６年１０月）」（https://www.boj.or.jp/statistics/set/kess/release/2026/kess2610.pdf）",
+       "processing_note": "日本銀行「決済動向（２０２６年１０月）」（https://www.boj.or.jp/statistics/set/kess/release/2026/kess2610.pdf）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-003-06",
+       "text": "デビットカードは、買い物の代金がその場で銀行口座から引き落とされるカードで、先にお金を入れておく電子マネーとは仕組みが違う。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-11-30-003-1",
+       "text": "口座から直接引き落とす支払いが広がれば、カードを発行する銀行業や決済の仕組みを担う業種の手数料の収入の構成が変わっていく可能性がある。",
+       "falsifier": "次の四半期（10〜12月）のデビットカードの決済件数の前年比が10％を下回れば、広がりの勢いは弱まったとみられる。",
+       "check_metric": "日本銀行 決済動向 デビットカードの決済件数（四半期）",
+       "check_by": "2027-03-31"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    },
+    {
+     "article_id": "ART-2026-11-30-004",
+     "event_id": "EVT-2026-11-30-004",
+     "headline": "オープングループ、子会社のリーグルの株式を全部譲渡：関係会社株式売却益 約469百万円を特別利益に計上する見込み（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-004-01",
+       "text": "オープングループは、連結子会社のリーグル株式会社の株式の全部を株式会社メディックスに譲渡する契約を2026年11月16日付で結び、11月30日に譲渡を実行したと届け出た。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 16,
+         "unit": "日",
+         "label": "日付（契約の締結日）"
+        },
+        {
+         "value": 30,
+         "unit": "日",
+         "label": "日付（株式譲渡の実行日）"
+        }
+       ],
+       "source_ref": "SRC-007",
+       "excerpt": "2026年11月16日付けで締結し、2026年11月30日に株式譲渡を実行いたしました",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKTG）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKTG）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-004-02",
+       "text": "この譲渡で、2027年2月期の第3四半期の連結決算に、関係会社株式売却益約469百万円を特別利益として計上する見込みだとしている。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 469,
+         "unit": "百万円",
+         "label": "連結の関係会社株式売却益（約）"
+        }
+       ],
+       "source_ref": "SRC-007",
+       "excerpt": "関係会社株式売却益約469百万円を特別利益として計上する見込みです",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKTG）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKTG）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-004-03",
+       "text": "会社単体の決算では、関係会社株式売却益は約532百万円となる見込みだとしている。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 532,
+         "unit": "百万円",
+         "label": "単体の関係会社株式売却益（約）"
+        }
+       ],
+       "source_ref": "SRC-007",
+       "excerpt": "関係会社株式売却益約532百万円を特別利益として計上する見込みです",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKTG）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKTG）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-004-04",
+       "text": "特別利益は、本業とは別に、その期だけ一時的に生じた利益を示す決算の項目である。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-004-05",
+       "text": "臨時報告書は、会社の財産や損益に大きな影響がある出来事などが起きたときに、会社が国に出す書類である。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    }
+   ]
+  },
+  {
+   "section_id": "ripple",
+   "title": "波及を追う",
+   "articles": [
+    {
+     "article_id": "ART-2026-11-30-005",
+     "event_id": "EVT-2026-11-30-001",
+     "headline": "波及を追う：IMFの見通し、中東・北アフリカは2026年に▲2.0％：世界全体は3.1％へ小幅に上方修正（総裁の挨拶の資料から）",
+     "lines": [
+      {
+       "line_id": "L-005-01",
+       "text": "総裁の挨拶の資料によると、IMF（国際通貨基金）の2026年の世界全体の成長率の見通しは、7月時点の3.0％から10月時点では3.1％へ小幅に上方修正された。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 3.0,
+         "unit": "%",
+         "label": "世界全体の2026年成長率見通し（7月時点）"
+        },
+        {
+         "value": 3.1,
+         "unit": "%",
+         "label": "世界全体の2026年成長率見通し（10月時点）"
+        }
+       ],
+       "source_ref": "SRC-011",
+       "excerpt": "世界全体 3.5 3.3 3.1 3.0 3.1 3.4",
+       "attribution": "出典：日本銀行「最近の金融経済情勢と金融政策運営 ── 名古屋での経済界代表者との懇談における挨拶」（https://www.boj.or.jp/about/press/koen_2026/data/ko261130a1.pdf）",
+       "processing_note": "日本銀行「最近の金融経済情勢と金融政策運営 ── 名古屋での経済界代表者との懇談における挨拶」（https://www.boj.or.jp/about/press/koen_2026/data/ko261130a1.pdf）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-02",
+       "text": "同じ表で、中東・北アフリカ諸国（表では「中東等」）の2026年の見通しは、1月時点の3.9％から、10月時点では▲2.0％（マイナス2.0％）まで下がった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 3.9,
+         "unit": "%",
+         "label": "中東等の2026年成長率見通し（1月時点）"
+        },
+        {
+         "value": -2.0,
+         "unit": "%",
+         "label": "中東等の2026年成長率見通し（10月時点）"
+        }
+       ],
+       "source_ref": "SRC-011",
+       "excerpt": "中東等 3.3 3.9 1.1 ▲0.5 ▲2.0 7.0",
+       "attribution": "出典：日本銀行「最近の金融経済情勢と金融政策運営 ── 名古屋での経済界代表者との懇談における挨拶」（https://www.boj.or.jp/about/press/koen_2026/data/ko261130a1.pdf）",
+       "processing_note": "日本銀行「最近の金融経済情勢と金融政策運営 ── 名古屋での経済界代表者との懇談における挨拶」（https://www.boj.or.jp/about/press/koen_2026/data/ko261130a1.pdf）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-03",
+       "text": "中東等の2027年の見通しは7.0％となっている。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 7.0,
+         "unit": "%",
+         "label": "中東等の2027年成長率見通し"
+        }
+       ],
+       "source_ref": "SRC-011",
+       "excerpt": "中東等 3.3 3.9 1.1 ▲0.5 ▲2.0 7.0",
+       "attribution": "出典：日本銀行「最近の金融経済情勢と金融政策運営 ── 名古屋での経済界代表者との懇談における挨拶」（https://www.boj.or.jp/about/press/koen_2026/data/ko261130a1.pdf）",
+       "processing_note": "日本銀行「最近の金融経済情勢と金融政策運営 ── 名古屋での経済界代表者との懇談における挨拶」（https://www.boj.or.jp/about/press/koen_2026/data/ko261130a1.pdf）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-04",
+       "text": "米国の2026年の見通しは、10月時点で2.3％だった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 2.3,
+         "unit": "%",
+         "label": "米国の2026年成長率見通し（10月時点）"
+        }
+       ],
+       "source_ref": "SRC-011",
+       "excerpt": "米国 2.3 2.4 2.3 2.3 2.3 2.3",
+       "attribution": "出典：日本銀行「最近の金融経済情勢と金融政策運営 ── 名古屋での経済界代表者との懇談における挨拶」（https://www.boj.or.jp/about/press/koen_2026/data/ko261130a1.pdf）",
+       "processing_note": "日本銀行「最近の金融経済情勢と金融政策運営 ── 名古屋での経済界代表者との懇談における挨拶」（https://www.boj.or.jp/about/press/koen_2026/data/ko261130a1.pdf）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-05",
+       "text": "中国の2026年の見通しは10月時点で4.5％、2027年の見通しは4.0％だった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 4.5,
+         "unit": "%",
+         "label": "中国の2026年成長率見通し（10月時点）"
+        },
+        {
+         "value": 4.0,
+         "unit": "%",
+         "label": "中国の2027年成長率見通し"
+        }
+       ],
+       "source_ref": "SRC-011",
+       "excerpt": "中国 5.0 4.5 4.4 4.6 4.5 4.0",
+       "attribution": "出典：日本銀行「最近の金融経済情勢と金融政策運営 ── 名古屋での経済界代表者との懇談における挨拶」（https://www.boj.or.jp/about/press/koen_2026/data/ko261130a1.pdf）",
+       "processing_note": "日本銀行「最近の金融経済情勢と金融政策運営 ── 名古屋での経済界代表者との懇談における挨拶」（https://www.boj.or.jp/about/press/koen_2026/data/ko261130a1.pdf）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-06",
+       "text": "IMFは、多くの国が出資する国際機関で、世界と各国の経済の見通しを定期的に公表している。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-11-30-005-1",
+       "text": "中東等の成長の落ち込みが原油の調達コストを通じて続けば、原料を輸入に頼る石油・化学などの業種で費用が上がる可能性がある。",
+       "falsifier": "IMFの次の見通しで中東等の2026年の数字が上方修正され、原油の輸入価格も下がれば、この見方は弱まる。",
+       "check_metric": "財務省 貿易統計の原油及び粗油の輸入価額",
+       "check_by": "2027-01-31"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    },
+    {
+     "article_id": "ART-2026-11-30-006",
+     "event_id": "EVT-2026-11-30-005",
+     "headline": "波及を追う：シキボウ、15の金融機関との融資枠から8,000百万円を借入れ：既存の7,520百万円は返済（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-006-01",
+       "text": "シキボウは、取引先の金融機関15行と結んだコミットメントライン契約（融資枠）に基づいて借入れを行ったと届け出た。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 15,
+         "unit": "行",
+         "label": "件数（契約先の金融機関）"
+        }
+       ],
+       "source_ref": "SRC-003",
+       "excerpt": "取引金融機関15行と締結したコミットメントライン契約に基づき",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZK2O）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZK2O）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-006-02",
+       "text": "この融資枠の総額は12,000百万円である。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 12000,
+         "unit": "百万円",
+         "label": "融資枠の総額"
+        }
+       ],
+       "source_ref": "SRC-003",
+       "excerpt": "シンジケーション方式コミットメントライン契約（総額12,000百万円）",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZK2O）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZK2O）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-006-03",
+       "text": "既存の借入れ7,520百万円を返し、新たに8,000百万円を借り入れた。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 7520,
+         "unit": "百万円",
+         "label": "返済した既存の借入額"
+        },
+        {
+         "value": 8000,
+         "unit": "百万円",
+         "label": "新たな借入額"
+        }
+       ],
+       "source_ref": "SRC-003",
+       "excerpt": "既存借入額7,520百万円を返済し、新たに8,000百万円の借入を実施いたしました",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZK2O）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZK2O）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-006-04",
+       "text": "契約には、会社単体の純資産の額を前年同期比75％以上に保つという条件が付いている。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 75,
+         "unit": "%",
+         "label": "純資産の維持条件（前年同期比）"
+        }
+       ],
+       "source_ref": "SRC-003",
+       "excerpt": "純資産の部の金額を前年同期比75％以上に維持する",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZK2O）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZK2O）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-006-05",
+       "text": "コミットメントラインは、銀行があらかじめ決めた上限の額まで、会社の求めに応じて貸すことを約束する契約である。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-11-30-006-1",
+       "text": "政策金利の引き上げが続けば、融資枠などで短い期間の借入れを繰り返す会社では、借り換えのたびに支払う利息が増える可能性がある。",
+       "falsifier": "短い期間の貸出の約定平均金利が次の公表で上がっていなければ、この見方は当面成り立たない。",
+       "check_metric": "日本銀行 貸出約定平均金利（短期）",
+       "check_by": "2027-01-31"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    }
+   ]
+  },
+  {
+   "section_id": "deep",
+   "title": "深掘り",
+   "articles": [
+    {
+     "article_id": "ART-2026-11-30-007",
+     "event_id": "EVT-2026-11-30-006",
+     "headline": "深掘り：株主総会で決まった配当──ミクロン精密は1株40円、ヒト・コミュニケーションズ・ホールディングスは19.5円、トーセは12.5円（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-007-01",
+       "text": "株主総会は、会社の持ち主である株主が集まり、配当や取締役の選任などを決める会議である。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-007-02",
+       "text": "配当は、会社が利益の一部を株主に分けるお金で、株ひとつあたりの額で示される。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-007-03",
+       "text": "ミクロン精密は、11月20日の定時株主総会で、普通株式1株につき40円00銭の期末配当を決めた。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 1,
+         "unit": "株",
+         "label": "配当の単位の株数"
+        },
+        {
+         "value": 40,
+         "unit": "円",
+         "label": "1株あたり期末配当"
+        }
+       ],
+       "source_ref": "SRC-005",
+       "excerpt": "当社普通株式１株につき金40円00銭",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKUH）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKUH）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-007-04",
+       "text": "ミクロン精密の配当の総額は191,867,240円である。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 191867240,
+         "unit": "円",
+         "label": "配当総額"
+        }
+       ],
+       "source_ref": "SRC-005",
+       "excerpt": "当社普通株式１株につき金40円00銭 配当総額191,867,240円",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKUH）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKUH）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-007-05",
+       "text": "ヒト・コミュニケーションズ・ホールディングスは、11月27日の定時株主総会で、1株につき19.5円、総額349,034,400円の配当を決めた。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 1,
+         "unit": "株",
+         "label": "配当の単位の株数"
+        },
+        {
+         "value": 19.5,
+         "unit": "円",
+         "label": "1株あたり配当"
+        },
+        {
+         "value": 349034400,
+         "unit": "円",
+         "label": "配当総額"
+        }
+       ],
+       "source_ref": "SRC-008",
+       "excerpt": "１株につき金 19.5円 総額 349,034,400円",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKUN）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKUN）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-007-06",
+       "text": "同社は同じ総会で、定款で定める取締役の員数を10名に増やす変更も決めた。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 10,
+         "unit": "名",
+         "label": "定款の取締役の員数"
+        }
+       ],
+       "source_ref": "SRC-008",
+       "excerpt": "取締役の員数を10名に増員するため、定款第18条（員数）を変更するもの",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKUN）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKUN）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-007-07",
+       "text": "トーセは、11月26日の定時株主総会で、普通株式1株につき12.5円、総額94,742,925円の期末配当を決めた。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 1,
+         "unit": "株",
+         "label": "配当の単位の株数"
+        },
+        {
+         "value": 12.5,
+         "unit": "円",
+         "label": "1株あたり期末配当"
+        },
+        {
+         "value": 94742925,
+         "unit": "円",
+         "label": "配当総額"
+        }
+       ],
+       "source_ref": "SRC-004",
+       "excerpt": "当社普通株式１株につき金12.5円 総額94,742,925円",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZK9X）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZK9X）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-007-08",
+       "text": "トーセの配当の効力が生じる日は2026年11月27日である。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 27,
+         "unit": "日",
+         "label": "日付（配当の効力発生日）"
+        }
+       ],
+       "source_ref": "SRC-004",
+       "excerpt": "剰余金の配当が効力を生じる日 2026年11月27日",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZK9X）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZK9X）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-11-30-007-1",
+       "text": "物価と金利が上がる局面では、利益を配当として株主に配る割合をどうするかが、株主総会での論点になりやすい可能性がある。",
+       "falsifier": "来年の定時株主総会で配当の議案の賛成の割合が今年と同じ程度であれば、論点としての重みは小さいとみられる。",
+       "check_metric": "各社の臨時報告書に書かれた配当の議案の賛成の割合",
+       "check_by": "2027-12-31"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    }
+   ]
+  }
+ ],
+ "baseline_late": false,
+ "verification": {
+  "script_version": "2.0.0",
+  "run_at": "2026-11-30T13:15:17.005608+09:00",
+  "first_run": {
+   "run_at": "2026-11-30T13:15:17.005608+09:00",
+   "baseline_late": false,
+   "market_open_reported": null,
+   "source_policy_overwritten": 10,
+   "generated_at_reported": null,
+   "generated_at_parsed": false,
+   "generated_at_drift_minutes": null,
+   "hypotheses_generated_at_reported": null,
+   "hypotheses_generated_at_parsed": false,
+   "hypotheses_generated_at_drift_minutes": null
+  },
+  "lines_total": 44,
+  "passed": 34,
+  "unverified": 0,
+  "reported_unverified": 0,
+  "explainer": 10,
+  "recommendation_stop_hits": 0,
+  "recommendation_stop_removed": 0,
+  "recommendation_warn_hits": 0,
+  "recommendation_warnings": [],
+  "stale_source_hits": 0,
+  "stale_source_hits_by_kind": {
+   "timed": 0,
+   "date_only": 0
+  },
+  "unknown_published_at_hits": 0,
+  "stale_check_skipped": 0,
+  "inference_dropped": 0,
+  "inference_company_name_removed": {
+   "count": 1,
+   "removed": [
+    {
+     "article_id": "ART-2026-11-30-004",
+     "hits": [
+      {
+       "field": "check_metric",
+       "company_name": "オープングループ株式会社",
+       "matched_word": "オプングルプ",
+       "alias": null
+      }
+     ]
+    }
+   ]
+  },
+  "inference_company_name_check_skipped": false,
+  "hypothesis_violations": 0,
+  "unverified_reasons": {},
+  "ticker_crosscheck": "applied",
+  "edinet_doclist_partial": [],
+  "edinet_published_at_overwritten": 7,
+  "edinet_other_url_hits": 0,
+  "edinet_doc_files": {
+   "SRC-003": {
+    "files": [
+     "XBRL/PublicDoc/0101010_honbun_jpcrp050300-esr-001_E00530-000_2026-11-30_01_2026-11-30_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp050300-esr-001_E00530-000_2026-11-30_01_2026-11-30_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-004": {
+    "files": [
+     "XBRL/PublicDoc/0101010_honbun_jpcrp050300-esr-001_E05042-000_2026-11-30_01_2026-11-30_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp050300-esr-001_E05042-000_2026-11-30_01_2026-11-30_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-005": {
+    "files": [
+     "XBRL/PublicDoc/0100010_honbun_jpcrp050300-esr-001_E02478-000_2026-11-30_01_2026-11-30_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp050300-esr-001_E02478-000_2026-11-30_01_2026-11-30_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-007": {
+    "files": [
+     "XBRL/PublicDoc/0100010_honbun_jpcrp050300-esr-001_E33881-000_2026-11-30_01_2026-11-30_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp050300-esr-001_E33881-000_2026-11-30_01_2026-11-30_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-008": {
+    "files": [
+     "XBRL/PublicDoc/0101010_honbun_jpcrp050300-esr-001_E34538-000_2026-11-30_01_2026-11-30_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp050300-esr-001_E34538-000_2026-11-30_01_2026-11-30_ixbrl.htm"
+    ],
+    "fallback": false
+   }
+  },
+  "edinet_view_url_count": 7,
+  "attribution_overwritten": 44,
+  "attribution_generation_skipped": 0,
+  "baseline_late": false,
+  "slot_expected": "noon",
+  "slot_mismatch": false,
+  "source_usage_invalid_hits": 0,
+  "source_policy_applied": true,
+  "source_policy_overwritten": 10,
+  "source_policy_unlisted_domains": [],
+  "market_open_source": "calendar",
+  "market_open_overwritten": true,
+  "market_open_reported": null,
+  "codelist_unavailable": false,
+  "baseline_date_check_skipped": 0,
+  "evidence_filer_name_overridden": 4,
+  "evidence_doc_type_overridden": 4,
+  "impact_kind_overridden": 0,
+  "impact_kind_source_counts": {
+   "edinet_doctype_unmapped": 4
+  },
+  "impact_kind_undetermined_by_doc_type": {
+   "180": 4
+  },
+  "edinet_url_unparsed": 0,
+  "edinet_doclist_unavailable": false,
+  "horizon_overridden": 4,
+  "deadline_uncomputable": 0,
+  "horizon_recount_mismatch": 0,
+  "horizon_recount_skipped": 0,
+  "tob_side_subject_code_missing": 0,
+  "check11_removed": [],
+  "name_match_stage": {
+   "raw": 4,
+   "nfkc": 0,
+   "match_name": 0
+  },
+  "check11_longer_name_check_skipped": 0,
+  "check37_removed": [],
+  "check37_line_ids_trimmed": [],
+  "primary_line_ids_trimmed": [],
+  "corrections_removed": 0,
+  "deprecated_keys_removed": {
+   "direction": 0,
+   "evidence_excerpt": 0,
+   "falsifier": 0
+  },
+  "field_type_invalid_removed": [],
+  "industry_pick_field_type_invalid_removed": [],
+  "published_date_not_found": {
+   "count": 0,
+   "source_ids": [],
+   "reasons": {},
+   "dropped_line_ids": []
+  },
+  "published_timed_date_not_found": {
+   "count": 0,
+   "source_ids": [],
+   "reasons": {},
+   "dropped_line_ids": []
+  },
+  "published_at_unverified_hits": 0,
+  "published_at_unverified_sources": [],
+  "sources_published_at_null": {
+   "count": 0,
+   "source_ids": []
+  },
+  "number_coverage": {
+   "text_number_tokens": 93,
+   "numbers_declared": 51,
+   "gap": 42,
+   "by_mark": {
+    "source_number_match": {
+     "text_number_tokens": 93,
+     "numbers_declared": 51
+    },
+    "explainer": {
+     "text_number_tokens": 0,
+     "numbers_declared": 0
+    }
+   }
+  },
+  "rerun_detected": false,
+  "date_only_number_lines": {
+   "count": 3,
+   "line_ids": [
+    "L-004-01",
+    "L-006-01",
+    "L-007-08"
+   ]
+  },
+  "self_declared_unverified": {
+   "count": 0,
+   "line_ids": []
+  },
+  "banned_word_hits": [
+   {
+    "word": "代表",
+    "location": "line_text",
+    "id": "L-001-01"
+   }
+  ],
+  "speculative_word_counts": {
+   "relation_text": {
+    "恩恵": 0,
+    "見込まれる": 0,
+    "意識される": 0,
+    "なりやすい": 0
+   },
+   "impact_reason": {
+    "恩恵": 0,
+    "見込まれる": 0,
+    "意識される": 0,
+    "なりやすい": 0
+   }
+  },
+  "change_verified_lines_by_section": {
+   "big": 6,
+   "change": 13,
+   "ripple": 9,
+   "deep": 6
+  },
+  "recent_headlines_failed": false,
+  "published_date_only_sources": {
+   "count": 5,
+   "source_ids": [
+    "SRC-EDINET-LIST",
+    "SRC-EDINET-LIST-PREV",
+    "SRC-010",
+    "SRC-011",
+    "SRC-012"
+   ]
+  },
+  "empty_title_or_url_refs": {
+   "count": 0,
+   "line_ids": []
+  },
+  "reported_without_source": {
+   "count": 0,
+   "line_ids": []
+  },
+  "excerpt_spans_lines": {
+   "count": 0,
+   "line_ids": []
+  },
+  "excerpt_line_check_skipped": {
+   "count": 0,
+   "source_ids": []
+  },
+  "excerpt_check_log": {
+   "status": "ok",
+   "problems": {
+    "unreadable_lines": 0,
+    "other_edition_lines": 0
+   },
+   "run_count": 1,
+   "first_run_at": "2026-11-30T13:15:07.874243+09:00",
+   "last_run_at": "2026-11-30T13:15:07.874243+09:00",
+   "edited_after_last_check": false,
+   "removed_line_ids": [],
+   "added_line_ids": [],
+   "changed_marks": [],
+   "numbers_removed": [],
+   "last_counts": {
+    "ok": 34,
+    "spans_lines": 0,
+    "excerpt_not_found": 0,
+    "number_missing": 0,
+    "skipped": 0,
+    "body_check_failed": 0,
+    "reported_source_not_snippet": 0
+   },
+   "last_exit_code": 0
+  },
+  "upper_trading_between": [
+   {
+    "hypothesis_id": "2026-11-30-noon-1",
+    "company_name": "シキボウ株式会社",
+    "submitted_at": "2026-11-30T09:10:00+09:00",
+    "baseline_point": "2026-11-30T13:15:17.005608+09:00",
+    "trading_minutes": 185,
+    "reason": null
+   },
+   {
+    "hypothesis_id": "2026-11-30-noon-2",
+    "company_name": "オープングループ株式会社",
+    "submitted_at": "2026-11-30T10:46:00+09:00",
+    "baseline_point": "2026-11-30T13:15:17.005608+09:00",
+    "trading_minutes": 89,
+    "reason": null
+   },
+   {
+    "hypothesis_id": "2026-11-30-noon-3",
+    "company_name": "ミクロン精密株式会社",
+    "submitted_at": "2026-11-30T12:05:00+09:00",
+    "baseline_point": "2026-11-30T13:15:17.005608+09:00",
+    "trading_minutes": 45,
+    "reason": null
+   },
+   {
+    "hypothesis_id": "2026-11-30-noon-4",
+    "company_name": "株式会社トーセ",
+    "submitted_at": "2026-11-30T09:31:00+09:00",
+    "baseline_point": "2026-11-30T13:15:17.005608+09:00",
+    "trading_minutes": 164,
+    "reason": null
+   }
+  ],
+  "unregistered_numbers": {
+   "lines_with_unregistered": 7,
+   "total_unregistered": 8,
+   "excluded_date_time_tokens": 42,
+   "lines": [
+    {
+     "line_id": "L-003-01",
+     "values": [
+      "7"
+     ]
+    },
+    {
+     "line_id": "L-003-03",
+     "values": [
+      "1"
+     ]
+    },
+    {
+     "line_id": "L-003-04",
+     "values": [
+      "10.9"
+     ]
+    },
+    {
+     "line_id": "L-003-05",
+     "values": [
+      "8.8"
+     ]
+    },
+    {
+     "line_id": "L-004-02",
+     "values": [
+      "3"
+     ]
+    },
+    {
+     "line_id": "L-005-02",
+     "values": [
+      "2.0",
+      "2.0"
+     ]
+    },
+    {
+     "line_id": "L-007-03",
+     "values": [
+      "00"
+     ]
+    }
+   ]
+  },
+  "short_excerpts": {
+   "threshold": 3,
+   "count": 9,
+   "zero_letter_count": 5,
+   "lines": [
+    {
+     "line_id": "L-003-01",
+     "letters": 0
+    },
+    {
+     "line_id": "L-003-02",
+     "letters": 0
+    },
+    {
+     "line_id": "L-003-03",
+     "letters": 0
+    },
+    {
+     "line_id": "L-003-04",
+     "letters": 0
+    },
+    {
+     "line_id": "L-003-05",
+     "letters": 0
+    },
+    {
+     "line_id": "L-005-02",
+     "letters": 3
+    },
+    {
+     "line_id": "L-005-03",
+     "letters": 3
+    },
+    {
+     "line_id": "L-005-04",
+     "letters": 2
+    },
+    {
+     "line_id": "L-005-05",
+     "letters": 2
+    }
+   ]
+  },
+  "reported_name_in_snippet": [],
+  "relation_text_role_mismatch": [],
+  "industry_picks_not_shown": [],
+  "industries_shown_status": "ok",
+  "source_body_check": {
+   "machine_saved": {
+    "count": 3,
+    "source_ids": [
+     "SRC-010",
+     "SRC-011",
+     "SRC-012"
+    ]
+   },
+   "not_machine_saved": {
+    "count": 0,
+    "source_ids": []
+   },
+   "reconvert_mismatch": {
+    "count": 0,
+    "source_ids": [],
+    "details": []
+   },
+   "reconvert_skipped": {
+    "count": 0,
+    "source_ids": []
+   }
+  },
+  "source_body_downgraded": {
+   "count": 0,
+   "line_ids": [],
+   "by_reason": {}
+  },
+  "reported_source_not_snippet": {
+   "count": 0,
+   "line_ids": []
+  },
+  "reported_relation_text_mismatch": {
+   "count": 0,
+   "hypothesis_ids": []
+  },
+  "recent_editions_index_unavailable": false,
+  "recent_editions_unreadable": [],
+  "cross_edition_duplicates": {
+   "count": 0,
+   "duplicates": []
+  },
+  "followup_counts": {
+   "followup": 0,
+   "not_followup": 7
+  },
+  "followup_without_new_source": {
+   "count": 0,
+   "article_ids": []
+  },
+  "url_normalized_matches": {
+   "count": 0,
+   "matches": []
+  },
+  "followup_headline_mismatch": {
+   "count": 0,
+   "articles": []
+  },
+  "industry_picks_discarded": 0,
+  "industry_picks_total": 2,
+  "industry_examples_total": 1,
+  "industry_example_violations": {
+   "total": 0,
+   "reasons": {}
+  },
+  "ai_written_examples_discarded": 0,
+  "slot_violations": {
+   "total": 0,
+   "reasons": {}
+  },
+  "short_name_match_count": {
+   "count": 0,
+   "names": []
+  },
+  "allowed_industries_count": 30,
+  "legacy_substring_rule_dropped": {
+   "count": 0,
+   "names": []
+  },
+  "generic_name_dropped": {
+   "count": 0,
+   "names": []
+  }
+ }
+}
