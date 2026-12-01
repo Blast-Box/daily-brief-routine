@@ -1,0 +1,1402 @@
+{
+ "schema_version": 2,
+ "edition_id": "2026-12-01-noon",
+ "date": "2026-12-01",
+ "slot": "noon",
+ "generated_at": "2026-12-01T13:14:15.664629+09:00",
+ "market_open": true,
+ "baseline": {
+  "date": "2026-12-01",
+  "price_type": "observed"
+ },
+ "sources": [
+  {
+   "source_id": "SRC-EDINET-LIST",
+   "url": "https://api.edinet-fsa.go.jp/api/v2/documents.json?date=2026-12-01&type=2",
+   "publisher": "金融庁",
+   "publisher_type": "company_disclosure",
+   "title": "EDINET 書類一覧（2026年12月1日）",
+   "published_at": "2026-12-01",
+   "fetched_at": "2026-12-01T13:08:44+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "cf605433546e82c13dcc1036c565f238da112378c556324d5daa15bd97d2614a",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/）をもとに本サイト作成",
+   "published_date_only": true,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/"
+  },
+  {
+   "source_id": "SRC-EDINET-LIST-PREV",
+   "url": "https://api.edinet-fsa.go.jp/api/v2/documents.json?date=2026-11-30&type=2",
+   "publisher": "金融庁",
+   "publisher_type": "company_disclosure",
+   "title": "EDINET 書類一覧（2026年11月30日）",
+   "published_at": "2026-11-30",
+   "fetched_at": "2026-12-01T13:08:51+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "b013937101e32edf306a98570ebe27d0e56e70b91bca1b6f8a1c53412311bc40",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/）をもとに本サイト作成",
+   "published_date_only": true,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/"
+  },
+  {
+   "source_id": "SRC-001",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZL2Y?type=1",
+   "publisher": "日本郵船株式会社",
+   "publisher_type": "company_disclosure",
+   "title": "公開買付届出書（日本郵船株式会社）",
+   "published_at": "2026-12-01T11:38:00+09:00",
+   "fetched_at": "2026-12-01T13:09:10+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "03c0ff6f772360bdcc857ef8b9607e8276e0b0cda3a7db4eebeb428d56b80877",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL2Y）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL2Y）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL2Y"
+  },
+  {
+   "source_id": "SRC-002",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZL3G?type=1",
+   "publisher": "ＮＳユナイテッド海運株式会社",
+   "publisher_type": "company_disclosure",
+   "title": "意見表明報告書（ＮＳユナイテッド海運株式会社）",
+   "published_at": "2026-12-01T12:12:00+09:00",
+   "fetched_at": "2026-12-01T13:09:16+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "1af2832dbddfaaaf6ea3fdd7bc32dff67b7ef6537b3d1cd648c5264384e8c9ae",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL3G）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL3G）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL3G"
+  },
+  {
+   "source_id": "SRC-003",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZL31?type=1",
+   "publisher": "株式会社コシダカホールディングス",
+   "publisher_type": "company_disclosure",
+   "title": "臨時報告書（株式会社コシダカホールディングス）",
+   "published_at": "2026-12-01T11:52:00+09:00",
+   "fetched_at": "2026-12-01T13:09:23+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "fe46759f3a642ccec64e6ba0f5957fc450050bd918da9baf677208a3ce9abdf3",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL31）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL31）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL31"
+  },
+  {
+   "source_id": "SRC-004",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZL17?type=1",
+   "publisher": "株式会社梅の花グループ",
+   "publisher_type": "company_disclosure",
+   "title": "臨時報告書（株式会社梅の花グループ）",
+   "published_at": "2026-12-01T10:15:00+09:00",
+   "fetched_at": "2026-12-01T13:09:28+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "4629bb996a7327bcffcb9ff8d3cf85208d8032df2cf8ce34f8027176da869f7e",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL17）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL17）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL17"
+  },
+  {
+   "source_id": "SRC-005",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZKV3?type=1",
+   "publisher": "ＪＥＳＣＯホールディングス株式会社",
+   "publisher_type": "company_disclosure",
+   "title": "臨時報告書（ＪＥＳＣＯホールディングス株式会社）",
+   "published_at": "2026-12-01T10:34:00+09:00",
+   "fetched_at": "2026-12-01T13:09:34+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "be8854ca7ebdf911eed2a7c0be21067df61bc8a5ac124ad9a0d0411cde94667a",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKV3）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKV3）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKV3"
+  },
+  {
+   "source_id": "SRC-006",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZL3V?type=1",
+   "publisher": "フューチャー株式会社",
+   "publisher_type": "company_disclosure",
+   "title": "臨時報告書（フューチャー株式会社）",
+   "published_at": "2026-12-01T13:02:00+09:00",
+   "fetched_at": "2026-12-01T13:09:40+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "e28815cfd1beeb6dac5878f63bf0e6d056c203fe51ff44454a38ee3ffe46bc6f",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL3V）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL3V）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL3V"
+  },
+  {
+   "source_id": "SRC-007",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZKST?type=1",
+   "publisher": "株式会社ヤマックス",
+   "publisher_type": "company_disclosure",
+   "title": "臨時報告書（株式会社ヤマックス）",
+   "published_at": "2026-12-01T09:57:00+09:00",
+   "fetched_at": "2026-12-01T13:09:45+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "2985cb85e6e1926939a68fe04d95154b552bbabc7937fece2443307c9c104c48",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKST）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKST）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKST"
+  },
+  {
+   "source_id": "SRC-008",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZL06?type=1",
+   "publisher": "株式会社エッチ・ケー・エス",
+   "publisher_type": "company_disclosure",
+   "title": "臨時報告書（株式会社エッチ・ケー・エス）",
+   "published_at": "2026-12-01T09:13:00+09:00",
+   "fetched_at": "2026-12-01T13:09:51+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "26a2bf52485251c8e270a15da2c9763614bb4d9dd5fa39c9a52b675334527bc4",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL06）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL06）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL06"
+  }
+ ],
+ "sections": [
+  {
+   "section_id": "big",
+   "title": "大きな出来事",
+   "articles": [
+    {
+     "article_id": "ART-2026-12-01-001",
+     "event_id": "EVT-2026-12-01-001",
+     "headline": "日本郵船、ＮＳユナイテッド海運の株を1株10,600円で公開買付け：期間は2027年1月4日までの21営業日（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-001-01",
+       "text": "日本郵船は12月1日、ＮＳユナイテッド海運の株式の公開買付届出書を提出し、公開買付けを2026年12月1日に開始すると決めたと届け出た。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 1,
+         "unit": "日",
+         "label": "日付（公開買付けの開始日）"
+        }
+       ],
+       "source_ref": "SRC-001",
+       "excerpt": "同日付で、本公開買付けを2026年12月１日に開始することを決定いたしました",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL2Y）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL2Y）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-02",
+       "text": "公開買付けは、決めた値段と期間で、株主から株を買い集める手続きである。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-03",
+       "text": "買付けの価格は、普通株式1株につき10,600円とされた。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 1,
+         "unit": "株",
+         "label": "株数（1株あたり）"
+        },
+        {
+         "value": 10600,
+         "unit": "円",
+         "label": "1株あたりの買付けの価格"
+        }
+       ],
+       "source_ref": "SRC-001",
+       "excerpt": "買付け等の価格  普通株式１株につき　金10,600円",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL2Y）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL2Y）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-04",
+       "text": "買付けの期間は、2026年12月1日から2027年1月4日までの21営業日である。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 21,
+         "unit": "営業日",
+         "label": "買付けの期間の長さ"
+        }
+       ],
+       "source_ref": "SRC-001",
+       "excerpt": "買付け等の期間  2026年12月１日（火曜日）から2027年１月４日（月曜日）まで（21営業日）",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL2Y）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL2Y）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-05",
+       "text": "買い付ける株の数の下限は3,524,275株とされた。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 3524275,
+         "unit": "株",
+         "label": "買付予定数の下限"
+        }
+       ],
+       "source_ref": "SRC-001",
+       "excerpt": "買付予定数の下限  3,524,275（株）",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL2Y）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL2Y）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-06",
+       "text": "届出書によると、提出日現在、日本郵船がＮＳユナイテッド海運の株式4,324,725株（所有割合18.35％）、日本製鉄が7,861,280株（同33.36％）、その他の一般株主が11,379,288株（同48.29％）を持っている。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 4324725,
+         "unit": "株",
+         "label": "日本郵船の所有株式数"
+        },
+        {
+         "value": 18.35,
+         "unit": "%",
+         "label": "日本郵船の所有割合"
+        },
+        {
+         "value": 7861280,
+         "unit": "株",
+         "label": "日本製鉄の所有株式数"
+        },
+        {
+         "value": 33.36,
+         "unit": "%",
+         "label": "日本製鉄の所有割合"
+        },
+        {
+         "value": 11379288,
+         "unit": "株",
+         "label": "その他の一般株主の所有株式数"
+        },
+        {
+         "value": 48.29,
+         "unit": "%",
+         "label": "その他の一般株主の所有割合"
+        }
+       ],
+       "source_ref": "SRC-001",
+       "excerpt": "公開買付者が対象者株式4,324,725株（所有割合：18.35％）、日本製鉄が対象者株式7,861,280株（所有割合：33.36％）、その他の一般株主が対象者株式11,379,288株（所有割合：48.29％）",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL2Y）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL2Y）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-07",
+       "text": "買付けに使うお金（買付代金）は、120,620,452,800円と記載されている。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 120620452800,
+         "unit": "円",
+         "label": "買付代金"
+        }
+       ],
+       "source_ref": "SRC-001",
+       "excerpt": "買付代金（円）(a)  120,620,452,800",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL2Y）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL2Y）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-08",
+       "text": "ＮＳユナイテッド海運は同日に意見表明報告書を出し、11月30日の取締役会で改めて公開買付けに賛同し、株主に応募を推奨する決議をしたと届け出た。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 30,
+         "unit": "日",
+         "label": "日付（取締役会の開催日、11月30日）"
+        }
+       ],
+       "source_ref": "SRC-002",
+       "excerpt": "2026年11月30日開催の当社取締役会において、改めて、本公開買付けに賛同の意見を表明するとともに",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL3G）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL3G）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-09",
+       "text": "非公開化とは、株を証券取引所で誰でも売り買いできる状態をやめることをいう。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    }
+   ]
+  },
+  {
+   "section_id": "change",
+   "title": "新しい変化",
+   "articles": [
+    {
+     "article_id": "ART-2026-12-01-002",
+     "event_id": "EVT-2026-12-01-002",
+     "headline": "フューチャー、臨時株主総会で10,000,000株を1株にする株式併合を可決：12月25日に効力、上場廃止の見込み（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-002-01",
+       "text": "フューチャーは12月1日に臨時報告書を出し、11月30日の臨時株主総会で、同社の株式を10,000,000株ごとに1株にまとめる株式併合の議案を諮ったと届け出た。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 10000000,
+         "unit": "株",
+         "label": "併合する前の株数"
+        },
+        {
+         "value": 1,
+         "unit": "株",
+         "label": "併合した後の株数"
+        }
+       ],
+       "source_ref": "SRC-006",
+       "excerpt": "当社株式について10,000,000株を１株に併合いたします。",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL3V）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL3V）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-02",
+       "text": "株式併合の議案は、賛成800,670個、反対2,447個、棄権17,976個の議決権で、割合97.5％で可決された。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 800670,
+         "unit": "個",
+         "label": "賛成の議決権の数"
+        },
+        {
+         "value": 2447,
+         "unit": "個",
+         "label": "反対の議決権の数"
+        },
+        {
+         "value": 17976,
+         "unit": "個",
+         "label": "棄権の議決権の数"
+        },
+        {
+         "value": 97.5,
+         "unit": "%",
+         "label": "賛成（反対）割合"
+        }
+       ],
+       "source_ref": "SRC-006",
+       "excerpt": "第１号議案株式併合の件  800,670  2,447  17,976  (注)  可決  97.5",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL3V）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL3V）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-03",
+       "text": "株式併合は、いくつかの株をまとめて少ない数の株にする手続きで、まとめきれない端数の分は、通常お金で精算される。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-04",
+       "text": "併合の効力が生じると、同社の発行済株式総数は8株になる。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 8,
+         "unit": "株",
+         "label": "効力発生後の発行済株式総数"
+        }
+       ],
+       "source_ref": "SRC-006",
+       "excerpt": "本株式併合の効力が発生した場合には、当社の発行済株式総数は８株となり",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL3V）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL3V）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-05",
+       "text": "同社の株式は上場廃止となり、1株以上を持つのは株式会社キーウェスト・ネットワークだけになる見込みと書かれている。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 1,
+         "unit": "株",
+         "label": "株数（1株以上）"
+        }
+       ],
+       "source_ref": "SRC-006",
+       "excerpt": "当社株式は上場廃止となるとともに１株以上の当社株式を所有する者は株式会社キーウェスト・ネットワークのみとなる",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL3V）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL3V）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-06",
+       "text": "株式併合の効力発生日は2026年12月25日である。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 25,
+         "unit": "日",
+         "label": "日付（効力発生日、12月25日）"
+        }
+       ],
+       "source_ref": "SRC-006",
+       "excerpt": "本株式併合の効力発生日である2026年12月25日に効力が発生する",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL3V）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL3V）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-07",
+       "text": "同じ総会では、資本金4,000,000,000円を3,900,000,000円減らし、100,000,000円にする議案も可決された。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 4000000000,
+         "unit": "円",
+         "label": "減らす前の資本金"
+        },
+        {
+         "value": 3900000000,
+         "unit": "円",
+         "label": "減らす資本金の額"
+        },
+        {
+         "value": 100000000,
+         "unit": "円",
+         "label": "減らした後の資本金"
+        }
+       ],
+       "source_ref": "SRC-006",
+       "excerpt": "資本金の額4,000,000,000円を3,900,000,000円減少し、減少後の資本金の額を100,000,000円とするものであります。",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL3V）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL3V）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    },
+    {
+     "article_id": "ART-2026-12-01-003",
+     "event_id": "EVT-2026-12-01-003",
+     "headline": "監査法人の合併で、梅の花グループとヤマックスの会計監査人の名前が変わる：12月1日付（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-003-01",
+       "text": "梅の花グループは12月1日に臨時報告書を出し、同社の会計監査人である如水監査法人が、12月1日付でSCS国際有限責任監査法人と合併して消滅したと届け出た。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 12,
+         "unit": "月",
+         "label": "日付（合併日の月）"
+        },
+        {
+         "value": 1,
+         "unit": "日",
+         "label": "日付（合併日）"
+        }
+       ],
+       "source_ref": "SRC-004",
+       "excerpt": "如水監査法人（消滅監査法人）は、2026年12月1日付でSCS国際有限責任監査法人（存続監査法人）と合併し、消滅いたしました。",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL17）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL17）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-003-02",
+       "text": "ヤマックスも同じ日に臨時報告書を出し、同社の会計監査人の如水監査法人が12月1日付で合併し、名称を有限責任ＳＣＳ如水監査法人に変える予定だと届け出た。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 12,
+         "unit": "月",
+         "label": "日付（合併日の月）"
+        },
+        {
+         "value": 1,
+         "unit": "日",
+         "label": "日付（合併日）"
+        }
+       ],
+       "source_ref": "SRC-007",
+       "excerpt": "如水監査法人（消滅監査法人）は、2026年12月１日付でＳＣＳ国際有限責任監査法人（存続監査法人）と合併し、同日付で有限責任ＳＣＳ如水監査法人に名称を変更する予定です",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKST）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKST）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-003-03",
+       "text": "上場会社の決算書は、会社から独立した監査法人などが中身を確かめる仕組みになっている。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    }
+   ]
+  },
+  {
+   "section_id": "ripple",
+   "title": "波及を追う",
+   "articles": [
+    {
+     "article_id": "ART-2026-12-01-004",
+     "event_id": "EVT-2026-12-01-001",
+     "headline": "波及を追う：日本製鉄が持つＮＳユナイテッド海運の株は、ＮＳユナイテッド海運自身が1株7,676円で買い取る仕組み（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-004-01",
+       "text": "届出書によると、日本製鉄はＮＳユナイテッド海運の株式7,861,280株（所有割合33.36％）を持つ筆頭株主で、日本郵船は日本製鉄との間で基本契約を結んだ。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 7861280,
+         "unit": "株",
+         "label": "日本製鉄の所有株式数"
+        },
+        {
+         "value": 33.36,
+         "unit": "%",
+         "label": "日本製鉄の所有割合"
+        }
+       ],
+       "source_ref": "SRC-001",
+       "excerpt": "対象者株式7,861,280株（所有割合：33.36％）を所有する対象者の筆頭株主であり、対象者を持分法適用関連会社としている日本製鉄との間で本基本契約を締結し",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL2Y）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL2Y）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-004-02",
+       "text": "会社が自分の株を株主から買い取ることを「自己株式の取得」といい、公開買付けの形で行うこともある。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-004-03",
+       "text": "日本郵船は7月24日、日本製鉄に対し、日本郵船の公開買付けの価格を10,600円、ＮＳユナイテッド海運自身による公開買付け（自社株公開買付け）の価格を7,676円とする案を示した。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 10600,
+         "unit": "円",
+         "label": "日本郵船の公開買付けの価格（1株あたり）"
+        },
+        {
+         "value": 7676,
+         "unit": "円",
+         "label": "自社株公開買付けの価格（1株あたり）"
+        }
+       ],
+       "source_ref": "SRC-001",
+       "excerpt": "日本製鉄に対して、同月24日に本公開買付価格を10,600円、本自社株公開買付価格を7,676円とすることを提案し",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL2Y）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL2Y）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-004-04",
+       "text": "2つの価格の差は2,924円で、日本郵船・日本製鉄・ＮＳユナイテッド海運の3者で協議して合意したと書かれている。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 2924,
+         "unit": "円",
+         "label": "2つの買付けの価格の差額"
+        }
+       ],
+       "source_ref": "SRC-001",
+       "excerpt": "本公開買付価格及び本自社株公開買付価格の差額（2,924円）については、以下の要素を考慮した上で、公開買付者、日本製鉄及び対象者の間で協議が行われ",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL2Y）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL2Y）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-004-05",
+       "text": "自社株公開買付けで上限の5,898,713株を買い付けた場合でも、その総額45,278,520,988円はＮＳユナイテッド海運の分配可能額の範囲内だとしている。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 5898713,
+         "unit": "株",
+         "label": "自社株公開買付けの買付予定数の上限"
+        },
+        {
+         "value": 45278520988,
+         "unit": "円",
+         "label": "自社株公開買付けの買付予定総額"
+        }
+       ],
+       "source_ref": "SRC-001",
+       "excerpt": "本自社株公開買付けにおける買付予定数の上限（5,898,713株）の買付け等を行う場合であっても、当該買付予定総額45,278,520,988円は対象者の分配可能額の範囲内",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL2Y）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL2Y）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-004-06",
+       "text": "分配可能額とは、会社法で決められた、会社が株主にお金を返すときに使ってよい金額の上限である。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    }
+   ]
+  },
+  {
+   "section_id": "deep",
+   "title": "深掘り",
+   "articles": [
+    {
+     "article_id": "ART-2026-12-01-005",
+     "event_id": "EVT-2026-12-01-004",
+     "headline": "深掘り：株主総会で決まった配当──コシダカホールディングスは1株15円、エッチ・ケー・エスは1株107円（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-005-01",
+       "text": "配当は、会社が稼いだ利益の一部を株主に配るお金で、株主総会で決めることが多い。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-02",
+       "text": "コシダカホールディングスは12月1日に臨時報告書を出し、11月27日の定時株主総会で、普通株式1株につき15円の配当を決めたと届け出た。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 1,
+         "unit": "株",
+         "label": "株数（1株あたり）"
+        },
+        {
+         "value": 15,
+         "unit": "円",
+         "label": "1株あたりの配当"
+        }
+       ],
+       "source_ref": "SRC-003",
+       "excerpt": "当社普通株式１株につき金15円",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL31）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL31）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-03",
+       "text": "配当の総額は1,323,342,555円である。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 1323342555,
+         "unit": "円",
+         "label": "配当総額"
+        }
+       ],
+       "source_ref": "SRC-003",
+       "excerpt": "配当総額1,323,342,555円",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL31）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL31）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-04",
+       "text": "この議案は、賛成636,545個、反対1,957個の議決権で、賛成割合98.83％で可決された。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 636545,
+         "unit": "個",
+         "label": "賛成の議決権の数"
+        },
+        {
+         "value": 1957,
+         "unit": "個",
+         "label": "反対の議決権の数"
+        },
+        {
+         "value": 98.83,
+         "unit": "%",
+         "label": "賛成割合"
+        }
+       ],
+       "source_ref": "SRC-003",
+       "excerpt": "第１号議案剰余金処分の件  636,545  1,957  0  (注)１  可決  98.83",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL31）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL31）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-05",
+       "text": "同じ総会では、グループの事業が多様になったことに合わせ、定款の第2条に事業の目的を加える変更も決めた。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 2,
+         "unit": "条",
+         "label": "定款の条の番号"
+        }
+       ],
+       "source_ref": "SRC-003",
+       "excerpt": "グループ事業の多様化に対応するため定款第２条に事業目的の追加を",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL31）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL31）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-06",
+       "text": "エッチ・ケー・エスは12月1日に臨時報告書を出し、11月27日の定時株主総会で、1株につき107円、総額151,389,271円の配当を決めたと届け出た。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 1,
+         "unit": "株",
+         "label": "株数（1株あたり）"
+        },
+        {
+         "value": 107,
+         "unit": "円",
+         "label": "1株あたりの配当"
+        },
+        {
+         "value": 151389271,
+         "unit": "円",
+         "label": "配当総額"
+        }
+       ],
+       "source_ref": "SRC-008",
+       "excerpt": "１株につき金107円　　総額151,389,271円",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL06）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL06）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-07",
+       "text": "この議案は、賛成10,386個、反対1,118個の議決権で、割合90.0％で可決された。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 10386,
+         "unit": "個",
+         "label": "賛成の議決権の数"
+        },
+        {
+         "value": 1118,
+         "unit": "個",
+         "label": "反対の議決権の数"
+        },
+        {
+         "value": 90.0,
+         "unit": "%",
+         "label": "賛成（反対）割合"
+        }
+       ],
+       "source_ref": "SRC-008",
+       "excerpt": "第１号議案剰余金処分の件  10,386  1,118  ―  (注)１  可決  90.0",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL06）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL06）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-12-01-005-1",
+       "text": "小売業やサービスの業種で、期末の配当を株主総会で決める会社の届出がこの時期に続けば、配当の総額の大きさが会社ごとの利益の配り方の違いとして見えてくる可能性がある。",
+       "falsifier": "これらの会社が次の期に配当を取りやめたり大きく減らしたりすれば、この見方は成り立たない。",
+       "check_metric": "各社の次の定時株主総会の臨時報告書に書かれた配当の額",
+       "check_by": "2027-12-31"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    }
+   ]
+  }
+ ],
+ "baseline_late": false,
+ "verification": {
+  "script_version": "2.0.0",
+  "run_at": "2026-12-01T13:14:15.664629+09:00",
+  "first_run": {
+   "run_at": "2026-12-01T13:14:15.664629+09:00",
+   "baseline_late": false,
+   "market_open_reported": null,
+   "source_policy_overwritten": 10,
+   "generated_at_reported": null,
+   "generated_at_parsed": false,
+   "generated_at_drift_minutes": null,
+   "hypotheses_generated_at_reported": null,
+   "hypotheses_generated_at_parsed": false,
+   "hypotheses_generated_at_drift_minutes": null
+  },
+  "lines_total": 32,
+  "passed": 25,
+  "unverified": 0,
+  "reported_unverified": 0,
+  "explainer": 7,
+  "recommendation_stop_hits": 0,
+  "recommendation_stop_removed": 0,
+  "recommendation_warn_hits": 3,
+  "recommendation_warnings": [
+   {
+    "line_id": "L-001-01",
+    "word": "株式(周辺15文字以内に買/売)"
+   },
+   {
+    "line_id": "L-001-03",
+    "word": "株式(周辺15文字以内に買/売)"
+   },
+   {
+    "line_id": "L-004-02",
+    "word": "株式(周辺15文字以内に買/売)"
+   }
+  ],
+  "stale_source_hits": 0,
+  "stale_source_hits_by_kind": {
+   "timed": 0,
+   "date_only": 0
+  },
+  "unknown_published_at_hits": 0,
+  "stale_check_skipped": 0,
+  "inference_dropped": 0,
+  "inference_company_name_removed": {
+   "count": 3,
+   "removed": [
+    {
+     "article_id": "ART-2026-12-01-001",
+     "hits": [
+      {
+       "field": "check_metric",
+       "company_name": "日本郵船株式会社",
+       "matched_word": "日本郵船",
+       "alias": null
+      }
+     ]
+    },
+    {
+     "article_id": "ART-2026-12-01-002",
+     "hits": [
+      {
+       "field": "check_metric",
+       "company_name": "フューチャー株式会社",
+       "matched_word": "フュチャ",
+       "alias": null
+      }
+     ]
+    },
+    {
+     "article_id": "ART-2026-12-01-004",
+     "hits": [
+      {
+       "field": "falsifier",
+       "company_name": "ＮＳユナイテッド海運株式会社",
+       "matched_word": "NSユナイテッド海運",
+       "alias": null
+      },
+      {
+       "field": "check_metric",
+       "company_name": "ＮＳユナイテッド海運株式会社",
+       "matched_word": "NSユナイテッド海運",
+       "alias": null
+      }
+     ]
+    }
+   ]
+  },
+  "inference_company_name_check_skipped": false,
+  "hypothesis_violations": 0,
+  "unverified_reasons": {},
+  "ticker_crosscheck": "applied",
+  "edinet_doclist_partial": [],
+  "edinet_published_at_overwritten": 10,
+  "edinet_other_url_hits": 0,
+  "edinet_doc_files": {
+   "SRC-001": {
+    "files": [
+     "XBRL/PublicDoc/0101010_honbun_jptoo020000-ton-001_E04235-000_2026-12-01_01_2026-12-01_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jptoo020000-ton-001_E04235-000_2026-12-01_01_2026-12-01_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-002": {
+    "files": [
+     "XBRL/PublicDoc/0100010_honbun_jptoo040000-pst-001_E04239-000_2026-12-01_01_2026-12-01_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jptoo040000-pst-001_E04239-000_2026-12-01_01_2026-12-01_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-003": {
+    "files": [
+     "XBRL/PublicDoc/0101010_honbun_jpcrp050300-esr-001_E04751-000_2026-11-30_01_2026-11-30_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp050300-esr-001_E04751-000_2026-11-30_01_2026-11-30_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-004": {
+    "files": [
+     "XBRL/PublicDoc/0100010_honbun_jpcrp050300-esr-001_E03314-000_2026-12-01_01_2026-12-01_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp050300-esr-001_E03314-000_2026-12-01_01_2026-12-01_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-005": {
+    "files": [
+     "XBRL/PublicDoc/0101010_honbun_jpcrp050300-esr-001_E31741-000_2026-12-01_01_2026-12-01_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp050300-esr-001_E31741-000_2026-12-01_01_2026-12-01_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-006": {
+    "files": [
+     "XBRL/PublicDoc/0101010_honbun_jpcrp050300-esr-001_E05033-000_2026-11-30_01_2026-11-30_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp050300-esr-001_E05033-000_2026-11-30_01_2026-11-30_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-007": {
+    "files": [
+     "XBRL/PublicDoc/0100010_honbun_jpcrp050300-esr-001_E01212-000_2026-12-01_01_2026-12-01_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp050300-esr-001_E01212-000_2026-12-01_01_2026-12-01_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-008": {
+    "files": [
+     "XBRL/PublicDoc/0101010_honbun_jpcrp050300-esr-001_E02238-000_2026-12-01_01_2026-12-01_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp050300-esr-001_E02238-000_2026-12-01_01_2026-12-01_ixbrl.htm"
+    ],
+    "fallback": false
+   }
+  },
+  "edinet_view_url_count": 10,
+  "attribution_overwritten": 35,
+  "attribution_generation_skipped": 0,
+  "baseline_late": false,
+  "slot_expected": "noon",
+  "slot_mismatch": false,
+  "source_usage_invalid_hits": 0,
+  "source_policy_applied": true,
+  "source_policy_overwritten": 10,
+  "source_policy_unlisted_domains": [],
+  "market_open_source": "calendar",
+  "market_open_overwritten": true,
+  "market_open_reported": null,
+  "codelist_unavailable": false,
+  "baseline_date_check_skipped": 0,
+  "evidence_filer_name_overridden": 4,
+  "evidence_doc_type_overridden": 4,
+  "impact_kind_overridden": 1,
+  "impact_kind_source_counts": {
+   "edinet_doctype": 1,
+   "edinet_doctype_unmapped": 3
+  },
+  "impact_kind_undetermined_by_doc_type": {
+   "290": 1,
+   "180": 2
+  },
+  "edinet_url_unparsed": 0,
+  "edinet_doclist_unavailable": false,
+  "horizon_overridden": 4,
+  "deadline_uncomputable": 0,
+  "horizon_recount_mismatch": 0,
+  "horizon_recount_skipped": 0,
+  "tob_side_subject_code_missing": 0,
+  "check11_removed": [],
+  "name_match_stage": {
+   "raw": 4,
+   "nfkc": 0,
+   "match_name": 0
+  },
+  "check11_longer_name_check_skipped": 0,
+  "check37_removed": [],
+  "check37_line_ids_trimmed": [],
+  "primary_line_ids_trimmed": [],
+  "corrections_removed": 0,
+  "deprecated_keys_removed": {
+   "direction": 0,
+   "evidence_excerpt": 0,
+   "falsifier": 0
+  },
+  "field_type_invalid_removed": [],
+  "industry_pick_field_type_invalid_removed": [],
+  "published_date_not_found": {
+   "count": 0,
+   "source_ids": [],
+   "reasons": {},
+   "dropped_line_ids": []
+  },
+  "published_timed_date_not_found": {
+   "count": 0,
+   "source_ids": [],
+   "reasons": {},
+   "dropped_line_ids": []
+  },
+  "published_at_unverified_hits": 0,
+  "published_at_unverified_sources": [],
+  "sources_published_at_null": {
+   "count": 0,
+   "source_ids": []
+  },
+  "number_coverage": {
+   "text_number_tokens": 80,
+   "numbers_declared": 49,
+   "gap": 31,
+   "by_mark": {
+    "source_number_match": {
+     "text_number_tokens": 80,
+     "numbers_declared": 49
+    },
+    "explainer": {
+     "text_number_tokens": 0,
+     "numbers_declared": 0
+    }
+   }
+  },
+  "rerun_detected": false,
+  "date_only_number_lines": {
+   "count": 5,
+   "line_ids": [
+    "L-001-01",
+    "L-001-08",
+    "L-002-06",
+    "L-003-01",
+    "L-003-02"
+   ]
+  },
+  "self_declared_unverified": {
+   "count": 0,
+   "line_ids": []
+  },
+  "banned_word_hits": [],
+  "speculative_word_counts": {
+   "relation_text": {
+    "恩恵": 0,
+    "見込まれる": 0,
+    "意識される": 0,
+    "なりやすい": 0
+   },
+   "impact_reason": {
+    "恩恵": 0,
+    "見込まれる": 0,
+    "意識される": 0,
+    "なりやすい": 0
+   }
+  },
+  "change_verified_lines_by_section": {
+   "big": 7,
+   "change": 8,
+   "ripple": 4,
+   "deep": 6
+  },
+  "recent_headlines_failed": false,
+  "published_date_only_sources": {
+   "count": 2,
+   "source_ids": [
+    "SRC-EDINET-LIST",
+    "SRC-EDINET-LIST-PREV"
+   ]
+  },
+  "empty_title_or_url_refs": {
+   "count": 0,
+   "line_ids": []
+  },
+  "reported_without_source": {
+   "count": 0,
+   "line_ids": []
+  },
+  "excerpt_spans_lines": {
+   "count": 0,
+   "line_ids": []
+  },
+  "excerpt_line_check_skipped": {
+   "count": 0,
+   "source_ids": []
+  },
+  "excerpt_check_log": {
+   "status": "ok",
+   "problems": {
+    "unreadable_lines": 0,
+    "other_edition_lines": 0
+   },
+   "run_count": 1,
+   "first_run_at": "2026-12-01T13:14:10.848713+09:00",
+   "last_run_at": "2026-12-01T13:14:10.848713+09:00",
+   "edited_after_last_check": false,
+   "removed_line_ids": [],
+   "added_line_ids": [],
+   "changed_marks": [],
+   "numbers_removed": [],
+   "last_counts": {
+    "ok": 25,
+    "spans_lines": 0,
+    "excerpt_not_found": 0,
+    "number_missing": 0,
+    "skipped": 0,
+    "body_check_failed": 0,
+    "reported_source_not_snippet": 0
+   },
+   "last_exit_code": 0
+  },
+  "upper_trading_between": [
+   {
+    "hypothesis_id": "2026-12-01-noon-1",
+    "company_name": "日本郵船株式会社",
+    "submitted_at": "2026-12-01T11:38:00+09:00",
+    "baseline_point": "2026-12-01T13:14:15.664629+09:00",
+    "trading_minutes": 44,
+    "reason": null
+   },
+   {
+    "hypothesis_id": "2026-12-01-noon-2",
+    "company_name": "ＮＳユナイテッド海運株式会社",
+    "submitted_at": "2026-12-01T12:12:00+09:00",
+    "baseline_point": "2026-12-01T13:14:15.664629+09:00",
+    "trading_minutes": 44,
+    "reason": null
+   },
+   {
+    "hypothesis_id": "2026-12-01-noon-3",
+    "company_name": "フューチャー株式会社",
+    "submitted_at": "2026-12-01T13:02:00+09:00",
+    "baseline_point": "2026-12-01T13:14:15.664629+09:00",
+    "trading_minutes": 12,
+    "reason": null
+   },
+   {
+    "hypothesis_id": "2026-12-01-noon-4",
+    "company_name": "株式会社コシダカホールディングス",
+    "submitted_at": "2026-12-01T11:52:00+09:00",
+    "baseline_point": "2026-12-01T13:14:15.664629+09:00",
+    "trading_minutes": 44,
+    "reason": null
+   }
+  ],
+  "unregistered_numbers": {
+   "lines_with_unregistered": 1,
+   "total_unregistered": 2,
+   "excluded_date_time_tokens": 36,
+   "lines": [
+    {
+     "line_id": "L-004-04",
+     "values": [
+      "2",
+      "3"
+     ]
+    }
+   ]
+  },
+  "short_excerpts": {
+   "threshold": 3,
+   "count": 0,
+   "zero_letter_count": 0,
+   "lines": []
+  },
+  "reported_name_in_snippet": [],
+  "relation_text_role_mismatch": [
+   {
+    "hypothesis_id": "2026-12-01-noon-2",
+    "company_name": "ＮＳユナイテッド海運株式会社",
+    "word": "公開買付けの対象",
+    "evidence_role": "filer_self",
+    "tob_side": null
+   }
+  ],
+  "industry_picks_not_shown": [],
+  "industries_shown_status": "ok",
+  "source_body_check": {
+   "machine_saved": {
+    "count": 0,
+    "source_ids": []
+   },
+   "not_machine_saved": {
+    "count": 0,
+    "source_ids": []
+   },
+   "reconvert_mismatch": {
+    "count": 0,
+    "source_ids": [],
+    "details": []
+   },
+   "reconvert_skipped": {
+    "count": 0,
+    "source_ids": []
+   }
+  },
+  "source_body_downgraded": {
+   "count": 0,
+   "line_ids": [],
+   "by_reason": {}
+  },
+  "reported_source_not_snippet": {
+   "count": 0,
+   "line_ids": []
+  },
+  "reported_relation_text_mismatch": {
+   "count": 0,
+   "hypothesis_ids": []
+  },
+  "recent_editions_index_unavailable": false,
+  "recent_editions_unreadable": [],
+  "cross_edition_duplicates": {
+   "count": 0,
+   "duplicates": []
+  },
+  "followup_counts": {
+   "followup": 0,
+   "not_followup": 5
+  },
+  "followup_without_new_source": {
+   "count": 0,
+   "article_ids": []
+  },
+  "url_normalized_matches": {
+   "count": 0,
+   "matches": []
+  },
+  "followup_headline_mismatch": {
+   "count": 0,
+   "articles": []
+  },
+  "industry_picks_discarded": 0,
+  "industry_picks_total": 3,
+  "industry_examples_total": 1,
+  "industry_example_violations": {
+   "total": 0,
+   "reasons": {}
+  },
+  "ai_written_examples_discarded": 0,
+  "slot_violations": {
+   "total": 0,
+   "reasons": {}
+  },
+  "short_name_match_count": {
+   "count": 0,
+   "names": []
+  },
+  "allowed_industries_count": 30,
+  "legacy_substring_rule_dropped": {
+   "count": 0,
+   "names": []
+  },
+  "generic_name_dropped": {
+   "count": 0,
+   "names": []
+  }
+ }
+}
