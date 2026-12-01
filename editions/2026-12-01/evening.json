@@ -1,0 +1,1607 @@
+{
+ "schema_version": 2,
+ "edition_id": "2026-12-01-evening",
+ "date": "2026-12-01",
+ "slot": "evening",
+ "generated_at": "2026-12-01T17:12:43.725541+09:00",
+ "market_open": true,
+ "baseline": {
+  "date": "2026-12-02",
+  "price_type": "next_open"
+ },
+ "sources": [
+  {
+   "source_id": "SRC-EDINET-LIST",
+   "url": "https://api.edinet-fsa.go.jp/api/v2/documents.json?date=2026-12-01&type=2",
+   "publisher": "金融庁",
+   "publisher_type": "company_disclosure",
+   "title": "EDINET 書類一覧（2026年12月1日）",
+   "published_at": "2026-12-01",
+   "fetched_at": "2026-12-01T17:08:04+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "f3f73eca44bf1cc518a7e9c8a62dd2929d5c219605961a1cb9815ad5248b6198",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/）をもとに本サイト作成",
+   "published_date_only": true,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/"
+  },
+  {
+   "source_id": "SRC-EDINET-LIST-PREV",
+   "url": "https://api.edinet-fsa.go.jp/api/v2/documents.json?date=2026-11-30&type=2",
+   "publisher": "金融庁",
+   "publisher_type": "company_disclosure",
+   "title": "EDINET 書類一覧（2026年11月30日）",
+   "published_at": "2026-11-30",
+   "fetched_at": "2026-12-01T17:08:11+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "b013937101e32edf306a98570ebe27d0e56e70b91bca1b6f8a1c53412311bc40",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/）をもとに本サイト作成",
+   "published_date_only": true,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/"
+  },
+  {
+   "source_id": "SRC-001",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZL7F?type=1",
+   "publisher": "株式会社データホライゾン",
+   "publisher_type": "company_disclosure",
+   "title": "意見表明報告書（株式会社データホライゾン）",
+   "published_at": "2026-12-01T16:12:00+09:00",
+   "fetched_at": "2026-12-01T17:08:33+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "4b4814dae743523600e7e948d181831ac3c52250c905b35f49810bdad965ce0a",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL7F）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL7F）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL7F"
+  },
+  {
+   "source_id": "SRC-003",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZL6A?type=1",
+   "publisher": "株式会社トライアルホールディングス",
+   "publisher_type": "company_disclosure",
+   "title": "臨時報告書（株式会社トライアルホールディングス）",
+   "published_at": "2026-12-01T15:30:00+09:00",
+   "fetched_at": "2026-12-01T17:08:46+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "182ec8e6a091229b61aa7dce48c41dfe297f2de699814f8a80dff8f486fff0cd",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL6A）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL6A）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL6A"
+  },
+  {
+   "source_id": "SRC-004",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZL5A?type=1",
+   "publisher": "株式会社セプテーニ・ホールディングス",
+   "publisher_type": "company_disclosure",
+   "title": "臨時報告書（株式会社セプテーニ・ホールディングス）",
+   "published_at": "2026-12-01T15:33:00+09:00",
+   "fetched_at": "2026-12-01T17:08:52+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "96f26438e7378c86d876cc03f1692eeead3cda0523b5c802122c33d0cdd64282",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL5A）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL5A）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL5A"
+  },
+  {
+   "source_id": "SRC-005",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZL4D?type=1",
+   "publisher": "ヒビノ株式会社",
+   "publisher_type": "company_disclosure",
+   "title": "臨時報告書（ヒビノ株式会社）",
+   "published_at": "2026-12-01T13:24:00+09:00",
+   "fetched_at": "2026-12-01T17:08:58+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "d7bcc5866d975bbc33a2a83de4fc6116f59f67bfbbda0f22951c9db3d6995298",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL4D）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL4D）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL4D"
+  },
+  {
+   "source_id": "SRC-006",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZL02?type=1",
+   "publisher": "オリエンタルチエン工業株式会社",
+   "publisher_type": "company_disclosure",
+   "title": "臨時報告書（オリエンタルチエン工業株式会社）",
+   "published_at": "2026-12-01T15:57:00+09:00",
+   "fetched_at": "2026-12-01T17:09:03+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "a5cad855ca35a6dc6d059d7294989b2e7312bc95d4195754813e6140f262a8be",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL02）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL02）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL02"
+  },
+  {
+   "source_id": "SRC-007",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZL6J?type=1",
+   "publisher": "株式会社レスター",
+   "publisher_type": "company_disclosure",
+   "title": "臨時報告書（株式会社レスター）",
+   "published_at": "2026-12-01T16:03:00+09:00",
+   "fetched_at": "2026-12-01T17:09:09+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "00022fd98b759c6a4e5b2e861835a7adc86b8a62e86a4c163bc03b069e81e6be",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL6J）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL6J）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL6J"
+  },
+  {
+   "source_id": "SRC-008",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZL30?type=1",
+   "publisher": "ブリッジコンサルティンググループ株式会社",
+   "publisher_type": "company_disclosure",
+   "title": "臨時報告書（ブリッジコンサルティンググループ株式会社）",
+   "published_at": "2026-12-01T15:32:00+09:00",
+   "fetched_at": "2026-12-01T17:09:15+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "f2e140670c5fb0503cd15223ec23de2a238e70dffdbe82e0582c7e42d186b395",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL30）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL30）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL30"
+  },
+  {
+   "source_id": "SRC-009",
+   "url": "https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf",
+   "publisher": "財務省",
+   "publisher_type": "government_statistics",
+   "title": "四半期別法人企業統計調査(令和8年7-9月期)",
+   "published_at": "2026-12-01",
+   "fetched_at": "2026-12-01T17:09:38+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "2b9ddfd1d953242221b052c9e77ca81270fd185748854bc530c44202df198c1c",
+   "usage": "quotable",
+   "attribution": "出典：財務省「四半期別法人企業統計調査(令和8年7-9月期)」（https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf）",
+   "processing_note": "財務省「四半期別法人企業統計調査(令和8年7-9月期)」（https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf）をもとに本サイト作成",
+   "published_date_only": true,
+   "view_url": null
+  }
+ ],
+ "sections": [
+  {
+   "section_id": "big",
+   "title": "大きな出来事",
+   "articles": [
+    {
+     "article_id": "ART-2026-12-01-001",
+     "event_id": "EVT-2026-12-01-001",
+     "headline": "7〜9月の会社のもうけ、前年より12.0％増えて30兆円台：製造業は46.1％増、製造業以外は7.5％減（財務省の法人企業統計）",
+     "lines": [
+      {
+       "line_id": "L-001-01",
+       "text": "財務省は12月1日、7〜9月期の法人企業統計調査の結果を公表した。金融業・保険業を除く会社の売上高は、前年同期より5.9％増えて401兆円台だった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 5.9,
+         "unit": "%",
+         "label": "売上高の前年同期比"
+        },
+        {
+         "value": 401,
+         "unit": "兆円",
+         "label": "売上高（兆円の位）"
+        }
+       ],
+       "source_ref": "SRC-009",
+       "excerpt": "売上高 Sales 0.5 0.7 1.1 5.9 5.9 401 兆",
+       "attribution": "出典：財務省「四半期別法人企業統計調査(令和8年7-9月期)」（https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf）",
+       "processing_note": "財務省「四半期別法人企業統計調査(令和8年7-9月期)」（https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-02",
+       "text": "経常利益は、本業のもうけに、利息や配当の受け取り・支払いなどを足し引きした、会社のふだんのもうけを表す数字である。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-03",
+       "text": "経常利益は前年同期より12.0％増え、30兆円台だった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 12.0,
+         "unit": "%",
+         "label": "経常利益の前年同期比"
+        },
+        {
+         "value": 30,
+         "unit": "兆円",
+         "label": "経常利益（兆円の位）"
+        }
+       ],
+       "source_ref": "SRC-009",
+       "excerpt": "経常利益 Ordinary Profits 19.7 4.7 14.6 24.6 12.0 30 兆",
+       "attribution": "出典：財務省「四半期別法人企業統計調査(令和8年7-9月期)」（https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf）",
+       "processing_note": "財務省「四半期別法人企業統計調査(令和8年7-9月期)」（https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-04",
+       "text": "経常利益を製造業に限ると、前年同期より46.1％増えた。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 46.1,
+         "unit": "%",
+         "label": "製造業の経常利益の前年同期比"
+        }
+       ],
+       "source_ref": "SRC-009",
+       "excerpt": "製造業 Manufacturing 23.4 0.9 42.9 57.0 46.1",
+       "attribution": "出典：財務省「四半期別法人企業統計調査(令和8年7-9月期)」（https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf）",
+       "processing_note": "財務省「四半期別法人企業統計調査(令和8年7-9月期)」（https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-05",
+       "text": "一方、製造業以外（非製造業）の経常利益は、前年同期より7.5％減った。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": -7.5,
+         "unit": "%",
+         "label": "非製造業の経常利益の前年同期比"
+        }
+       ],
+       "source_ref": "SRC-009",
+       "excerpt": "非製造業 Non-manufacturing 17.6 7.1 1.4 9.8 ▲ 7.5",
+       "attribution": "出典：財務省「四半期別法人企業統計調査(令和8年7-9月期)」（https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf）",
+       "processing_note": "財務省「四半期別法人企業統計調査(令和8年7-9月期)」（https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-06",
+       "text": "設備投資（ソフトウェアを含む）は、前年同期より5.4％増えて14兆円台だった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 5.4,
+         "unit": "%",
+         "label": "設備投資の前年同期比"
+        },
+        {
+         "value": 14,
+         "unit": "兆円",
+         "label": "設備投資（兆円の位）"
+        }
+       ],
+       "source_ref": "SRC-009",
+       "excerpt": "設備投資 Investment in plant and equipment 2.9 6.5 0.0 1.6 5.4 14 兆",
+       "attribution": "出典：財務省「四半期別法人企業統計調査(令和8年7-9月期)」（https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf）",
+       "processing_note": "財務省「四半期別法人企業統計調査(令和8年7-9月期)」（https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-07",
+       "text": "季節による変動をならした前の期との比較では、経常利益は8.4％減った。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": -8.4,
+         "unit": "%",
+         "label": "経常利益の季節調整済前期比"
+        }
+       ],
+       "source_ref": "SRC-009",
+       "excerpt": "経常利益 Ordinary Profits 6.8 2.7 5.2 12.1 ▲ 8.4",
+       "attribution": "出典：財務省「四半期別法人企業統計調査(令和8年7-9月期)」（https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf）",
+       "processing_note": "財務省「四半期別法人企業統計調査(令和8年7-9月期)」（https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-08",
+       "text": "法人企業統計は、国内の会社の売上や利益、設備投資を、四半期ごとにまとめた国の統計である。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-12-01-001-1",
+       "text": "製造業の利益の伸びが続けば、製造業向けの部品や装置を作る業種の受注にも遅れて表れる可能性がある。",
+       "falsifier": "10〜12月期の製造業の経常利益が前年同期を下回れば、この見方は成り立たない。",
+       "check_metric": "財務省 法人企業統計調査 令和8年10-12月期の製造業の経常利益",
+       "check_by": "2027-03-10"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    }
+   ]
+  },
+  {
+   "section_id": "change",
+   "title": "新しい変化",
+   "articles": [
+    {
+     "article_id": "ART-2026-12-01-002",
+     "event_id": "EVT-2026-12-01-002",
+     "headline": "トライアルホールディングス、Ａ種優先株式を1株368,000円で発行へ：手取金のうち35,000百万円を新しい店の設備投資に（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-002-01",
+       "text": "トライアルホールディングスは12月1日、第三者割当でＡ種優先株式を発行することを決議したとする臨時報告書を提出した。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 100000,
+         "unit": "株",
+         "label": "件数（発行するＡ種優先株式の数）"
+        }
+       ],
+       "source_ref": "SRC-003",
+       "excerpt": "第三者割当の方法により、Crimson White Investment Pte. Ltd.にＡ種優先株式100,000株を割り当てます。",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL6A）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL6A）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-02",
+       "text": "第三者割当は、決めた相手だけに新しい株を買ってもらい、お金を集めるやり方である。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-03",
+       "text": "発行価格は1株につき368,000円である。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 368000,
+         "unit": "円",
+         "label": "Ａ種優先株式の1株の発行価格"
+        }
+       ],
+       "source_ref": "SRC-003",
+       "excerpt": "発行価格（払込金額）　　１株につき368,000円",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL6A）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL6A）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-04",
+       "text": "Ａ種優先株式の発行価額の総額は36,800,000,000円である。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 36800000000,
+         "unit": "円",
+         "label": "Ａ種優先株式の発行価額の総額"
+        }
+       ],
+       "source_ref": "SRC-003",
+       "excerpt": "発行価額の総額　　　　　36,800,000,000円",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL6A）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL6A）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-05",
+       "text": "書類によると、このＡ種優先株式を持つ株主は、株主総会で議決権を使えず、剰余金の配当も受けない。代わりに、会社が買い戻すときなどの金額は、年利9.5％の複利で積み上がる決まりになっている。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 9.5,
+         "unit": "%",
+         "label": "累積総額の計算に使う年利"
+        }
+       ],
+       "source_ref": "SRC-003",
+       "excerpt": "年利9.5％で１年毎の複利計算により累積した元利合計額をいう",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL6A）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL6A）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-06",
+       "text": "集めたお金の使い道として、スーパーセンターを中心とする新規出店の設備投資に35,000百万円を充てる予定とされている。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 35000,
+         "unit": "百万円",
+         "label": "新規出店に係る設備投資に充てる金額"
+        }
+       ],
+       "source_ref": "SRC-003",
+       "excerpt": "スーパーセンターを中心とする新規出店に係る設備投資35,000",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL6A）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL6A）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-07",
+       "text": "製造インフラ等の拡充と業界再編等に係る戦略的投資には、10,000百万円を充てる予定とされている。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 10000,
+         "unit": "百万円",
+         "label": "戦略的投資に充てる金額"
+        }
+       ],
+       "source_ref": "SRC-003",
+       "excerpt": "製造インフラ等の拡充及び業界再編等に係る戦略的投資10,000",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL6A）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL6A）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-08",
+       "text": "優先株式は、配当や会社が解散したときの財産の分配などで、ふつうの株と違う決まりを付けた株である。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-12-01-002-1",
+       "text": "小売業で大型店の新規出店に向けた資金集めが続けば、店舗の建設や設備を手がける業種の仕事が増える可能性がある。",
+       "falsifier": "法人企業統計で、卸売業・小売業の設備投資の前年同期比が10〜12月期も減少のままなら、この見方は成り立たない。",
+       "check_metric": "財務省 法人企業統計調査 令和8年10-12月期の卸売業、小売業の設備投資",
+       "check_by": "2027-03-10"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    },
+    {
+     "article_id": "ART-2026-12-01-003",
+     "event_id": "EVT-2026-12-01-003",
+     "headline": "続報：データホライゾン、日本生命保険の公開買付けに賛同し応募を勧める意見：1株1,869円、期間は2027年1月18日まで（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-003-01",
+       "text": "データホライゾンは12月1日、日本生命保険による同社株の公開買付けについて、意見表明報告書を提出した。11月30日の取締役会で、公開買付けに賛同する意見を表明すると決めた。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 30,
+         "unit": "日",
+         "label": "日付（取締役会決議日）"
+        }
+       ],
+       "source_ref": "SRC-001",
+       "excerpt": "当社は、2026年11月30日開催の当社取締役会において、下記「(2）意見の根拠及び理由」に記載の根拠及び理由に基づき、本公開買付けに賛同する旨の意見を表明する",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL7F）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL7F）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-003-02",
+       "text": "公開買付けは、決めた値段と期間で、株主から株を買い集める手続きである。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-003-03",
+       "text": "買付けの値段は、普通株式1株につき1,869円である。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 1869,
+         "unit": "円",
+         "label": "普通株式1株の買付け等の価格"
+        }
+       ],
+       "source_ref": "SRC-001",
+       "excerpt": "普通株式１株につき　金1,869円",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL7F）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL7F）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-003-04",
+       "text": "買付けの期間は12月1日から2027年1月18日までの30営業日である。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 30,
+         "unit": "営業日",
+         "label": "買付け等の期間"
+        }
+       ],
+       "source_ref": "SRC-001",
+       "excerpt": "2026年12月１日（火曜日）から2027年１月18日（月曜日）まで（30営業日）",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL7F）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL7F）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-003-05",
+       "text": "親会社のディー・エヌ・エーは、持っている6,535,300株（所有割合51.32％）を、この公開買付けに応募しない契約を結んでいる。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 6535300,
+         "unit": "株",
+         "label": "ディー・エヌ・エーが所有する株数"
+        },
+        {
+         "value": 51.32,
+         "unit": "%",
+         "label": "ディー・エヌ・エーの所有割合"
+        }
+       ],
+       "source_ref": "SRC-001",
+       "excerpt": "同社が所有する当社株式の全て（6,535,300株、所有割合51.32％",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL7F）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL7F）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-003-06",
+       "text": "買付けの予定数の下限は1,953,500株（所有割合15.34％）とされている。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 1953500,
+         "unit": "株",
+         "label": "買付予定数の下限"
+        },
+        {
+         "value": 15.34,
+         "unit": "%",
+         "label": "買付予定数の下限の所有割合"
+        }
+       ],
+       "source_ref": "SRC-001",
+       "excerpt": "買付予定数の下限（1,953,500株、所有割合15.34％）",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL7F）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL7F）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    },
+    {
+     "article_id": "ART-2026-12-01-004",
+     "event_id": "EVT-2026-12-01-004",
+     "headline": "レスター、台湾の発電の子会社の持分80％を譲渡へ：約19億円を特別利益に計上する見込み（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-004-01",
+       "text": "レスターは12月1日の取締役会で、台湾で発電事業を営む子会社の全出資持分のうち、80％相当を譲渡することを決議した。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 80,
+         "unit": "%",
+         "label": "譲渡する出資持分の割合"
+        }
+       ],
+       "source_ref": "SRC-007",
+       "excerpt": "当社の特定子会社であるVITEC ENERGY TAIWAN CO.,LTD.の全出資持分のうち80%相当を譲渡することを決議いたしました",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL6J）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL6J）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-004-02",
+       "text": "この子会社の資本金は300,000千台湾ドルである。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 300000,
+         "unit": "千台湾ドル",
+         "label": "子会社の資本金"
+        }
+       ],
+       "source_ref": "SRC-007",
+       "excerpt": "④　資本金　　　：300,000千台湾ドル",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL6J）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL6J）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-004-03",
+       "text": "この譲渡により、2027年3月期の個別決算で約19億円を特別利益に計上する見込みとしている。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 19,
+         "unit": "億円",
+         "label": "特別利益の見込み額"
+        }
+       ],
+       "source_ref": "SRC-007",
+       "excerpt": "約19億円（概算）を特別利益に計上する見込みです",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL6J）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL6J）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-004-04",
+       "text": "特別利益は、ふだんの営業とは別に、資産の売却などで一時的に生じた利益のことである。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-12-01-004-1",
+       "text": "電子部品の商社が発電などの周辺事業を手放す動きが続けば、卸売業では本業への資金の集中が進む可能性がある。",
+       "falsifier": "譲渡の実行予定の2027年2月末までに譲渡が中止されれば、この見方は成り立たない。",
+       "check_metric": "EDINET 臨時報告書（譲渡の実行・中止の報告）",
+       "check_by": "2027-03-31"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    }
+   ]
+  },
+  {
+   "section_id": "ripple",
+   "title": "波及を追う",
+   "articles": [
+    {
+     "article_id": "ART-2026-12-01-005",
+     "event_id": "EVT-2026-12-01-005",
+     "headline": "波及を追う：業種で分かれた7〜9月のもうけ──情報通信機械は経常利益365.8％増、電気業は50.1％減（財務省の法人企業統計）",
+     "lines": [
+      {
+       "line_id": "L-005-01",
+       "text": "情報通信機械（通信機器や電子計算機などを作る業種）の売上高は、前年同期より31.6％増えて115,478億円だった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 115478,
+         "unit": "億円",
+         "label": "情報通信機械の売上高"
+        },
+        {
+         "value": 31.6,
+         "unit": "%",
+         "label": "情報通信機械の売上高の前年同期比"
+        }
+       ],
+       "source_ref": "SRC-009",
+       "excerpt": "情報通信機械 87,773 -1.0 90,149 2.8 103,432 8.7 100,502 22.2 115,478 31.6",
+       "attribution": "出典：財務省「四半期別法人企業統計調査(令和8年7-9月期)」（https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf）",
+       "processing_note": "財務省「四半期別法人企業統計調査(令和8年7-9月期)」（https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-02",
+       "text": "同じ業種の経常利益は、前年同期より365.8％増えて40,152億円だった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 40152,
+         "unit": "億円",
+         "label": "情報通信機械の経常利益"
+        },
+        {
+         "value": 365.8,
+         "unit": "%",
+         "label": "情報通信機械の経常利益の前年同期比"
+        }
+       ],
+       "source_ref": "SRC-009",
+       "excerpt": "情報通信機械 8,619 24.9 11,570 52.9 24,929 174.7 30,992 171.2 40,152 365.8",
+       "attribution": "出典：財務省「四半期別法人企業統計調査(令和8年7-9月期)」（https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf）",
+       "processing_note": "財務省「四半期別法人企業統計調査(令和8年7-9月期)」（https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-03",
+       "text": "同じ業種の設備投資も、前年同期より30.3％増えて5,096億円だった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 5096,
+         "unit": "億円",
+         "label": "情報通信機械の設備投資"
+        },
+        {
+         "value": 30.3,
+         "unit": "%",
+         "label": "情報通信機械の設備投資の前年同期比"
+        }
+       ],
+       "source_ref": "SRC-009",
+       "excerpt": "情報通信機械 3,910 -43.2 4,042 -38.2 5,287 -18.5 3,603 -29.3 5,096 30.3",
+       "attribution": "出典：財務省「四半期別法人企業統計調査(令和8年7-9月期)」（https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf）",
+       "processing_note": "財務省「四半期別法人企業統計調査(令和8年7-9月期)」（https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-04",
+       "text": "輸送用機械（自動車などを作る業種）の経常利益は、前年同期より23.0％増えて26,589億円だった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 26589,
+         "unit": "億円",
+         "label": "輸送用機械の経常利益"
+        },
+        {
+         "value": 23.0,
+         "unit": "%",
+         "label": "輸送用機械の経常利益の前年同期比"
+        }
+       ],
+       "source_ref": "SRC-009",
+       "excerpt": "輸 送 用 機 械 21,614 -14.0 23,293 -6.4 16,407 18.8 41,607 50.6 26,589 23.0",
+       "attribution": "出典：財務省「四半期別法人企業統計調査(令和8年7-9月期)」（https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf）",
+       "processing_note": "財務省「四半期別法人企業統計調査(令和8年7-9月期)」（https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-05",
+       "text": "電気業の売上高は前年同期より14.9％増えて119,910億円だった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 119910,
+         "unit": "億円",
+         "label": "電気業の売上高"
+        },
+        {
+         "value": 14.9,
+         "unit": "%",
+         "label": "電気業の売上高の前年同期比"
+        }
+       ],
+       "source_ref": "SRC-009",
+       "excerpt": "電 気 業 104,353 -7.4 90,235 -7.6 101,046 -10.2 94,658 6.9 119,910 14.9",
+       "attribution": "出典：財務省「四半期別法人企業統計調査(令和8年7-9月期)」（https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf）",
+       "processing_note": "財務省「四半期別法人企業統計調査(令和8年7-9月期)」（https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-06",
+       "text": "一方、電気業の経常利益は前年同期より50.1％減って3,752億円だった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 3752,
+         "unit": "億円",
+         "label": "電気業の経常利益"
+        },
+        {
+         "value": -50.1,
+         "unit": "%",
+         "label": "電気業の経常利益の前年同期比"
+        }
+       ],
+       "source_ref": "SRC-009",
+       "excerpt": "電 気 業 7,524 10.5 3,690 -18.6 -154 -108.2 7,663 -28.4 3,752 -50.1",
+       "attribution": "出典：財務省「四半期別法人企業統計調査(令和8年7-9月期)」（https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf）",
+       "processing_note": "財務省「四半期別法人企業統計調査(令和8年7-9月期)」（https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-07",
+       "text": "電気業の設備投資は、前年同期より23.2％増えて9,790億円だった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 9790,
+         "unit": "億円",
+         "label": "電気業の設備投資"
+        },
+        {
+         "value": 23.2,
+         "unit": "%",
+         "label": "電気業の設備投資の前年同期比"
+        }
+       ],
+       "source_ref": "SRC-009",
+       "excerpt": "電 気 業 7,944 -0.7 8,173 0.7 15,019 18.0 9,218 18.2 9,790 23.2",
+       "attribution": "出典：財務省「四半期別法人企業統計調査(令和8年7-9月期)」（https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf）",
+       "processing_note": "財務省「四半期別法人企業統計調査(令和8年7-9月期)」（https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-08",
+       "text": "サービス業の経常利益は、前年同期より33.1％減って32,100億円だった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 32100,
+         "unit": "億円",
+         "label": "サービス業の経常利益"
+        },
+        {
+         "value": -33.1,
+         "unit": "%",
+         "label": "サービス業の経常利益の前年同期比"
+        }
+       ],
+       "source_ref": "SRC-009",
+       "excerpt": "サ ー ビ ス 業 47,979 31.8 49,659 20.7 43,082 -3.2 93,160 15.1 32,100 -33.1",
+       "attribution": "出典：財務省「四半期別法人企業統計調査(令和8年7-9月期)」（https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf）",
+       "processing_note": "財務省「四半期別法人企業統計調査(令和8年7-9月期)」（https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-09",
+       "text": "同じ統計の全体の数字が増えていても、業種ごとに見ると、増えた業種と減った業種が混ざっていることがある。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-12-01-005-1",
+       "text": "情報通信機械の設備投資の増加が続けば、製造装置や電子部品を作る業種の受注にも波及する可能性がある。",
+       "falsifier": "10〜12月期の情報通信機械の設備投資が前年同期を下回れば、この見方は成り立たない。",
+       "check_metric": "財務省 法人企業統計調査 令和8年10-12月期の情報通信機械の設備投資",
+       "check_by": "2027-03-10"
+      },
+      {
+       "inference_id": "INF-2026-12-01-005-2",
+       "text": "電気業では、売上が増えても燃料などの費用の動きによって利益が大きく変わりやすい可能性がある。",
+       "falsifier": "10〜12月期の電気業の経常利益が売上高と同じ方向に動けば、この見方は弱まる。",
+       "check_metric": "財務省 法人企業統計調査 令和8年10-12月期の電気業の売上高と経常利益",
+       "check_by": "2027-03-10"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    }
+   ]
+  },
+  {
+   "section_id": "deep",
+   "title": "深掘り",
+   "articles": [
+    {
+     "article_id": "ART-2026-12-01-006",
+     "event_id": "EVT-2026-12-01-006",
+     "headline": "深掘り：会社の形を変える届け出──セプテーニ・ホールディングスは10,782百万円で会社を取得、オリエンタルチエン工業は持株会社へ（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-006-01",
+       "text": "会社は、ほかの会社を買ったり、親会社を新しく作ったりして、グループの形を変えることがある。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-006-02",
+       "text": "セプテーニ・ホールディングスは、人材採用支援事業などを営むメディアハウスホールディングスの全株式を取得し、子会社にすることについて、臨時報告書を提出した。取得の対価は普通株式について10,782百万円である。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 10782,
+         "unit": "百万円",
+         "label": "普通株式の取得の対価"
+        }
+       ],
+       "source_ref": "SRC-004",
+       "excerpt": "株式会社メディアハウスホールディングスの普通株式10,782百万円",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL5A）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL5A）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-006-03",
+       "text": "メディアハウスホールディングスの2025年12月期の売上高は14,501百万円だった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 14501,
+         "unit": "百万円",
+         "label": "2025年12月期の売上高"
+        }
+       ],
+       "source_ref": "SRC-004",
+       "excerpt": "売上高8,221百万円11,379百万円14,501百万円",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL5A）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL5A）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-006-04",
+       "text": "オリエンタルチエン工業は、臨時株主総会の承認などを経て、単独株式移転で持株会社を作る予定である。持株会社の単元株式数は100株とする。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 100,
+         "unit": "株",
+         "label": "持株会社の1単元の株式数"
+        }
+       ],
+       "source_ref": "SRC-006",
+       "excerpt": "持株会社は、単元株制度を採用し、１単元の株式数を100株といたします。",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL02）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL02）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-006-05",
+       "text": "株式移転で交付する新しい株の数は、9月30日時点の発行済株式総数2,029,733株から自己株式81,595株を除いた数をもとにしている。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 2029733,
+         "unit": "株",
+         "label": "発行済株式総数"
+        },
+        {
+         "value": 81595,
+         "unit": "株",
+         "label": "自己株式数"
+        }
+       ],
+       "source_ref": "SRC-006",
+       "excerpt": "発行済株式総数2,029,733株から、同日時点の自己株式数81,595株を控除した数",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL02）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL02）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-006-06",
+       "text": "株式移転は、今の会社の株を新しく作る親会社の株と交換し、今の会社をその親会社の完全子会社にする手続きである。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-006-07",
+       "text": "ブリッジコンサルティンググループは、ジャパンインベストメントアドバイザーとの資本業務提携の契約について臨時報告書を提出した。相手の出資比率が15％以上の期間、相手は取締役の候補者を推薦する権利を持つ。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 15,
+         "unit": "%",
+         "label": "取締役候補者を推薦できる出資比率の条件"
+        }
+       ],
+       "source_ref": "SRC-008",
+       "excerpt": "JIAの当社に対する出資比率が15％以上である期間中、JIAは、当社の取締役",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL30）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL30）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-006-08",
+       "text": "ヒビノは、オーストラリアの子会社に追加で出資し、その資本金は29,510,000豪ドルになる予定である。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 29510000,
+         "unit": "豪ドル",
+         "label": "追加出資後の子会社の資本金（予定）"
+        }
+       ],
+       "source_ref": "SRC-005",
+       "excerpt": "④　資本金　　　：29,510,000豪ドル（一連の出資完了後の予定額）",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL4D）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL4D）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-12-01-006-1",
+       "text": "広告やネットの販売支援の業界で、中小企業の顧客を持つ会社を買い集める動きが続けば、業界の会社の数が減っていく可能性がある。",
+       "falsifier": "今後半年の臨時報告書で、この業界の子会社の取得の届け出が見られなければ、この見方は弱まる。",
+       "check_metric": "EDINET 臨時報告書（子会社取得）の件数",
+       "check_by": "2027-06-01"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    }
+   ]
+  }
+ ],
+ "baseline_late": false,
+ "verification": {
+  "script_version": "2.0.0",
+  "run_at": "2026-12-01T17:12:43.725541+09:00",
+  "first_run": {
+   "run_at": "2026-12-01T17:12:43.725541+09:00",
+   "baseline_late": false,
+   "market_open_reported": null,
+   "source_policy_overwritten": 10,
+   "generated_at_reported": null,
+   "generated_at_parsed": false,
+   "generated_at_drift_minutes": null,
+   "hypotheses_generated_at_reported": null,
+   "hypotheses_generated_at_parsed": false,
+   "hypotheses_generated_at_drift_minutes": null
+  },
+  "lines_total": 43,
+  "passed": 34,
+  "unverified": 0,
+  "reported_unverified": 0,
+  "explainer": 9,
+  "recommendation_stop_hits": 0,
+  "recommendation_stop_removed": 0,
+  "recommendation_warn_hits": 1,
+  "recommendation_warnings": [
+   {
+    "line_id": "L-003-03",
+    "word": "株式(周辺15文字以内に買/売)"
+   }
+  ],
+  "stale_source_hits": 0,
+  "stale_source_hits_by_kind": {
+   "timed": 0,
+   "date_only": 0
+  },
+  "unknown_published_at_hits": 0,
+  "stale_check_skipped": 0,
+  "inference_dropped": 0,
+  "inference_company_name_removed": {
+   "count": 1,
+   "removed": [
+    {
+     "article_id": "ART-2026-12-01-003",
+     "hits": [
+      {
+       "field": "check_metric",
+       "company_name": "株式会社データホライゾン",
+       "matched_word": "デタホライゾン",
+       "alias": null
+      }
+     ]
+    }
+   ]
+  },
+  "inference_company_name_check_skipped": false,
+  "hypothesis_violations": 0,
+  "unverified_reasons": {},
+  "ticker_crosscheck": "applied",
+  "edinet_doclist_partial": [],
+  "edinet_published_at_overwritten": 9,
+  "edinet_other_url_hits": 0,
+  "edinet_doc_files": {
+   "SRC-001": {
+    "files": [
+     "XBRL/PublicDoc/0100010_honbun_jptoo040000-pst-001_E21553-000_2026-12-01_01_2026-12-01_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jptoo040000-pst-001_E21553-000_2026-12-01_01_2026-12-01_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-003": {
+    "files": [
+     "XBRL/PublicDoc/0100010_honbun_jpcrp050300-esr-001_E38525-000_2026-12-01_01_2026-12-01_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp050300-esr-001_E38525-000_2026-12-01_01_2026-12-01_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-004": {
+    "files": [
+     "XBRL/PublicDoc/0100010_honbun_jpcrp050300-esr-001_E05206-000_2026-12-01_01_2026-12-01_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp050300-esr-001_E05206-000_2026-12-01_01_2026-12-01_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-005": {
+    "files": [
+     "XBRL/PublicDoc/0100010_honbun_jpcrp050300-esr-001_E05550-000_2026-12-01_01_2026-12-01_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp050300-esr-001_E05550-000_2026-12-01_01_2026-12-01_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-006": {
+    "files": [
+     "XBRL/PublicDoc/0100010_honbun_jpcrp050300-esr-001_E01581-000_2026-12-01_01_2026-12-01_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp050300-esr-001_E01581-000_2026-12-01_01_2026-12-01_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-007": {
+    "files": [
+     "XBRL/PublicDoc/0101010_honbun_jpcrp050300-esr-001_E23245-000_2026-12-01_01_2026-12-01_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp050300-esr-001_E23245-000_2026-12-01_01_2026-12-01_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-008": {
+    "files": [
+     "XBRL/PublicDoc/0100010_honbun_jpcrp050300-esr-001_E37810-000_2026-12-01_01_2026-12-01_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp050300-esr-001_E37810-000_2026-12-01_01_2026-12-01_ixbrl.htm"
+    ],
+    "fallback": false
+   }
+  },
+  "edinet_view_url_count": 9,
+  "attribution_overwritten": 44,
+  "attribution_generation_skipped": 0,
+  "baseline_late": false,
+  "slot_expected": "evening",
+  "slot_mismatch": false,
+  "source_usage_invalid_hits": 0,
+  "source_policy_applied": true,
+  "source_policy_overwritten": 10,
+  "source_policy_unlisted_domains": [],
+  "market_open_source": "calendar",
+  "market_open_overwritten": true,
+  "market_open_reported": null,
+  "codelist_unavailable": false,
+  "baseline_date_check_skipped": 0,
+  "evidence_filer_name_overridden": 4,
+  "evidence_doc_type_overridden": 4,
+  "impact_kind_overridden": 0,
+  "impact_kind_source_counts": {
+   "edinet_doctype_unmapped": 4
+  },
+  "impact_kind_undetermined_by_doc_type": {
+   "180": 3,
+   "290": 1
+  },
+  "edinet_url_unparsed": 0,
+  "edinet_doclist_unavailable": false,
+  "horizon_overridden": 4,
+  "deadline_uncomputable": 0,
+  "horizon_recount_mismatch": 0,
+  "horizon_recount_skipped": 0,
+  "tob_side_subject_code_missing": 0,
+  "check11_removed": [],
+  "name_match_stage": {
+   "raw": 4,
+   "nfkc": 0,
+   "match_name": 0
+  },
+  "check11_longer_name_check_skipped": 0,
+  "check37_removed": [],
+  "check37_line_ids_trimmed": [],
+  "primary_line_ids_trimmed": [],
+  "corrections_removed": 0,
+  "deprecated_keys_removed": {
+   "direction": 0,
+   "evidence_excerpt": 0,
+   "falsifier": 0
+  },
+  "field_type_invalid_removed": [],
+  "industry_pick_field_type_invalid_removed": [],
+  "published_date_not_found": {
+   "count": 0,
+   "source_ids": [],
+   "reasons": {},
+   "dropped_line_ids": []
+  },
+  "published_timed_date_not_found": {
+   "count": 0,
+   "source_ids": [],
+   "reasons": {},
+   "dropped_line_ids": []
+  },
+  "published_at_unverified_hits": 0,
+  "published_at_unverified_sources": [],
+  "sources_published_at_null": {
+   "count": 0,
+   "source_ids": []
+  },
+  "number_coverage": {
+   "text_number_tokens": 71,
+   "numbers_declared": 48,
+   "gap": 23,
+   "by_mark": {
+    "source_number_match": {
+     "text_number_tokens": 71,
+     "numbers_declared": 48
+    },
+    "explainer": {
+     "text_number_tokens": 0,
+     "numbers_declared": 0
+    }
+   }
+  },
+  "rerun_detected": false,
+  "date_only_number_lines": {
+   "count": 2,
+   "line_ids": [
+    "L-002-01",
+    "L-003-01"
+   ]
+  },
+  "self_declared_unverified": {
+   "count": 0,
+   "line_ids": []
+  },
+  "banned_word_hits": [],
+  "speculative_word_counts": {
+   "relation_text": {
+    "恩恵": 0,
+    "見込まれる": 0,
+    "意識される": 0,
+    "なりやすい": 0
+   },
+   "impact_reason": {
+    "恩恵": 0,
+    "見込まれる": 0,
+    "意識される": 0,
+    "なりやすい": 0
+   }
+  },
+  "change_verified_lines_by_section": {
+   "big": 6,
+   "change": 14,
+   "ripple": 8,
+   "deep": 6
+  },
+  "recent_headlines_failed": false,
+  "published_date_only_sources": {
+   "count": 3,
+   "source_ids": [
+    "SRC-EDINET-LIST",
+    "SRC-EDINET-LIST-PREV",
+    "SRC-009"
+   ]
+  },
+  "empty_title_or_url_refs": {
+   "count": 0,
+   "line_ids": []
+  },
+  "reported_without_source": {
+   "count": 0,
+   "line_ids": []
+  },
+  "excerpt_spans_lines": {
+   "count": 0,
+   "line_ids": []
+  },
+  "excerpt_line_check_skipped": {
+   "count": 0,
+   "source_ids": []
+  },
+  "excerpt_check_log": {
+   "status": "ok",
+   "problems": {
+    "unreadable_lines": 0,
+    "other_edition_lines": 0
+   },
+   "run_count": 1,
+   "first_run_at": "2026-12-01T17:12:32.172986+09:00",
+   "last_run_at": "2026-12-01T17:12:32.172986+09:00",
+   "edited_after_last_check": false,
+   "removed_line_ids": [],
+   "added_line_ids": [],
+   "changed_marks": [],
+   "numbers_removed": [],
+   "last_counts": {
+    "ok": 34,
+    "spans_lines": 0,
+    "excerpt_not_found": 0,
+    "number_missing": 0,
+    "skipped": 0,
+    "body_check_failed": 0,
+    "reported_source_not_snippet": 0
+   },
+   "last_exit_code": 0
+  },
+  "upper_trading_between": [
+   {
+    "hypothesis_id": "2026-12-01-evening-1",
+    "company_name": "株式会社トライアルホールディングス",
+    "submitted_at": "2026-12-01T15:30:00+09:00",
+    "baseline_point": "2026-12-02T09:00:00+09:00",
+    "trading_minutes": 0,
+    "reason": null
+   },
+   {
+    "hypothesis_id": "2026-12-01-evening-2",
+    "company_name": "株式会社データホライゾン",
+    "submitted_at": "2026-12-01T16:12:00+09:00",
+    "baseline_point": "2026-12-02T09:00:00+09:00",
+    "trading_minutes": 0,
+    "reason": null
+   },
+   {
+    "hypothesis_id": "2026-12-01-evening-3",
+    "company_name": "株式会社レスター",
+    "submitted_at": "2026-12-01T16:03:00+09:00",
+    "baseline_point": "2026-12-02T09:00:00+09:00",
+    "trading_minutes": 0,
+    "reason": null
+   },
+   {
+    "hypothesis_id": "2026-12-01-evening-4",
+    "company_name": "株式会社セプテーニ・ホールディングス",
+    "submitted_at": "2026-12-01T15:33:00+09:00",
+    "baseline_point": "2026-12-02T09:00:00+09:00",
+    "trading_minutes": 0,
+    "reason": null
+   }
+  ],
+  "unregistered_numbers": {
+   "lines_with_unregistered": 7,
+   "total_unregistered": 7,
+   "excluded_date_time_tokens": 22,
+   "lines": [
+    {
+     "line_id": "L-001-01",
+     "values": [
+      "7"
+     ]
+    },
+    {
+     "line_id": "L-001-05",
+     "values": [
+      "7.5"
+     ]
+    },
+    {
+     "line_id": "L-001-07",
+     "values": [
+      "8.4"
+     ]
+    },
+    {
+     "line_id": "L-002-03",
+     "values": [
+      "1"
+     ]
+    },
+    {
+     "line_id": "L-003-03",
+     "values": [
+      "1"
+     ]
+    },
+    {
+     "line_id": "L-005-06",
+     "values": [
+      "50.1"
+     ]
+    },
+    {
+     "line_id": "L-005-08",
+     "values": [
+      "33.1"
+     ]
+    }
+   ]
+  },
+  "short_excerpts": {
+   "threshold": 3,
+   "count": 3,
+   "zero_letter_count": 0,
+   "lines": [
+    {
+     "line_id": "L-005-05",
+     "letters": 3
+    },
+    {
+     "line_id": "L-005-06",
+     "letters": 3
+    },
+    {
+     "line_id": "L-005-07",
+     "letters": 3
+    }
+   ]
+  },
+  "reported_name_in_snippet": [],
+  "relation_text_role_mismatch": [
+   {
+    "hypothesis_id": "2026-12-01-evening-2",
+    "company_name": "株式会社データホライゾン",
+    "word": "公開買付けの対象",
+    "evidence_role": "filer_self",
+    "tob_side": null
+   }
+  ],
+  "industry_picks_not_shown": [],
+  "industries_shown_status": "ok",
+  "source_body_check": {
+   "machine_saved": {
+    "count": 1,
+    "source_ids": [
+     "SRC-009"
+    ]
+   },
+   "not_machine_saved": {
+    "count": 0,
+    "source_ids": []
+   },
+   "reconvert_mismatch": {
+    "count": 0,
+    "source_ids": [],
+    "details": []
+   },
+   "reconvert_skipped": {
+    "count": 0,
+    "source_ids": []
+   }
+  },
+  "source_body_downgraded": {
+   "count": 0,
+   "line_ids": [],
+   "by_reason": {}
+  },
+  "reported_source_not_snippet": {
+   "count": 0,
+   "line_ids": []
+  },
+  "reported_relation_text_mismatch": {
+   "count": 0,
+   "hypothesis_ids": []
+  },
+  "recent_editions_index_unavailable": false,
+  "recent_editions_unreadable": [],
+  "cross_edition_duplicates": {
+   "count": 0,
+   "duplicates": []
+  },
+  "followup_counts": {
+   "followup": 0,
+   "not_followup": 6
+  },
+  "followup_without_new_source": {
+   "count": 0,
+   "article_ids": []
+  },
+  "url_normalized_matches": {
+   "count": 0,
+   "matches": []
+  },
+  "followup_headline_mismatch": {
+   "count": 1,
+   "articles": [
+    {
+     "article_id": "ART-2026-12-01-003",
+     "headline_has_word": true,
+     "is_followup": false
+    }
+   ]
+  },
+  "industry_picks_discarded": 0,
+  "industry_picks_total": 3,
+  "industry_examples_total": 1,
+  "industry_example_violations": {
+   "total": 0,
+   "reasons": {}
+  },
+  "ai_written_examples_discarded": 0,
+  "slot_violations": {
+   "total": 0,
+   "reasons": {}
+  },
+  "short_name_match_count": {
+   "count": 0,
+   "names": []
+  },
+  "allowed_industries_count": 30,
+  "legacy_substring_rule_dropped": {
+   "count": 3,
+   "names": [
+    "日本電子株式会社",
+    "東洋電機株式会社",
+    "株式会社リコー"
+   ]
+  },
+  "generic_name_dropped": {
+   "count": 1,
+   "names": [
+    "株式会社ズーム"
+   ]
+  }
+ }
+}
