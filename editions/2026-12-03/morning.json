@@ -1,0 +1,1480 @@
+{
+ "schema_version": 2,
+ "edition_id": "2026-12-03-morning",
+ "date": "2026-12-03",
+ "slot": "morning",
+ "generated_at": "2026-12-03T07:38:04.582200+09:00",
+ "market_open": true,
+ "baseline": {
+  "date": "2026-12-03",
+  "price_type": "open"
+ },
+ "sources": [
+  {
+   "source_id": "SRC-EDINET-LIST",
+   "url": "https://api.edinet-fsa.go.jp/api/v2/documents.json?date=2026-12-03&type=2",
+   "publisher": "金融庁",
+   "publisher_type": "company_disclosure",
+   "title": "EDINET 書類一覧（2026年12月3日）",
+   "published_at": "2026-12-03",
+   "fetched_at": "2026-12-03T07:32:01+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "70ccc8a823da052038687016d4e95a2251262c413ffa1b6ef97635a6254c766a",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/）をもとに本サイト作成",
+   "published_date_only": true,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/"
+  },
+  {
+   "source_id": "SRC-EDINET-LIST-PREV",
+   "url": "https://api.edinet-fsa.go.jp/api/v2/documents.json?date=2026-12-02&type=2",
+   "publisher": "金融庁",
+   "publisher_type": "company_disclosure",
+   "title": "EDINET 書類一覧（2026年12月2日）",
+   "published_at": "2026-12-02",
+   "fetched_at": "2026-12-03T07:32:07+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "b3fee6370a3114ed01a2711b08893e1912ad4cabae19a8e5d5a33e954ce06a4c",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/）をもとに本サイト作成",
+   "published_date_only": true,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/"
+  },
+  {
+   "source_id": "SRC-001",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZLCI?type=1",
+   "publisher": "スターシーズ株式会社",
+   "publisher_type": "company_disclosure",
+   "title": "臨時報告書（スターシーズ株式会社）",
+   "published_at": "2026-12-02T10:37:00+09:00",
+   "fetched_at": "2026-12-03T07:32:22+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "d3f196a759caf4e97db25520954bfd74368d7699c9073535e1c3eb4f71591572",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLCI）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLCI）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLCI"
+  },
+  {
+   "source_id": "SRC-002",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZLEK?type=1",
+   "publisher": "マルシェ株式会社",
+   "publisher_type": "company_disclosure",
+   "title": "臨時報告書（マルシェ株式会社）",
+   "published_at": "2026-12-02T15:18:00+09:00",
+   "fetched_at": "2026-12-03T07:32:29+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "25b8b6a9007263c406cacee169e20735af8773ad47cc845549de6f7049fa8f2c",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLEK）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLEK）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLEK"
+  },
+  {
+   "source_id": "SRC-003",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZLDK?type=1",
+   "publisher": "アップルインターナショナル株式会社",
+   "publisher_type": "company_disclosure",
+   "title": "臨時報告書（アップルインターナショナル株式会社）",
+   "published_at": "2026-12-02T15:30:00+09:00",
+   "fetched_at": "2026-12-03T07:32:34+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "432931111dde1e98c6fc655a2af401f72874deb74344c36fe44bc1ff77a51d69",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLDK）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLDK）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLDK"
+  },
+  {
+   "source_id": "SRC-004",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZLIL?type=1",
+   "publisher": "株式会社トリプルアイズ",
+   "publisher_type": "company_disclosure",
+   "title": "臨時報告書（株式会社トリプルアイズ）",
+   "published_at": "2026-12-02T15:44:00+09:00",
+   "fetched_at": "2026-12-03T07:32:40+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "9ed7d74b205dd2ef075971eaf977455062762a3f8320674bf1fa5bc72f00481a",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLIL）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLIL）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLIL"
+  },
+  {
+   "source_id": "SRC-005",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZLJE?type=1",
+   "publisher": "ａｂｃ株式会社",
+   "publisher_type": "company_disclosure",
+   "title": "臨時報告書（ａｂｃ株式会社）",
+   "published_at": "2026-12-02T16:20:00+09:00",
+   "fetched_at": "2026-12-03T07:32:45+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "8f932e4cc10fd9ef36583617e17f391e4e2a66b181aa02be1a981525d75c5c9d",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLJE）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLJE）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLJE"
+  },
+  {
+   "source_id": "SRC-006",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZLFM?type=1",
+   "publisher": "ウシオ電機株式会社",
+   "publisher_type": "company_disclosure",
+   "title": "訂正臨時報告書（ウシオ電機株式会社）",
+   "published_at": "2026-12-02T16:33:00+09:00",
+   "fetched_at": "2026-12-03T07:32:51+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "15937cefdb8d19ef6861f98cd82b92d5cfd20c4041702809c330adc8f3ce3ee8",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLFM）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLFM）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLFM"
+  },
+  {
+   "source_id": "SRC-007",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZL4K?type=1",
+   "publisher": "ＪＸ金属株式会社",
+   "publisher_type": "company_disclosure",
+   "title": "大量保有報告書（ＪＸ金属株式会社）",
+   "published_at": "2026-12-02T13:19:00+09:00",
+   "fetched_at": "2026-12-03T07:32:57+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "029552cb75b5f6307b50b717208bddaccf37fb40c54411c7c34f2d523344d6e4",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL4K）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL4K）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL4K"
+  },
+  {
+   "source_id": "SRC-008",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZL6L?type=1",
+   "publisher": "住友化学株式会社",
+   "publisher_type": "company_disclosure",
+   "title": "変更報告書（住友化学株式会社）",
+   "published_at": "2026-12-02T15:11:00+09:00",
+   "fetched_at": "2026-12-03T07:33:02+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "06381f60f19d93b6ec8caeefe0a5bbee7aeca98426ada5f28f468ad36e59df25",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL6L）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL6L）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL6L"
+  },
+  {
+   "source_id": "SRC-009",
+   "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261126.htm",
+   "publisher": "財務省",
+   "publisher_type": "government_statistics",
+   "title": "10年利付国債（12月債）の発行予定額等",
+   "published_at": "2026-11-26",
+   "fetched_at": "2026-12-03T07:34:51+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "d859cd483130b9b4b878e13aa3a0f543c91dc3cf6e3ad4e845a9bb49e13f5020",
+   "usage": "quotable",
+   "attribution": "出典：財務省「10年利付国債（12月債）の発行予定額等」（https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261126.htm）",
+   "processing_note": "財務省「10年利付国債（12月債）の発行予定額等」（https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261126.htm）をもとに本サイト作成",
+   "published_date_only": true,
+   "view_url": null
+  },
+  {
+   "source_id": "SRC-010",
+   "url": "https://www.mof.go.jp/jgbs/auction/calendar/kariire/kari-offer261126.htm",
+   "publisher": "財務省",
+   "publisher_type": "government_statistics",
+   "title": "交付税及び譲与税配付金特別会計の借入金の入札予定",
+   "published_at": "2026-11-26",
+   "fetched_at": "2026-12-03T07:34:52+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "1a7fbf90adb088ad49336ad9dc9d17eafb7cae3a7b73742c054deccd198309e7",
+   "usage": "quotable",
+   "attribution": "出典：財務省「交付税及び譲与税配付金特別会計の借入金の入札予定」（https://www.mof.go.jp/jgbs/auction/calendar/kariire/kari-offer261126.htm）",
+   "processing_note": "財務省「交付税及び譲与税配付金特別会計の借入金の入札予定」（https://www.mof.go.jp/jgbs/auction/calendar/kariire/kari-offer261126.htm）をもとに本サイト作成",
+   "published_date_only": true,
+   "view_url": null
+  }
+ ],
+ "sections": [
+  {
+   "section_id": "big",
+   "title": "大きな出来事",
+   "articles": [
+    {
+     "article_id": "ART-2026-12-03-001",
+     "event_id": "EVT-2026-12-03-001",
+     "headline": "財務省、きょう12月3日に10年国債の入札を予定：発行予定額は額面で2兆6,000億円程度（財務省）",
+     "lines": [
+      {
+       "line_id": "L-001-01",
+       "text": "財務省は、10年利付国債（12月債）の入札を12月3日に予定している。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 3,
+         "unit": "日",
+         "label": "日付（入札予定日）"
+        }
+       ],
+       "source_ref": "SRC-009",
+       "excerpt": "1. 入札予定日 令和8年12月3日",
+       "attribution": "出典：財務省「10年利付国債（12月債）の発行予定額等」（https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261126.htm）",
+       "processing_note": "財務省「10年利付国債（12月債）の発行予定額等」（https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261126.htm）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-02",
+       "text": "発行予定日は12月4日。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 4,
+         "unit": "日",
+         "label": "日付（発行予定日）"
+        }
+       ],
+       "source_ref": "SRC-009",
+       "excerpt": "2. 発行予定日 令和8年12月4日",
+       "attribution": "出典：財務省「10年利付国債（12月債）の発行予定額等」（https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261126.htm）",
+       "processing_note": "財務省「10年利付国債（12月債）の発行予定額等」（https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261126.htm）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-03",
+       "text": "償還予定日（国がお金を返す予定の日）は、令和18年（2036年）9月20日。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 20,
+         "unit": "日",
+         "label": "日付（償還予定日）"
+        }
+       ],
+       "source_ref": "SRC-009",
+       "excerpt": "3. 償還予定日 令和18年9月20日",
+       "attribution": "出典：財務省「10年利付国債（12月債）の発行予定額等」（https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261126.htm）",
+       "processing_note": "財務省「10年利付国債（12月債）の発行予定額等」（https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261126.htm）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-04",
+       "text": "発行予定額は、額面金額で2兆6,000億円程度。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 2,
+         "unit": "兆円",
+         "label": "発行予定額（兆の位）"
+        },
+        {
+         "value": 6000,
+         "unit": "億円",
+         "label": "発行予定額（億の位）"
+        }
+       ],
+       "source_ref": "SRC-009",
+       "excerpt": "4. 発行予定額 額面金額で2兆6,000億円程度",
+       "attribution": "出典：財務省「10年利付国債（12月債）の発行予定額等」（https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261126.htm）",
+       "processing_note": "財務省「10年利付国債（12月債）の発行予定額等」（https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261126.htm）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-05",
+       "text": "同じ12月3日には、交付税及び譲与税配付金特別会計の借入金の入札も予定されている。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 3,
+         "unit": "日",
+         "label": "日付（入札予定日）"
+        }
+       ],
+       "source_ref": "SRC-010",
+       "excerpt": "令和8年12月3日に実施を予定している借入金の入札の概要は下記のとおりです。",
+       "attribution": "出典：財務省「交付税及び譲与税配付金特別会計の借入金の入札予定」（https://www.mof.go.jp/jgbs/auction/calendar/kariire/kari-offer261126.htm）",
+       "processing_note": "財務省「交付税及び譲与税配付金特別会計の借入金の入札予定」（https://www.mof.go.jp/jgbs/auction/calendar/kariire/kari-offer261126.htm）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-06",
+       "text": "この借入金の借入予定額は1兆2,000億円程度。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 1,
+         "unit": "兆円",
+         "label": "借入予定額（兆の位）"
+        },
+        {
+         "value": 2000,
+         "unit": "億円",
+         "label": "借入予定額（億の位）"
+        }
+       ],
+       "source_ref": "SRC-010",
+       "excerpt": "借入予定額  1兆2,000億円程度",
+       "attribution": "出典：財務省「交付税及び譲与税配付金特別会計の借入金の入札予定」（https://www.mof.go.jp/jgbs/auction/calendar/kariire/kari-offer261126.htm）",
+       "processing_note": "財務省「交付税及び譲与税配付金特別会計の借入金の入札予定」（https://www.mof.go.jp/jgbs/auction/calendar/kariire/kari-offer261126.htm）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-07",
+       "text": "国債は、国がお金を借りるときに発行する債券で、入札によって買い手と利率が決まる。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-08",
+       "text": "長い期間の国債の利回りは、住宅ローンや会社への貸し出しの金利の目安の一つになる。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-12-03-001-1",
+       "text": "10年国債の入札で買い手が多く集まれば、銀行業の長期の貸出金利の目安が大きく動かずに済む可能性がある。",
+       "falsifier": "入札の結果で、平均落札利回りが前回の10年国債入札より大きく上がれば、この見方は当たらない。",
+       "check_metric": "財務省 10年利付国債（12月債）の入札結果（平均落札利回り・応札倍率）",
+       "check_by": "2026-12-03"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    }
+   ]
+  },
+  {
+   "section_id": "change",
+   "title": "新しい変化",
+   "articles": [
+    {
+     "article_id": "ART-2026-12-03-002",
+     "event_id": "EVT-2026-12-03-002",
+     "headline": "ａｂｃ株式会社、共同事業への出資金のうち150百万円の返還を受ける：特別利益として計上する見込み（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-002-01",
+       "text": "ａｂｃ株式会社は、12月2日に共同事業への出資金の一部150百万円の返還を受けたと臨時報告書で届け出た。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 150,
+         "unit": "百万円",
+         "label": "返還を受けた出資金"
+        }
+       ],
+       "source_ref": "SRC-005",
+       "excerpt": "2026年12月２日に出資金の一部150百万円の返還を受けました",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLJE）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLJE）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-02",
+       "text": "同社は、この返還額150百万円を、2027年8月期に特別利益として計上する見込みとしている。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 150,
+         "unit": "百万円",
+         "label": "特別利益として計上する返還額"
+        }
+       ],
+       "source_ref": "SRC-005",
+       "excerpt": "返還額150百万円を、2027年８月期第２四半期において特別利益として計上する見込みです",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLJE）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLJE）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-03",
+       "text": "同じ共同事業の出資金については、別に300百万円の返還を受けて2027年8月期に特別利益として計上することも、すでに示していた。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 300,
+         "unit": "百万円",
+         "label": "先に返還を受けた出資金"
+        }
+       ],
+       "source_ref": "SRC-005",
+       "excerpt": "出資金の一部300百万円の返還を受け、2027年８月期第１四半期連結会計期間において特別利益として計上いたします",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLJE）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLJE）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-04",
+       "text": "臨時報告書は、会社の財務や業績に大きく関わる出来事が起きたときなどに、会社が国に出す書類である。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-05",
+       "text": "特別利益は、本業とは別に、その期だけ一時的に生じた利益のことである。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-12-03-002-1",
+       "text": "評価損を出した出資金が後から戻る例が続けば、出資先の事業が持ち直していることの表れである可能性がある。",
+       "falsifier": "残りの出資金について返還や回収の開示が今後出なければ、この見方は当たらない。",
+       "check_metric": "EDINETの臨時報告書のうち、出資金の返還による特別利益を理由とするものの件数",
+       "check_by": "2027-04-30"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    },
+    {
+     "article_id": "ART-2026-12-03-003",
+     "event_id": "EVT-2026-12-03-003",
+     "headline": "ウシオ電機の株の売出し、海外で売る分の売出価格は1株2,777.5円：12月2日に訂正臨時報告書（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-003-01",
+       "text": "ウシオ電機が12月2日に出した訂正臨時報告書によると、海外で販売する売出しの株数は1,859,700株。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 1859700,
+         "unit": "株",
+         "label": "海外販売に係る売出数"
+        }
+       ],
+       "source_ref": "SRC-006",
+       "excerpt": "(2）売出数 1,859,700株",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLFM）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLFM）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-003-02",
+       "text": "売出価格は1株2,777.5円。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 2777.5,
+         "unit": "円",
+         "label": "売出価格"
+        }
+       ],
+       "source_ref": "SRC-006",
+       "excerpt": "(3）売出価格 2,777.5円",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLFM）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLFM）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-003-03",
+       "text": "引受人が買い取る値段（引受価額）は1株2,660.54円。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 2660.54,
+         "unit": "円",
+         "label": "引受価額"
+        }
+       ],
+       "source_ref": "SRC-006",
+       "excerpt": "(4）引受価額 2,660.54円",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLFM）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLFM）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-003-04",
+       "text": "海外で販売する分の売出価額の総額は5,165,316,750円。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 5165316750,
+         "unit": "円",
+         "label": "売出価額の総額"
+        }
+       ],
+       "source_ref": "SRC-006",
+       "excerpt": "(5）売出価額の総額 5,165,316,750円",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLFM）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLFM）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-003-05",
+       "text": "株の受け渡しの日は12月9日。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 9,
+         "unit": "日",
+         "label": "日付（受渡期日）"
+        }
+       ],
+       "source_ref": "SRC-006",
+       "excerpt": "(11）受渡年月日（受渡期日） 2026年12月９日（水）",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLFM）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLFM）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-003-06",
+       "text": "株の売出しは、すでにある株を、持ち主が証券会社を通じて多くの投資家に売る手続きで、新しい株を発行する増資とは違う。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-12-03-003-1",
+       "text": "銀行が持っていた事業会社の株を手放す動きが続けば、電気機器業などで株主の顔ぶれが変わる例が増える可能性がある。",
+       "falsifier": "今後の売出しの届け出で、銀行が売出人となる例が見られなければ、この見方は当たらない。",
+       "check_metric": "EDINETの臨時報告書・有価証券届出書のうち、銀行が売出人となる株式の売出しの件数",
+       "check_by": "2027-03-31"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    }
+   ]
+  },
+  {
+   "section_id": "ripple",
+   "title": "波及を追う",
+   "articles": [
+    {
+     "article_id": "ART-2026-12-03-004",
+     "event_id": "EVT-2026-12-03-004",
+     "headline": "波及を追う：ＪＸ金属、株式会社オキサイドの株を890,000株取得──保有割合は7.11％、第三者割当で1株3,088円（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-004-01",
+       "text": "ＪＸ金属は11月25日、株式会社オキサイドの普通株式890,000株（保有割合7.11％）を、第三者割当により1株3,088円で取得した。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 890000,
+         "unit": "株",
+         "label": "取得した株数"
+        },
+        {
+         "value": 7.11,
+         "unit": "%",
+         "label": "取得分の割合"
+        },
+        {
+         "value": 3088,
+         "unit": "円",
+         "label": "1株の取得単価"
+        }
+       ],
+       "source_ref": "SRC-007",
+       "excerpt": "2026年11月25日  株券（普通株式）  890,000  7.11  市場外  取得  3,088円（第三者割当による取得）",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL4K）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL4K）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-004-02",
+       "text": "ＪＸ金属が12月2日に出した大量保有報告書では、保有割合は7.11％。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 7.11,
+         "unit": "%",
+         "label": "株券等保有割合"
+        }
+       ],
+       "source_ref": "SRC-007",
+       "excerpt": "上記提出者の株券等保有割合（％）（AB／（AD＋AE－AF）×100）  7.11",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL4K）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL4K）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-004-03",
+       "text": "取得資金の合計は2,748,320千円。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 2748320,
+         "unit": "千円",
+         "label": "取得資金合計"
+        }
+       ],
+       "source_ref": "SRC-007",
+       "excerpt": "取得資金合計（千円）（AG+AH+AI）  2,748,320",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL4K）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL4K）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-004-04",
+       "text": "オキサイドの発行済株式等の総数は、11月25日現在で12,519,367株。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 12519367,
+         "unit": "株",
+         "label": "発行済株式等総数"
+        }
+       ],
+       "source_ref": "SRC-007",
+       "excerpt": "発行済株式等総数（株・口）（2026年11月25日現在）  AD  12,519,367",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL4K）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL4K）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-004-05",
+       "text": "ＪＸ金属は11月9日付で、オキサイドとの間で第三者割当の契約を結んでいた。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 9,
+         "unit": "日",
+         "label": "日付（契約締結日）"
+        }
+       ],
+       "source_ref": "SRC-007",
+       "excerpt": "提出者は、2026年11月9日付で発行者との間で締結した第三者割当契約において",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL4K）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL4K）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-004-06",
+       "text": "大量保有報告書は、上場会社の株を一定の割合を超えて持った人や会社が、国に出す書類である。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-004-07",
+       "text": "第三者割当は、会社が決めた相手にだけ新しい株を発行して買ってもらう方法である。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-12-03-004-1",
+       "text": "結晶材料や光デバイスの分野で、非鉄金属の会社と電子部品の会社の資本提携が、材料の調達の流れを変える可能性がある。",
+       "falsifier": "今後1年の間に、この分野で資本提携に基づく共同開発や供給契約の開示が出なければ、この見方は当たらない。",
+       "check_metric": "EDINETの臨時報告書・大量保有報告書のうち、結晶材料に関する資本提携を目的とするものの件数",
+       "check_by": "2027-12-31"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    },
+    {
+     "article_id": "ART-2026-12-03-005",
+     "event_id": "EVT-2026-12-03-005",
+     "headline": "波及を追う：住友化学が持つ住友精化の株の割合、30.02％から32.79％に──住友精化の自己株式の消却で（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-005-01",
+       "text": "住友化学が12月2日に出した変更報告書によると、住友精化の株の保有割合は32.79％。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 32.79,
+         "unit": "%",
+         "label": "株券等保有割合"
+        }
+       ],
+       "source_ref": "SRC-008",
+       "excerpt": "上記提出者の株券等保有割合（％）（AB/（AD+AE-AF）×100）32.79",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL6L）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL6L）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-02",
+       "text": "直前の報告書では、保有割合は30.02％だった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 30.02,
+         "unit": "%",
+         "label": "直前の報告書の株券等保有割合"
+        }
+       ],
+       "source_ref": "SRC-008",
+       "excerpt": "直前の報告書に記載された株券等保有割合（％）30.02",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL6L）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL6L）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-03",
+       "text": "住友化学が持つ住友精化の株の数は20,978,000株。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 20978000,
+         "unit": "株",
+         "label": "保有株券等の数"
+        }
+       ],
+       "source_ref": "SRC-008",
+       "excerpt": "保有株券等の数（総数）（V+W+X+Y-Z-AA）AB20,978,000",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL6L）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL6L）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-04",
+       "text": "割合が1ポイント以上上がったのは、住友精化が10月30日付で自己株式を消却し、発行済株式の総数が減ったためである。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 1,
+         "unit": "ポイント",
+         "label": "保有割合の上昇幅（以上）"
+        }
+       ],
+       "source_ref": "SRC-008",
+       "excerpt": "住友精化株式会社が2026年10月30日付で自己株式を消却し、発行済株式総数が減少したことに伴い、当社の株券等保有割合が前回報告時から1ポイント以上上昇しました",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL6L）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL6L）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-05",
+       "text": "住友精化の発行済株式等の総数は、10月30日現在で63,969,485株。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 63969485,
+         "unit": "株",
+         "label": "発行済株式等総数"
+        }
+       ],
+       "source_ref": "SRC-008",
+       "excerpt": "発行済株式等総数（株・口）（2026年10月30日現在）AD63,969,485",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL6L）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL6L）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-06",
+       "text": "自己株式の消却は、会社が持っている自分の株を無くす手続きで、発行済みの株の数が減る。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-07",
+       "text": "持っている株の数が変わらなくても、発行済みの株の総数が減ると、持っている割合は上がる。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-12-03-005-1",
+       "text": "自己株式の消却が続けば、化学業の親子関係にある上場会社で、親会社の議決権の割合が高まる例が増える可能性がある。",
+       "falsifier": "今後の変更報告書で、自己株式の消却を理由とする保有割合の上昇が見られなければ、この見方は当たらない。",
+       "check_metric": "EDINETの変更報告書のうち、発行済株式総数の減少を理由とするものの件数",
+       "check_by": "2027-03-31"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    }
+   ]
+  },
+  {
+   "section_id": "deep",
+   "title": "深掘り",
+   "articles": [
+    {
+     "article_id": "ART-2026-12-03-006",
+     "event_id": "EVT-2026-12-03-006",
+     "headline": "深掘り：会社の体制が変わる届け出──マルシェとアップルインターナショナルは監査法人が交代、スターシーズは代表取締役が異動（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-006-01",
+       "text": "マルシェ株式会社は、12月2日の監査役会で、会計の監査をする公認会計士等を代えることを決めた。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 2,
+         "unit": "日",
+         "label": "日付（監査役会の開催日）"
+        }
+       ],
+       "source_ref": "SRC-002",
+       "excerpt": "2026年12月２日開催の監査役会において、金融商品取引法第193条の２第１項及び第２項の監査証明を行う公認会計士等の異動を行うことについて決議",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLEK）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLEK）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-006-02",
+       "text": "アップルインターナショナル株式会社も、監査法人やまぶきが12月2日をもって退任したことに伴う届け出を出した。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 2,
+         "unit": "日",
+         "label": "日付（退任日）"
+        }
+       ],
+       "source_ref": "SRC-003",
+       "excerpt": "当社の監査法人である監査法人やまぶきが2026年12月２日をもって退任したことに伴い",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLDK）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLDK）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-006-03",
+       "text": "アップルインターナショナルの届け出によると、同社の会計監査に関わる公認会計士が、12月16日付でオリエント監査法人に移る予定である。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 16,
+         "unit": "日",
+         "label": "日付（移籍予定日）"
+        }
+       ],
+       "source_ref": "SRC-003",
+       "excerpt": "2026年12月16日付で当社の会計監査に関与している公認会計士がオリエント監査法人に移籍する予定である",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLDK）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLDK）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-006-04",
+       "text": "スターシーズは、11月27日の取締役会で、代表取締役の異動を決めた。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 27,
+         "unit": "日",
+         "label": "日付（取締役会の開催日）"
+        }
+       ],
+       "source_ref": "SRC-001",
+       "excerpt": "2026年11月27日開催の取締役会において、代表取締役の異動について決議",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLCI）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLCI）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-006-05",
+       "text": "トリプルアイズは、11月26日の定時株主総会で議案が決議されたとして、臨時報告書を出した。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 26,
+         "unit": "日",
+         "label": "日付（定時株主総会の開催日）"
+        }
+       ],
+       "source_ref": "SRC-004",
+       "excerpt": "2026年11月26日の定時株主総会において、決議事項が決議されました",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLIL）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLIL）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-006-06",
+       "text": "会計監査人は、会社の決算書が正しく作られているかを外から確かめる公認会計士や監査法人である。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-006-07",
+       "text": "会計監査人が欠けたときは、次の株主総会までの間、監査役会などが仮の会計監査人（一時会計監査人）を選ぶことができる。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-12-03-006-1",
+       "text": "中小の監査法人で人手の確保が難しくなれば、規模の小さい上場会社で監査法人が代わる例が増える可能性がある。",
+       "falsifier": "今後3か月の間に、監査法人の人手不足を理由とする会計監査人の異動の臨時報告書が出なければ、この見方は当たらない。",
+       "check_metric": "EDINETの臨時報告書のうち、監査公認会計士等の異動に関するものの件数",
+       "check_by": "2027-03-31"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    }
+   ]
+  }
+ ],
+ "baseline_late": false,
+ "verification": {
+  "script_version": "2.0.0",
+  "run_at": "2026-12-03T07:38:04.582200+09:00",
+  "first_run": {
+   "run_at": "2026-12-03T07:38:04.582200+09:00",
+   "baseline_late": false,
+   "market_open_reported": null,
+   "source_policy_overwritten": 12,
+   "generated_at_reported": null,
+   "generated_at_parsed": false,
+   "generated_at_drift_minutes": null,
+   "hypotheses_generated_at_reported": null,
+   "hypotheses_generated_at_parsed": false,
+   "hypotheses_generated_at_drift_minutes": null
+  },
+  "lines_total": 40,
+  "passed": 29,
+  "unverified": 0,
+  "reported_unverified": 0,
+  "explainer": 11,
+  "recommendation_stop_hits": 0,
+  "recommendation_stop_removed": 0,
+  "recommendation_warn_hits": 0,
+  "recommendation_warnings": [],
+  "stale_source_hits": 0,
+  "stale_source_hits_by_kind": {
+   "timed": 0,
+   "date_only": 0
+  },
+  "unknown_published_at_hits": 0,
+  "stale_check_skipped": 0,
+  "inference_dropped": 0,
+  "inference_company_name_removed": {
+   "count": 0,
+   "removed": []
+  },
+  "inference_company_name_check_skipped": false,
+  "hypothesis_violations": 0,
+  "unverified_reasons": {},
+  "ticker_crosscheck": "applied",
+  "edinet_doclist_partial": [],
+  "edinet_published_at_overwritten": 10,
+  "edinet_other_url_hits": 0,
+  "edinet_doc_files": {
+   "SRC-001": {
+    "files": [
+     "XBRL/PublicDoc/0100010_honbun_jpcrp050300-esr-001_E03498-000_2026-12-02_01_2026-12-02_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp050300-esr-001_E03498-000_2026-12-02_01_2026-12-02_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-002": {
+    "files": [
+     "XBRL/PublicDoc/0101010_honbun_jpcrp050300-esr-001_E03278-000_2026-12-02_01_2026-12-02_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp050300-esr-001_E03278-000_2026-12-02_01_2026-12-02_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-003": {
+    "files": [
+     "XBRL/PublicDoc/0100010_honbun_jpcrp050300-esr-001_E02963-000_2026-12-02_01_2026-12-02_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp050300-esr-001_E02963-000_2026-12-02_01_2026-12-02_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-004": {
+    "files": [
+     "XBRL/PublicDoc/0101010_honbun_jpcrp050300-esr-001_E37458-000_2026-11-27_01_2026-11-27_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp050300-esr-001_E37458-000_2026-11-27_01_2026-11-27_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-005": {
+    "files": [
+     "XBRL/PublicDoc/0101010_honbun_jpcrp050300-esr-001_E03740-000_2026-12-02_01_2026-12-02_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp050300-esr-001_E03740-000_2026-12-02_01_2026-12-02_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-006": {
+    "files": [
+     "XBRL/PublicDoc/0100010_honbun_jpcrp050300-esr-001_E01929-000_2026-11-20_02_2026-12-02_ixbrl.htm",
+     "PublicDoc/0000000_header.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-007": {
+    "files": [
+     "XBRL/PublicDoc/0100000_honbun_jplvh010000-lvh-001_E01081-000_2026-12-02_01_2026-12-02_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jplvh010000-lvh-001_E01081-000_2026-12-02_01_2026-12-02_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-008": {
+    "files": [
+     "XBRL/PublicDoc/0101010_honbun_jplvh010000-lvh-001_E00752-000_2026-10-30_01_2026-12-02_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jplvh010000-lvh-001_E00752-000_2026-10-30_01_2026-12-02_ixbrl.htm"
+    ],
+    "fallback": false
+   }
+  },
+  "edinet_view_url_count": 10,
+  "attribution_overwritten": 41,
+  "attribution_generation_skipped": 0,
+  "baseline_late": false,
+  "slot_expected": "morning",
+  "slot_mismatch": false,
+  "source_usage_invalid_hits": 0,
+  "source_policy_applied": true,
+  "source_policy_overwritten": 12,
+  "source_policy_unlisted_domains": [],
+  "market_open_source": "calendar",
+  "market_open_overwritten": true,
+  "market_open_reported": null,
+  "codelist_unavailable": false,
+  "baseline_date_check_skipped": 0,
+  "evidence_filer_name_overridden": 4,
+  "evidence_doc_type_overridden": 4,
+  "impact_kind_overridden": 2,
+  "impact_kind_source_counts": {
+   "edinet_doctype_unmapped": 2,
+   "edinet_doctype": 2
+  },
+  "impact_kind_undetermined_by_doc_type": {
+   "180": 1,
+   "190": 1
+  },
+  "edinet_url_unparsed": 0,
+  "edinet_doclist_unavailable": false,
+  "horizon_overridden": 4,
+  "deadline_uncomputable": 0,
+  "horizon_recount_mismatch": 0,
+  "horizon_recount_skipped": 0,
+  "tob_side_subject_code_missing": 0,
+  "check11_removed": [],
+  "name_match_stage": {
+   "raw": 4,
+   "nfkc": 0,
+   "match_name": 0
+  },
+  "check11_longer_name_check_skipped": 0,
+  "check37_removed": [],
+  "check37_line_ids_trimmed": [],
+  "primary_line_ids_trimmed": [],
+  "corrections_removed": 0,
+  "deprecated_keys_removed": {
+   "direction": 0,
+   "evidence_excerpt": 0,
+   "falsifier": 0
+  },
+  "field_type_invalid_removed": [],
+  "industry_pick_field_type_invalid_removed": [],
+  "published_date_not_found": {
+   "count": 0,
+   "source_ids": [],
+   "reasons": {},
+   "dropped_line_ids": []
+  },
+  "published_timed_date_not_found": {
+   "count": 0,
+   "source_ids": [],
+   "reasons": {},
+   "dropped_line_ids": []
+  },
+  "published_at_unverified_hits": 0,
+  "published_at_unverified_sources": [],
+  "sources_published_at_null": {
+   "count": 0,
+   "source_ids": []
+  },
+  "number_coverage": {
+   "text_number_tokens": 71,
+   "numbers_declared": 33,
+   "gap": 38,
+   "by_mark": {
+    "source_number_match": {
+     "text_number_tokens": 71,
+     "numbers_declared": 33
+    },
+    "explainer": {
+     "text_number_tokens": 0,
+     "numbers_declared": 0
+    }
+   }
+  },
+  "rerun_detected": false,
+  "date_only_number_lines": {
+   "count": 11,
+   "line_ids": [
+    "L-001-01",
+    "L-001-02",
+    "L-001-03",
+    "L-001-05",
+    "L-003-05",
+    "L-004-05",
+    "L-006-01",
+    "L-006-02",
+    "L-006-03",
+    "L-006-04",
+    "L-006-05"
+   ]
+  },
+  "self_declared_unverified": {
+   "count": 0,
+   "line_ids": []
+  },
+  "banned_word_hits": [
+   {
+    "word": "代表",
+    "location": "headline",
+    "id": "ART-2026-12-03-006"
+   },
+   {
+    "word": "代表",
+    "location": "line_text",
+    "id": "L-006-04"
+   }
+  ],
+  "speculative_word_counts": {
+   "relation_text": {
+    "恩恵": 0,
+    "見込まれる": 0,
+    "意識される": 0,
+    "なりやすい": 0
+   },
+   "impact_reason": {
+    "恩恵": 0,
+    "見込まれる": 0,
+    "意識される": 0,
+    "なりやすい": 0
+   }
+  },
+  "change_verified_lines_by_section": {
+   "big": 6,
+   "change": 8,
+   "ripple": 10,
+   "deep": 5
+  },
+  "recent_headlines_failed": false,
+  "published_date_only_sources": {
+   "count": 4,
+   "source_ids": [
+    "SRC-EDINET-LIST",
+    "SRC-EDINET-LIST-PREV",
+    "SRC-009",
+    "SRC-010"
+   ]
+  },
+  "empty_title_or_url_refs": {
+   "count": 0,
+   "line_ids": []
+  },
+  "reported_without_source": {
+   "count": 0,
+   "line_ids": []
+  },
+  "excerpt_spans_lines": {
+   "count": 0,
+   "line_ids": []
+  },
+  "excerpt_line_check_skipped": {
+   "count": 0,
+   "source_ids": []
+  },
+  "excerpt_check_log": {
+   "status": "ok",
+   "problems": {
+    "unreadable_lines": 0,
+    "other_edition_lines": 0
+   },
+   "run_count": 1,
+   "first_run_at": "2026-12-03T07:37:57.089145+09:00",
+   "last_run_at": "2026-12-03T07:37:57.089145+09:00",
+   "edited_after_last_check": false,
+   "removed_line_ids": [],
+   "added_line_ids": [],
+   "changed_marks": [],
+   "numbers_removed": [],
+   "last_counts": {
+    "ok": 29,
+    "spans_lines": 0,
+    "excerpt_not_found": 0,
+    "number_missing": 0,
+    "skipped": 0,
+    "body_check_failed": 0,
+    "reported_source_not_snippet": 0
+   },
+   "last_exit_code": 0
+  },
+  "upper_trading_between": [
+   {
+    "hypothesis_id": "2026-12-03-morning-1",
+    "company_name": "ａｂｃ株式会社",
+    "submitted_at": "2026-12-02T16:20:00+09:00",
+    "baseline_point": "2026-12-03T09:00:00+09:00",
+    "trading_minutes": 0,
+    "reason": null
+   },
+   {
+    "hypothesis_id": "2026-12-03-morning-2",
+    "company_name": "ウシオ電機株式会社",
+    "submitted_at": "2026-12-02T16:33:00+09:00",
+    "baseline_point": "2026-12-03T09:00:00+09:00",
+    "trading_minutes": 0,
+    "reason": null
+   },
+   {
+    "hypothesis_id": "2026-12-03-morning-3",
+    "company_name": "ＪＸ金属株式会社",
+    "submitted_at": "2026-12-02T13:19:00+09:00",
+    "baseline_point": "2026-12-03T09:00:00+09:00",
+    "trading_minutes": 131,
+    "reason": null
+   },
+   {
+    "hypothesis_id": "2026-12-03-morning-4",
+    "company_name": "住友化学株式会社",
+    "submitted_at": "2026-12-02T15:11:00+09:00",
+    "baseline_point": "2026-12-03T09:00:00+09:00",
+    "trading_minutes": 19,
+    "reason": null
+   }
+  ],
+  "unregistered_numbers": {
+   "lines_with_unregistered": 3,
+   "total_unregistered": 3,
+   "excluded_date_time_tokens": 46,
+   "lines": [
+    {
+     "line_id": "L-003-02",
+     "values": [
+      "1"
+     ]
+    },
+    {
+     "line_id": "L-003-03",
+     "values": [
+      "1"
+     ]
+    },
+    {
+     "line_id": "L-004-01",
+     "values": [
+      "1"
+     ]
+    }
+   ]
+  },
+  "short_excerpts": {
+   "threshold": 3,
+   "count": 0,
+   "zero_letter_count": 0,
+   "lines": []
+  },
+  "reported_name_in_snippet": [],
+  "relation_text_role_mismatch": [],
+  "industry_picks_not_shown": [],
+  "industries_shown_status": "ok",
+  "source_body_check": {
+   "machine_saved": {
+    "count": 2,
+    "source_ids": [
+     "SRC-009",
+     "SRC-010"
+    ]
+   },
+   "not_machine_saved": {
+    "count": 0,
+    "source_ids": []
+   },
+   "reconvert_mismatch": {
+    "count": 0,
+    "source_ids": [],
+    "details": []
+   },
+   "reconvert_skipped": {
+    "count": 0,
+    "source_ids": []
+   }
+  },
+  "source_body_downgraded": {
+   "count": 0,
+   "line_ids": [],
+   "by_reason": {}
+  },
+  "reported_source_not_snippet": {
+   "count": 0,
+   "line_ids": []
+  },
+  "reported_relation_text_mismatch": {
+   "count": 0,
+   "hypothesis_ids": []
+  },
+  "recent_editions_index_unavailable": false,
+  "recent_editions_unreadable": [],
+  "cross_edition_duplicates": {
+   "count": 0,
+   "duplicates": []
+  },
+  "followup_counts": {
+   "followup": 0,
+   "not_followup": 6
+  },
+  "followup_without_new_source": {
+   "count": 0,
+   "article_ids": []
+  },
+  "url_normalized_matches": {
+   "count": 0,
+   "matches": []
+  },
+  "followup_headline_mismatch": {
+   "count": 0,
+   "articles": []
+  },
+  "industry_picks_discarded": 0,
+  "industry_picks_total": 2,
+  "industry_examples_total": 1,
+  "industry_example_violations": {
+   "total": 0,
+   "reasons": {}
+  },
+  "ai_written_examples_discarded": 0,
+  "slot_violations": {
+   "total": 0,
+   "reasons": {}
+  },
+  "short_name_match_count": {
+   "count": 0,
+   "names": []
+  },
+  "allowed_industries_count": 30,
+  "legacy_substring_rule_dropped": {
+   "count": 0,
+   "names": []
+  },
+  "generic_name_dropped": {
+   "count": 0,
+   "names": []
+  }
+ }
+}
