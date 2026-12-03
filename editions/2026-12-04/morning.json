@@ -1,0 +1,1531 @@
+{
+ "schema_version": 2,
+ "edition_id": "2026-12-04-morning",
+ "date": "2026-12-04",
+ "slot": "morning",
+ "generated_at": "2026-12-04T07:37:59.006455+09:00",
+ "market_open": true,
+ "baseline": {
+  "date": "2026-12-04",
+  "price_type": "open"
+ },
+ "sources": [
+  {
+   "source_id": "SRC-EDINET-LIST",
+   "url": "https://api.edinet-fsa.go.jp/api/v2/documents.json?date=2026-12-04&type=2",
+   "publisher": "金融庁",
+   "publisher_type": "company_disclosure",
+   "title": "EDINET 書類一覧（2026年12月4日）",
+   "published_at": "2026-12-04",
+   "fetched_at": "2026-12-04T07:31:42+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "d0197741cd97161927056c1193b5453f90fcd79d74813edade93eaaccbb06b59",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/）をもとに本サイト作成",
+   "published_date_only": true,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/"
+  },
+  {
+   "source_id": "SRC-EDINET-LIST-PREV",
+   "url": "https://api.edinet-fsa.go.jp/api/v2/documents.json?date=2026-12-03&type=2",
+   "publisher": "金融庁",
+   "publisher_type": "company_disclosure",
+   "title": "EDINET 書類一覧（2026年12月3日）",
+   "published_at": "2026-12-03",
+   "fetched_at": "2026-12-04T07:31:48+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "27e20e797ea1f4d2eaaa72fbd5e5537a0cbeb5da46eef6053b7384f4415b1e11",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/）をもとに本サイト作成",
+   "published_date_only": true,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/"
+  },
+  {
+   "source_id": "SRC-001",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZLR3?type=1",
+   "publisher": "株式会社ＩＨＩ",
+   "publisher_type": "company_disclosure",
+   "title": "臨時報告書（株式会社ＩＨＩ）",
+   "published_at": "2026-12-03T15:16:00+09:00",
+   "fetched_at": "2026-12-04T07:32:01+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "61cb3acc6d3428c976ef0c8e8981ec7549d56ac792257deeb25f22605636931a",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLR3）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLR3）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLR3"
+  },
+  {
+   "source_id": "SRC-002",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZLON?type=1",
+   "publisher": "伊藤忠商事株式会社",
+   "publisher_type": "company_disclosure",
+   "title": "臨時報告書（伊藤忠商事株式会社）",
+   "published_at": "2026-12-03T15:30:00+09:00",
+   "fetched_at": "2026-12-04T07:32:07+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "14ec330d32153c5d13a29c55b0f1d2d7ece45bf6984516dc9c3b92be305fe1ea",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLON）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLON）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLON"
+  },
+  {
+   "source_id": "SRC-003",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZLRJ?type=1",
+   "publisher": "住友林業株式会社",
+   "publisher_type": "company_disclosure",
+   "title": "臨時報告書（住友林業株式会社）",
+   "published_at": "2026-12-03T15:30:00+09:00",
+   "fetched_at": "2026-12-04T07:32:15+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "cf01c5af4ea9fa2f91071e5d8e15c6f7bab4f809b7e52e37c460d379260415e5",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLRJ）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLRJ）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLRJ"
+  },
+  {
+   "source_id": "SRC-004",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZLU4?type=1",
+   "publisher": "株式会社電通総研",
+   "publisher_type": "company_disclosure",
+   "title": "臨時報告書（株式会社電通総研）",
+   "published_at": "2026-12-03T15:37:00+09:00",
+   "fetched_at": "2026-12-04T07:32:20+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "56d241fc902cab69bf87cf8ca6d1a4beafa080bb703931fde43b9c9d96a4476b",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLU4）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLU4）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLU4"
+  },
+  {
+   "source_id": "SRC-005",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZLLO?type=1",
+   "publisher": "トレンドマイクロ株式会社",
+   "publisher_type": "company_disclosure",
+   "title": "臨時報告書（トレンドマイクロ株式会社）",
+   "published_at": "2026-12-03T16:01:00+09:00",
+   "fetched_at": "2026-12-04T07:32:26+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "553a78ea35469a6eb4f06ac9808773655adc9b6c890826c4bd2b2ec9c6bd6e25",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLLO）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLLO）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLLO"
+  },
+  {
+   "source_id": "SRC-006",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZLJM?type=1",
+   "publisher": "株式会社フジミインコーポレーテッド",
+   "publisher_type": "company_disclosure",
+   "title": "臨時報告書（株式会社フジミインコーポレーテッド）",
+   "published_at": "2026-12-03T16:21:00+09:00",
+   "fetched_at": "2026-12-04T07:32:31+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "6e89278814cb26c1c084ccfe9ee11c99ab81014c980ae8fb7b1a0c7ce7205a7c",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLJM）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLJM）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLJM"
+  },
+  {
+   "source_id": "SRC-008",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZLTK?type=1",
+   "publisher": "ジャパンＭ＆Ａソリューション株式会社",
+   "publisher_type": "company_disclosure",
+   "title": "臨時報告書（ジャパンＭ＆Ａソリューション株式会社）",
+   "published_at": "2026-12-03T15:15:00+09:00",
+   "fetched_at": "2026-12-04T07:32:42+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "030b292cbe9e723526b5187e21a318e774848c309a3bb69bcd7584f80798c679",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLTK）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLTK）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLTK"
+  },
+  {
+   "source_id": "SRC-009",
+   "url": "https://www.mof.go.jp/policy/international_policy/convention/dialogue/20261203171208.html",
+   "publisher": "財務省",
+   "publisher_type": "government_statistics",
+   "title": "日米財務大臣会談（令和8年12月3日（木））",
+   "published_at": "2026-12-03",
+   "fetched_at": "2026-12-04T07:33:21+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "e20c0bb0514535169cfd140146273973b0d76737f05a43d28e59dfbea7598966",
+   "usage": "quotable",
+   "attribution": "出典：財務省「日米財務大臣会談（令和8年12月3日（木））」（https://www.mof.go.jp/policy/international_policy/convention/dialogue/20261203171208.html）",
+   "processing_note": "財務省「日米財務大臣会談（令和8年12月3日（木））」（https://www.mof.go.jp/policy/international_policy/convention/dialogue/20261203171208.html）をもとに本サイト作成",
+   "published_date_only": true,
+   "view_url": null
+  },
+  {
+   "source_id": "SRC-010",
+   "url": "https://www.mof.go.jp/jgbs/auction/calendar/kariire/energy-offer261203.htm",
+   "publisher": "財務省",
+   "publisher_type": "government_statistics",
+   "title": "エネルギー対策特別会計の借入金の入札予定（令和8年12月3日公表）",
+   "published_at": "2026-12-03",
+   "fetched_at": "2026-12-04T07:33:22+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "97df01b25cfd3d962cd3812a5387f829d541a41e55efcc2f4b18c4ebe016fb3e",
+   "usage": "quotable",
+   "attribution": "出典：財務省「エネルギー対策特別会計の借入金の入札予定（令和8年12月3日公表）」（https://www.mof.go.jp/jgbs/auction/calendar/kariire/energy-offer261203.htm）",
+   "processing_note": "財務省「エネルギー対策特別会計の借入金の入札予定（令和8年12月3日公表）」（https://www.mof.go.jp/jgbs/auction/calendar/kariire/energy-offer261203.htm）をもとに本サイト作成",
+   "published_date_only": true,
+   "view_url": null
+  },
+  {
+   "source_id": "SRC-011",
+   "url": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbsp/proceedings/261126.html",
+   "publisher": "財務省",
+   "publisher_type": "government_statistics",
+   "title": "国債市場特別参加者会合（第121回）議事要旨",
+   "published_at": null,
+   "fetched_at": "2026-12-04T07:33:22+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "a1fad60d5e1687113748068ded38f5d088158c7b1bb7233656065ec63fd2adee",
+   "usage": "quotable",
+   "attribution": "出典：財務省「国債市場特別参加者会合（第121回）議事要旨」（https://www.mof.go.jp/about_mof/councils/meeting_of_jgbsp/proceedings/261126.html）",
+   "processing_note": "財務省「国債市場特別参加者会合（第121回）議事要旨」（https://www.mof.go.jp/about_mof/councils/meeting_of_jgbsp/proceedings/261126.html）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": null
+  },
+  {
+   "source_id": "SRC-012",
+   "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261203a.htm",
+   "publisher": "財務省",
+   "publisher_type": "government_statistics",
+   "title": "10年利付国債（第385回）の第II非価格競争入札結果（令和8年12月3日入札）",
+   "published_at": "2026-12-03",
+   "fetched_at": "2026-12-04T07:33:26+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "0ce67fc58972b54752aa617c95f0f017fa0c4ac56e916ff24b721dfb51408fe2",
+   "usage": "quotable",
+   "attribution": "出典：財務省「10年利付国債（第385回）の第II非価格競争入札結果（令和8年12月3日入札）」（https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261203a.htm）",
+   "processing_note": "財務省「10年利付国債（第385回）の第II非価格競争入札結果（令和8年12月3日入札）」（https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261203a.htm）をもとに本サイト作成",
+   "published_date_only": true,
+   "view_url": null
+  },
+  {
+   "source_id": "SRC-013",
+   "url": "https://www.boj.or.jp/about/press/kaiken_2026/kk261201a.pdf",
+   "publisher": "日本銀行",
+   "publisher_type": "central_bank",
+   "title": "総裁記者会見",
+   "published_at": "2026-12-01",
+   "fetched_at": "2026-12-04T07:33:27+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "edffaa2a9dd42f730ff92b70b7133a3de113e89a024c03f1e4d1b684af2fd51a",
+   "usage": "quotable",
+   "attribution": "出典：日本銀行「総裁記者会見」（https://www.boj.or.jp/about/press/kaiken_2026/kk261201a.pdf）",
+   "processing_note": "日本銀行「総裁記者会見」（https://www.boj.or.jp/about/press/kaiken_2026/kk261201a.pdf）をもとに本サイト作成",
+   "published_date_only": true,
+   "view_url": null
+  }
+ ],
+ "sections": [
+  {
+   "section_id": "big",
+   "title": "大きな出来事",
+   "articles": [
+    {
+     "article_id": "ART-2026-12-04-001",
+     "event_id": "EVT-2026-12-04-001",
+     "headline": "伊藤忠商事の子会社による電通総研の公開買付け、60,742,387株の応募：伊藤忠は子会社への出資を176,003百万円に増やす（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-001-01",
+       "text": "伊藤忠商事の届け出によると、子会社の合同会社VICが11月2日から12月2日まで行った電通総研の株の公開買付けには、60,742,387株の応募があった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 60742387,
+         "unit": "株",
+         "label": "公開買付けへの応募株数"
+        }
+       ],
+       "source_ref": "SRC-002",
+       "excerpt": "において、60,742,387株の応募がありました",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLON）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLON）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-02",
+       "text": "VICには、伊藤忠商事が80.0％、伊藤忠商事の子会社が20.0％を出資している。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 80.0,
+         "unit": "%",
+         "label": "VICへの伊藤忠商事の出資比率"
+        },
+        {
+         "value": 20.0,
+         "unit": "%",
+         "label": "VICへの子会社の出資比率"
+        }
+       ],
+       "source_ref": "SRC-002",
+       "excerpt": "当社が80.0％、当社の子会社である株式会社アイエフピーが20.0％を出資する合同",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLON）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLON）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-03",
+       "text": "伊藤忠商事は買付けの代金の支払い（決済）のために12月8日付でVICに追加で出資し、VICの出資の額は3百万円から176,003百万円になる。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 3,
+         "unit": "百万円",
+         "label": "VICの出資の額（追加出資前）"
+        },
+        {
+         "value": 176003,
+         "unit": "百万円",
+         "label": "VICの出資の額（追加出資後）"
+        }
+       ],
+       "source_ref": "SRC-002",
+       "excerpt": "出資の額 ：異動前 ３百万円、異動後 176,003百万円",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLON）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLON）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-04",
+       "text": "電通総研の届け出によると、VICが持つ議決権は607,423個で、電通総研の総株主の議決権の31.07％にあたり、VICは新たに主要株主になる。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 607423,
+         "unit": "個",
+         "label": "VICの議決権の数（異動後）"
+        },
+        {
+         "value": 31.07,
+         "unit": "%",
+         "label": "VICの議決権の割合（異動後）"
+        }
+       ],
+       "source_ref": "SRC-004",
+       "excerpt": "異動後 607,423個 31.07％",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLU4）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLU4）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-05",
+       "text": "主要株主が変わる日は、公開買付けの決済が始まる12月9日の予定である。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 9,
+         "unit": "日",
+         "label": "日付（決済の開始日）"
+        }
+       ],
+       "source_ref": "SRC-004",
+       "excerpt": "2026年12月９日（本公開買付けの決済の開始日）",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLU4）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLU4）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-06",
+       "text": "公開買付けは、決めた値段と期間で、株主から株を買い集める手続きである。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-07",
+       "text": "会社の議決権の10％以上を持つ株主は「主要株主」と呼ばれ、主要株主が変わると、会社は臨時報告書を出す決まりになっている。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-12-04-001-1",
+       "text": "大手商社が情報処理サービスの会社を子会社にする動きが続けば、情報・通信業の中で、商社の取引網を使った事業の組み替えが進む可能性がある。",
+       "falsifier": "今後半年の間に、商社による情報・通信業の会社への公開買付けや大型出資の届け出が見られなければ、この見方は弱まる。",
+       "check_metric": "EDINETの公開買付届出書・臨時報告書のうち、卸売業の会社が情報・通信業の会社を対象にした件数",
+       "check_by": "2027-06-30"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    }
+   ]
+  },
+  {
+   "section_id": "change",
+   "title": "新しい変化",
+   "articles": [
+    {
+     "article_id": "ART-2026-12-04-002",
+     "event_id": "EVT-2026-12-04-002",
+     "headline": "日米の財務相がオンラインで会談：為替を含む市場の動きに、8月の協調介入のときの声明に沿って連携することで一致（財務省）",
+     "lines": [
+      {
+       "line_id": "L-002-01",
+       "text": "財務省によると、日本の財務大臣と米国の財務長官は日本時間12月3日夜にオンラインで会談し、為替を含む市場の動向について、本年8月の日米協調介入時の声明に沿って、高い警戒感をもって引き続き連携していくことで一致した。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 8,
+         "unit": "月",
+         "label": "日付（日米協調介入の月）"
+        }
+       ],
+       "source_ref": "SRC-009",
+       "excerpt": "本年8月の日米協調介入時におけるプレス声明のラインに沿って、高い警戒感をもって日米で引き続きしっかり連携していくことで一致しました",
+       "attribution": "出典：財務省「日米財務大臣会談（令和8年12月3日（木））」（https://www.mof.go.jp/policy/international_policy/convention/dialogue/20261203171208.html）",
+       "processing_note": "財務省「日米財務大臣会談（令和8年12月3日（木））」（https://www.mof.go.jp/policy/international_policy/convention/dialogue/20261203171208.html）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-02",
+       "text": "両大臣は、来年に米国がＧ７の議長になることを踏まえ、両国の協力をさらに強めていくことも再確認した。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 7,
+         "unit": "",
+         "label": "Ｇ７の数字（議長国の会合の名前）"
+        }
+       ],
+       "source_ref": "SRC-009",
+       "excerpt": "来年の米国のＧ７議長就任を踏まえ、両国間の協力をさらに強化していくことを再確認しました",
+       "attribution": "出典：財務省「日米財務大臣会談（令和8年12月3日（木））」（https://www.mof.go.jp/policy/international_policy/convention/dialogue/20261203171208.html）",
+       "processing_note": "財務省「日米財務大臣会談（令和8年12月3日（木））」（https://www.mof.go.jp/policy/international_policy/convention/dialogue/20261203171208.html）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-03",
+       "text": "「協調介入」は、複数の国の通貨当局が一緒に外国為替市場で通貨を売り買いし、為替相場の急な動きを抑えようとすることである。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-12-04-002-1",
+       "text": "日米の当局が為替の急な動きへの警戒を続けると表明したことで、円相場の大きな変動が抑えられれば、輸出の多い業種の採算の見通しが立てやすくなる可能性がある。",
+       "falsifier": "今後1か月の間に円の対ドル相場が1日で3％以上動く日があれば、この見方は成り立たない。",
+       "check_metric": "日本銀行が公表する東京市場の円の対ドル相場（17時時点）",
+       "check_by": "2027-01-08"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    },
+    {
+     "article_id": "ART-2026-12-04-003",
+     "event_id": "EVT-2026-12-04-003",
+     "headline": "住友林業、持っている政策保有株式の一部を売却：14,813百万円の特別利益を計上（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-003-01",
+       "text": "住友林業の届け出によると、同社は持っている政策保有株式の一部を2026年11月から12月にかけて売却し、2026年12月期の決算で投資有価証券売却益14,813百万円を特別利益として計上する。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 14813,
+         "unit": "百万円",
+         "label": "投資有価証券売却益"
+        }
+       ],
+       "source_ref": "SRC-003",
+       "excerpt": "投資有価証券売却益14,813百万円を特別利益として計上いたします",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLRJ）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLRJ）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-003-02",
+       "text": "この売却は、2026年8月10日に公表した「2025年12月末時点の政策保有株式時価（1,056億円）を2027年12月末までに半減する」という方針に基づくものである。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 1056,
+         "unit": "億円",
+         "label": "2025年12月末時点の政策保有株式の時価"
+        }
+       ],
+       "source_ref": "SRC-003",
+       "excerpt": "「2025年12月末時点の政策保有株式時価（1,056億円）を2027年12月末までに半減する」方針を公表しました",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLRJ）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLRJ）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-003-03",
+       "text": "政策保有株式は、投資の利益を得ることだけを目的とせず、取引関係の維持などのために会社が持っている他の会社の株式である。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-003-04",
+       "text": "特別利益は、ふだんの事業とは別に、その期だけ生じた利益を指す。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-12-04-003-1",
+       "text": "政策保有株式を減らす方針を掲げる会社が増えれば、売られる株を持つ会社の株主の顔ぶれが変わり、株を手放した会社には一度きりの売却益が出る例が増える可能性がある。",
+       "falsifier": "今後3か月の間、EDINETの臨時報告書で投資有価証券売却益の計上を届け出る件数が前の年の同じ時期より少なければ、この見方は弱まる。",
+       "check_metric": "EDINETの臨時報告書のうち、投資有価証券売却益を理由とするものの件数",
+       "check_by": "2027-03-31"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    },
+    {
+     "article_id": "ART-2026-12-04-004",
+     "event_id": "EVT-2026-12-04-004",
+     "headline": "フジミインコーポレーテッド、財務上の約束が付いた協調融資の契約を結ぶ（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-004-01",
+       "text": "フジミインコーポレーテッドの届け出によると、同社は2026年12月3日付で、財務上の特約が付いたシンジケートローン契約を結んだ。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 3,
+         "unit": "日",
+         "label": "日付（契約締結日）"
+        }
+       ],
+       "source_ref": "SRC-006",
+       "excerpt": "当社は2026年12月３日付で財務上の特約が付されたシンジケートローン契約（以下「本契約」といいます。）を締結しました",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLJM）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLJM）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-004-02",
+       "text": "特約の1つは、各年度末の連結の純資産を、2026年3月期末か直近の年度末のいずれか高い方の75%以上に保つことである。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 75,
+         "unit": "%",
+         "label": "純資産を維持する水準"
+        }
+       ],
+       "source_ref": "SRC-006",
+       "excerpt": "直近の事業年度末日のいずれか高い方の75%以上に維持すること",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLJM）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLJM）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-004-03",
+       "text": "シンジケートローンは、複数の銀行などが同じ条件で一緒にお金を貸す仕組みである。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-004-04",
+       "text": "財務上の特約は、借りる会社が守るべき財務の条件で、守れないと返済を早めるよう求められることがある。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-12-04-004-1",
+       "text": "製造業の会社が銀行団からの借り入れで資金を用意する例が増えれば、地方銀行を含む銀行業の貸出が伸びる可能性がある。",
+       "falsifier": "日本銀行の統計で、銀行の貸出残高の前年比の伸びが今後3か月で縮まれば、この見方は弱まる。",
+       "check_metric": "日本銀行 貸出・預金動向の貸出残高（前年比）",
+       "check_by": "2027-03-10"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    }
+   ]
+  },
+  {
+   "section_id": "ripple",
+   "title": "波及を追う",
+   "articles": [
+    {
+     "article_id": "ART-2026-12-04-005",
+     "event_id": "EVT-2026-12-04-005",
+     "headline": "国の借り入れと金利：エネルギー対策特別会計が7,853億円程度を借りる予定、日本銀行の総裁は「ここまで6回利上げ」（財務省・日本銀行）",
+     "lines": [
+      {
+       "line_id": "L-005-01",
+       "text": "財務省は12月3日、エネルギー対策特別会計の借入金について、12月10日に入札を行い、7,853億円程度を借り入れる予定だと公表した。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 7853,
+         "unit": "億円",
+         "label": "エネルギー対策特別会計の借入予定額"
+        }
+       ],
+       "source_ref": "SRC-010",
+       "excerpt": "5． 借入予定額 7,853億円程度",
+       "attribution": "出典：財務省「エネルギー対策特別会計の借入金の入札予定（令和8年12月3日公表）」（https://www.mof.go.jp/jgbs/auction/calendar/kariire/energy-offer261203.htm）",
+       "processing_note": "財務省「エネルギー対策特別会計の借入金の入札予定（令和8年12月3日公表）」（https://www.mof.go.jp/jgbs/auction/calendar/kariire/energy-offer261203.htm）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-02",
+       "text": "この借入金は、令和9年（2027年）12月20日に一括して返す予定である。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 20,
+         "unit": "日",
+         "label": "日付（償還日）"
+        }
+       ],
+       "source_ref": "SRC-010",
+       "excerpt": "4． 償還方法 令和9年12月20日に一括償還",
+       "attribution": "出典：財務省「エネルギー対策特別会計の借入金の入札予定（令和8年12月3日公表）」（https://www.mof.go.jp/jgbs/auction/calendar/kariire/energy-offer261203.htm）",
+       "processing_note": "財務省「エネルギー対策特別会計の借入金の入札予定（令和8年12月3日公表）」（https://www.mof.go.jp/jgbs/auction/calendar/kariire/energy-offer261203.htm）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-03",
+       "text": "12月3日の10年利付国債（第385回）の第Ⅱ非価格競争入札には、応募がなかった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 385,
+         "unit": "回",
+         "label": "国債の回号"
+        }
+       ],
+       "source_ref": "SRC-012",
+       "excerpt": "本日の10年利付国債（第385回）の第Ⅱ非価格競争入札に対する応募はありませんでした",
+       "attribution": "出典：財務省「10年利付国債（第385回）の第II非価格競争入札結果（令和8年12月3日入札）」（https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261203a.htm）",
+       "processing_note": "財務省「10年利付国債（第385回）の第II非価格競争入札結果（令和8年12月3日入札）」（https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261203a.htm）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-04",
+       "text": "11月26日の国債市場特別参加者会合の議事要旨によると、出席者からは「10年債利回りは3.115％まで上昇した後、11月に入ってからは6日に2.61％、前日も2.62％まで低下している」との意見が出た。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 3.115,
+         "unit": "%",
+         "label": "10年債利回り（上昇したときの水準）"
+        },
+        {
+         "value": 2.61,
+         "unit": "%",
+         "label": "10年債利回り（11月6日）"
+        },
+        {
+         "value": 2.62,
+         "unit": "%",
+         "label": "10年債利回り（会合の前日）"
+        }
+       ],
+       "source_ref": "SRC-011",
+       "excerpt": "10年債利回りは3.115％まで上昇した後、今月に入ってからは6日に2.61％、昨日も2.62％まで低下している",
+       "attribution": "出典：財務省「国債市場特別参加者会合（第121回）議事要旨」（https://www.mof.go.jp/about_mof/councils/meeting_of_jgbsp/proceedings/261126.html）",
+       "processing_note": "財務省「国債市場特別参加者会合（第121回）議事要旨」（https://www.mof.go.jp/about_mof/councils/meeting_of_jgbsp/proceedings/261126.html）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-05",
+       "text": "日本銀行の総裁は11月30日の会見で、ここまで6回利上げをしてきたと述べ、その影響は必ずしも出尽くしていないとして、利上げの影響を受けやすい建設や不動産などの聞き取りにも注意していると説明した。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 6,
+         "unit": "回",
+         "label": "日本銀行のこれまでの利上げの回数"
+        }
+       ],
+       "source_ref": "SRC-013",
+       "excerpt": "ここまで 6 回利上げをしてきまして",
+       "attribution": "出典：日本銀行「総裁記者会見」（https://www.boj.or.jp/about/press/kaiken_2026/kk261201a.pdf）",
+       "processing_note": "日本銀行「総裁記者会見」（https://www.boj.or.jp/about/press/kaiken_2026/kk261201a.pdf）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-06",
+       "text": "総裁は同じ会見で、今年6月末から7月にかけて株価が大きく下がった中でも、全体を判断して6月と9月に利上げをしたと述べた。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 6,
+         "unit": "月",
+         "label": "日付（利上げの月）"
+        },
+        {
+         "value": 9,
+         "unit": "月",
+         "label": "日付（利上げの月）"
+        }
+       ],
+       "source_ref": "SRC-013",
+       "excerpt": "6 月の利上げ、9 月の利上げも実施した",
+       "attribution": "出典：日本銀行「総裁記者会見」（https://www.boj.or.jp/about/press/kaiken_2026/kk261201a.pdf）",
+       "processing_note": "日本銀行「総裁記者会見」（https://www.boj.or.jp/about/press/kaiken_2026/kk261201a.pdf）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-07",
+       "text": "政策金利が上がると、銀行が貸し出しに付ける金利も上がりやすく、借り入れの多い会社ほど利払いの負担が増えやすい。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-08",
+       "text": "第Ⅱ非価格競争入札は、国債の入札のあとに、決められた参加者が入札で決まった価格で追加して買うことのできる仕組みである。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-12-04-005-1",
+       "text": "利上げの影響が建設業や不動産業で先に表れれば、借り入れに頼る開発の計画が見直され、建設の受注が伸び悩む可能性がある。",
+       "falsifier": "今後の統計で建設の受注額が前年を上回り続ければ、この見方は成り立たない。",
+       "check_metric": "国土交通省 建設工事受注動態統計の受注高（前年比）",
+       "check_by": "2027-03-31"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    }
+   ]
+  },
+  {
+   "section_id": "deep",
+   "title": "深掘り",
+   "articles": [
+    {
+     "article_id": "ART-2026-12-04-006",
+     "event_id": "EVT-2026-12-04-006",
+     "headline": "深掘り：会社の株主や株の仕組みが変わる届け出──ＩＨＩは主要株主が新たに加わる、ジャパンＭ＆Ａソリューションは株式交換を可決、トレンドマイクロは新株予約権を割り当て（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-006-01",
+       "text": "ＩＨＩの届け出によると、キャピタル・リサーチ・アンド・マネージメント・カンパニーが持つ議決権（共同保有者の分を合算）は、1,037,704個（9.77％）から1,087,292個（10.24％）に増え、同社はＩＨＩの主要株主になった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 1087292,
+         "unit": "個",
+         "label": "議決権の数（異動後）"
+        },
+        {
+         "value": 10.24,
+         "unit": "%",
+         "label": "議決権の割合（異動後）"
+        }
+       ],
+       "source_ref": "SRC-001",
+       "excerpt": "異動後 1,087,292個 10.24％",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLR3）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLR3）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-006-02",
+       "text": "異動前の議決権は1,037,704個で、割合は9.77％だった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 1037704,
+         "unit": "個",
+         "label": "議決権の数（異動前）"
+        },
+        {
+         "value": 9.77,
+         "unit": "%",
+         "label": "議決権の割合（異動前）"
+        }
+       ],
+       "source_ref": "SRC-001",
+       "excerpt": "異動前 1,037,704個 9.77％",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLR3）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLR3）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-006-03",
+       "text": "ＩＨＩは、2026年12月3日付でこの株主が大量保有報告書（変更報告書）を出したことで、主要株主の異動を確認したとしている。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 3,
+         "unit": "日",
+         "label": "日付（変更報告書の提出日）"
+        }
+       ],
+       "source_ref": "SRC-001",
+       "excerpt": "2026年12月３日付で、当該株主及びその共同保有者との連名により大量保有報告書（変更報告書）が関東財務局に提出された",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLR3）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLR3）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-006-04",
+       "text": "ジャパンＭ＆Ａソリューションは、2026年12月2日の臨時株主総会で議案を決議したと届け出た。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 2,
+         "unit": "日",
+         "label": "日付（臨時株主総会）"
+        }
+       ],
+       "source_ref": "SRC-008",
+       "excerpt": "当社は、2026年12月２日の当社臨時株主総会において、決議事項が決議されました",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLTK）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLTK）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-006-05",
+       "text": "ＳＢＩ辻・本郷Ｍ＆Ａ株式会社との株式交換契約を承認する議案は、賛成11,941個、反対59個で可決され、賛成の割合は99.49％だった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 11941,
+         "unit": "個",
+         "label": "賛成の議決権の数"
+        },
+        {
+         "value": 59,
+         "unit": "個",
+         "label": "反対の議決権の数"
+        },
+        {
+         "value": 99.49,
+         "unit": "%",
+         "label": "賛成の割合"
+        }
+       ],
+       "source_ref": "SRC-008",
+       "excerpt": "株式交換契約承認の件 11,941 59 － (注)１ 可決 99.49",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLTK）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLTK）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-006-06",
+       "text": "トレンドマイクロは、第46回新株予約権を3,950個発行すると届け出た。新株予約権1個あたりの株の数は100株である。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 3950,
+         "unit": "個",
+         "label": "新株予約権の発行数"
+        },
+        {
+         "value": 1,
+         "unit": "個",
+         "label": "新株予約権の単位"
+        },
+        {
+         "value": 100,
+         "unit": "株",
+         "label": "新株予約権1個あたりの株式の数"
+        }
+       ],
+       "source_ref": "SRC-005",
+       "excerpt": "3,950個（新株予約権１個当たりの目的となる株式の数は100株）",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLLO）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLLO）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-006-07",
+       "text": "新株予約権の目的となる株の数は、普通株式395,000株である。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 395000,
+         "unit": "株",
+         "label": "新株予約権の目的となる株式の数"
+        }
+       ],
+       "source_ref": "SRC-005",
+       "excerpt": "当社普通株式 395,000株",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLLO）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLLO）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-006-08",
+       "text": "割り当ての相手は、子会社の取締役と従業員の16名である。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 16,
+         "unit": "名",
+         "label": "割り当ての相手の人数"
+        },
+        {
+         "value": 3950,
+         "unit": "個",
+         "label": "割り当てる新株予約権の数"
+        }
+       ],
+       "source_ref": "SRC-005",
+       "excerpt": "子会社取締役、子会社従業員 16名 3,950個",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLLO）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLLO）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-006-09",
+       "text": "新株予約権は、決められた期間に決められた値段で、会社から株を受け取ることができる権利である。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-006-10",
+       "text": "株式交換は、ある会社が別の会社の株をすべて受け取り、代わりに自社の株などを渡して、完全な親子会社の関係をつくる手続きである。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-12-04-006-1",
+       "text": "大量保有報告書を出す投資家が機械業の会社の株を買い増す動きが続けば、機械業の会社で、株主への説明や資本の使い方を見直す例が増える可能性がある。",
+       "falsifier": "今後3か月の間に、投資家が機械業の会社の主要株主になったとする臨時報告書が出なければ、この見方は弱まる。",
+       "check_metric": "EDINETの臨時報告書（主要株主の異動）のうち、提出者が機械業の会社のものの件数",
+       "check_by": "2027-03-31"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    }
+   ]
+  }
+ ],
+ "baseline_late": false,
+ "verification": {
+  "script_version": "2.0.0",
+  "run_at": "2026-12-04T07:37:59.006455+09:00",
+  "first_run": {
+   "run_at": "2026-12-04T07:37:59.006455+09:00",
+   "baseline_late": false,
+   "market_open_reported": null,
+   "source_policy_overwritten": 14,
+   "generated_at_reported": null,
+   "generated_at_parsed": false,
+   "generated_at_drift_minutes": null,
+   "hypotheses_generated_at_reported": null,
+   "hypotheses_generated_at_parsed": false,
+   "hypotheses_generated_at_drift_minutes": null
+  },
+  "lines_total": 36,
+  "passed": 25,
+  "unverified": 0,
+  "reported_unverified": 0,
+  "explainer": 11,
+  "recommendation_stop_hits": 0,
+  "recommendation_stop_removed": 0,
+  "recommendation_warn_hits": 0,
+  "recommendation_warnings": [],
+  "stale_source_hits": 0,
+  "stale_source_hits_by_kind": {
+   "timed": 0,
+   "date_only": 0
+  },
+  "unknown_published_at_hits": 0,
+  "stale_check_skipped": 0,
+  "inference_dropped": 0,
+  "inference_company_name_removed": {
+   "count": 0,
+   "removed": []
+  },
+  "inference_company_name_check_skipped": false,
+  "hypothesis_violations": 0,
+  "unverified_reasons": {},
+  "ticker_crosscheck": "applied",
+  "edinet_doclist_partial": [],
+  "edinet_published_at_overwritten": 9,
+  "edinet_other_url_hits": 0,
+  "edinet_doc_files": {
+   "SRC-001": {
+    "files": [
+     "XBRL/PublicDoc/0100010_honbun_jpcrp050300-esr-001_E02128-000_2026-12-03_01_2026-12-03_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp050300-esr-001_E02128-000_2026-12-03_01_2026-12-03_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-002": {
+    "files": [
+     "XBRL/PublicDoc/0100010_honbun_jpcrp050300-esr-001_E02497-000_2026-12-03_01_2026-12-03_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp050300-esr-001_E02497-000_2026-12-03_01_2026-12-03_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-003": {
+    "files": [
+     "XBRL/PublicDoc/0101010_honbun_jpcrp050300-esr-001_E00011-000_2026-12-03_01_2026-12-03_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp050300-esr-001_E00011-000_2026-12-03_01_2026-12-03_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-004": {
+    "files": [
+     "XBRL/PublicDoc/0100010_honbun_jpcrp050300-esr-001_E05147-000_2026-12-03_01_2026-12-03_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp050300-esr-001_E05147-000_2026-12-03_01_2026-12-03_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-005": {
+    "files": [
+     "XBRL/PublicDoc/0101010_honbun_jpcrp050300-esr-001_E04999-000_2026-12-03_01_2026-12-03_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp050300-esr-001_E04999-000_2026-12-03_01_2026-12-03_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-006": {
+    "files": [
+     "XBRL/PublicDoc/0100010_honbun_jpcrp050300-esr-001_E01207-000_2026-12-03_01_2026-12-03_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp050300-esr-001_E01207-000_2026-12-03_01_2026-12-03_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-008": {
+    "files": [
+     "XBRL/PublicDoc/0101010_honbun_jpcrp050300-esr-001_E39008-000_2026-12-03_01_2026-12-03_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp050300-esr-001_E39008-000_2026-12-03_01_2026-12-03_ixbrl.htm"
+    ],
+    "fallback": false
+   }
+  },
+  "edinet_view_url_count": 9,
+  "attribution_overwritten": 39,
+  "attribution_generation_skipped": 0,
+  "baseline_late": false,
+  "slot_expected": "morning",
+  "slot_mismatch": false,
+  "source_usage_invalid_hits": 0,
+  "source_policy_applied": true,
+  "source_policy_overwritten": 14,
+  "source_policy_unlisted_domains": [],
+  "market_open_source": "calendar",
+  "market_open_overwritten": true,
+  "market_open_reported": null,
+  "codelist_unavailable": false,
+  "baseline_date_check_skipped": 0,
+  "evidence_filer_name_overridden": 5,
+  "evidence_doc_type_overridden": 5,
+  "impact_kind_overridden": 0,
+  "impact_kind_source_counts": {
+   "edinet_doctype_unmapped": 5
+  },
+  "impact_kind_undetermined_by_doc_type": {
+   "180": 5
+  },
+  "edinet_url_unparsed": 0,
+  "edinet_doclist_unavailable": false,
+  "horizon_overridden": 5,
+  "deadline_uncomputable": 0,
+  "horizon_recount_mismatch": 0,
+  "horizon_recount_skipped": 0,
+  "tob_side_subject_code_missing": 0,
+  "check11_removed": [],
+  "name_match_stage": {
+   "raw": 5,
+   "nfkc": 0,
+   "match_name": 0
+  },
+  "check11_longer_name_check_skipped": 0,
+  "check37_removed": [],
+  "check37_line_ids_trimmed": [],
+  "primary_line_ids_trimmed": [],
+  "corrections_removed": 0,
+  "deprecated_keys_removed": {
+   "direction": 0,
+   "evidence_excerpt": 0,
+   "falsifier": 0
+  },
+  "field_type_invalid_removed": [],
+  "industry_pick_field_type_invalid_removed": [],
+  "published_date_not_found": {
+   "count": 0,
+   "source_ids": [],
+   "reasons": {},
+   "dropped_line_ids": []
+  },
+  "published_timed_date_not_found": {
+   "count": 0,
+   "source_ids": [],
+   "reasons": {},
+   "dropped_line_ids": []
+  },
+  "published_at_unverified_hits": 0,
+  "published_at_unverified_sources": [],
+  "sources_published_at_null": {
+   "count": 1,
+   "source_ids": [
+    "SRC-011"
+   ]
+  },
+  "number_coverage": {
+   "text_number_tokens": 90,
+   "numbers_declared": 38,
+   "gap": 52,
+   "by_mark": {
+    "source_number_match": {
+     "text_number_tokens": 89,
+     "numbers_declared": 38
+    },
+    "explainer": {
+     "text_number_tokens": 1,
+     "numbers_declared": 0
+    }
+   }
+  },
+  "rerun_detected": false,
+  "date_only_number_lines": {
+   "count": 7,
+   "line_ids": [
+    "L-001-05",
+    "L-002-01",
+    "L-004-01",
+    "L-005-02",
+    "L-005-06",
+    "L-006-03",
+    "L-006-04"
+   ]
+  },
+  "self_declared_unverified": {
+   "count": 0,
+   "line_ids": []
+  },
+  "banned_word_hits": [
+   {
+    "word": "主要",
+    "location": "line_text",
+    "id": "L-001-04"
+   },
+   {
+    "word": "主要",
+    "location": "line_text",
+    "id": "L-001-05"
+   },
+   {
+    "word": "主要",
+    "location": "line_text",
+    "id": "L-001-07"
+   },
+   {
+    "word": "主要",
+    "location": "headline",
+    "id": "ART-2026-12-04-006"
+   },
+   {
+    "word": "主要",
+    "location": "line_text",
+    "id": "L-006-01"
+   },
+   {
+    "word": "主要",
+    "location": "line_text",
+    "id": "L-006-03"
+   },
+   {
+    "word": "主要",
+    "location": "hypothesis_relation_text",
+    "id": "2026-12-04-morning-2"
+   },
+   {
+    "word": "主要",
+    "location": "hypothesis_relation_text",
+    "id": "2026-12-04-morning-5"
+   },
+   {
+    "word": "主要",
+    "location": "hypothesis_impact_reason",
+    "id": "2026-12-04-morning-5"
+   }
+  ],
+  "speculative_word_counts": {
+   "relation_text": {
+    "恩恵": 0,
+    "見込まれる": 0,
+    "意識される": 0,
+    "なりやすい": 0
+   },
+   "impact_reason": {
+    "恩恵": 0,
+    "見込まれる": 0,
+    "意識される": 0,
+    "なりやすい": 0
+   }
+  },
+  "change_verified_lines_by_section": {
+   "big": 5,
+   "change": 6,
+   "ripple": 6,
+   "deep": 8
+  },
+  "recent_headlines_failed": false,
+  "published_date_only_sources": {
+   "count": 6,
+   "source_ids": [
+    "SRC-EDINET-LIST",
+    "SRC-EDINET-LIST-PREV",
+    "SRC-009",
+    "SRC-010",
+    "SRC-012",
+    "SRC-013"
+   ]
+  },
+  "empty_title_or_url_refs": {
+   "count": 0,
+   "line_ids": []
+  },
+  "reported_without_source": {
+   "count": 0,
+   "line_ids": []
+  },
+  "excerpt_spans_lines": {
+   "count": 0,
+   "line_ids": []
+  },
+  "excerpt_line_check_skipped": {
+   "count": 0,
+   "source_ids": []
+  },
+  "excerpt_check_log": {
+   "status": "ok",
+   "problems": {
+    "unreadable_lines": 0,
+    "other_edition_lines": 0
+   },
+   "run_count": 2,
+   "first_run_at": "2026-12-04T07:37:31.674504+09:00",
+   "last_run_at": "2026-12-04T07:37:55.287019+09:00",
+   "edited_after_last_check": false,
+   "removed_line_ids": [],
+   "added_line_ids": [],
+   "changed_marks": [],
+   "numbers_removed": [],
+   "last_counts": {
+    "ok": 25,
+    "spans_lines": 0,
+    "excerpt_not_found": 0,
+    "number_missing": 0,
+    "skipped": 0,
+    "body_check_failed": 0,
+    "reported_source_not_snippet": 0
+   },
+   "last_exit_code": 0
+  },
+  "upper_trading_between": [
+   {
+    "hypothesis_id": "2026-12-04-morning-1",
+    "company_name": "伊藤忠商事株式会社",
+    "submitted_at": "2026-12-03T15:30:00+09:00",
+    "baseline_point": "2026-12-04T09:00:00+09:00",
+    "trading_minutes": 0,
+    "reason": null
+   },
+   {
+    "hypothesis_id": "2026-12-04-morning-2",
+    "company_name": "株式会社電通総研",
+    "submitted_at": "2026-12-03T15:37:00+09:00",
+    "baseline_point": "2026-12-04T09:00:00+09:00",
+    "trading_minutes": 0,
+    "reason": null
+   },
+   {
+    "hypothesis_id": "2026-12-04-morning-3",
+    "company_name": "住友林業株式会社",
+    "submitted_at": "2026-12-03T15:30:00+09:00",
+    "baseline_point": "2026-12-04T09:00:00+09:00",
+    "trading_minutes": 0,
+    "reason": null
+   },
+   {
+    "hypothesis_id": "2026-12-04-morning-4",
+    "company_name": "株式会社フジミインコーポレーテッド",
+    "submitted_at": "2026-12-03T16:21:00+09:00",
+    "baseline_point": "2026-12-04T09:00:00+09:00",
+    "trading_minutes": 0,
+    "reason": null
+   },
+   {
+    "hypothesis_id": "2026-12-04-morning-5",
+    "company_name": "株式会社ＩＨＩ",
+    "submitted_at": "2026-12-03T15:16:00+09:00",
+    "baseline_point": "2026-12-04T09:00:00+09:00",
+    "trading_minutes": 14,
+    "reason": null
+   }
+  ],
+  "unregistered_numbers": {
+   "lines_with_unregistered": 3,
+   "total_unregistered": 4,
+   "excluded_date_time_tokens": 56,
+   "lines": [
+    {
+     "line_id": "L-004-02",
+     "values": [
+      "1"
+     ]
+    },
+    {
+     "line_id": "L-006-01",
+     "values": [
+      "1037704",
+      "9.77"
+     ]
+    },
+    {
+     "line_id": "L-006-06",
+     "values": [
+      "46"
+     ]
+    }
+   ]
+  },
+  "short_excerpts": {
+   "threshold": 3,
+   "count": 0,
+   "zero_letter_count": 0,
+   "lines": []
+  },
+  "reported_name_in_snippet": [],
+  "relation_text_role_mismatch": [
+   {
+    "hypothesis_id": "2026-12-04-morning-2",
+    "company_name": "株式会社電通総研",
+    "word": "公開買付けの対象",
+    "evidence_role": "filer_self",
+    "tob_side": null
+   }
+  ],
+  "industry_picks_not_shown": [],
+  "industries_shown_status": "ok",
+  "source_body_check": {
+   "machine_saved": {
+    "count": 5,
+    "source_ids": [
+     "SRC-009",
+     "SRC-010",
+     "SRC-011",
+     "SRC-012",
+     "SRC-013"
+    ]
+   },
+   "not_machine_saved": {
+    "count": 0,
+    "source_ids": []
+   },
+   "reconvert_mismatch": {
+    "count": 0,
+    "source_ids": [],
+    "details": []
+   },
+   "reconvert_skipped": {
+    "count": 0,
+    "source_ids": []
+   }
+  },
+  "source_body_downgraded": {
+   "count": 0,
+   "line_ids": [],
+   "by_reason": {}
+  },
+  "reported_source_not_snippet": {
+   "count": 0,
+   "line_ids": []
+  },
+  "reported_relation_text_mismatch": {
+   "count": 0,
+   "hypothesis_ids": []
+  },
+  "recent_editions_index_unavailable": false,
+  "recent_editions_unreadable": [],
+  "cross_edition_duplicates": {
+   "count": 0,
+   "duplicates": []
+  },
+  "followup_counts": {
+   "followup": 0,
+   "not_followup": 6
+  },
+  "followup_without_new_source": {
+   "count": 0,
+   "article_ids": []
+  },
+  "url_normalized_matches": {
+   "count": 0,
+   "matches": []
+  },
+  "followup_headline_mismatch": {
+   "count": 0,
+   "articles": []
+  },
+  "industry_picks_discarded": 0,
+  "industry_picks_total": 3,
+  "industry_examples_total": 0,
+  "industry_example_violations": {
+   "total": 0,
+   "reasons": {}
+  },
+  "ai_written_examples_discarded": 0,
+  "slot_violations": {
+   "total": 0,
+   "reasons": {}
+  },
+  "short_name_match_count": {
+   "count": 0,
+   "names": []
+  },
+  "allowed_industries_count": 30,
+  "legacy_substring_rule_dropped": {
+   "count": 0,
+   "names": []
+  },
+  "generic_name_dropped": {
+   "count": 0,
+   "names": []
+  }
+ }
+}
