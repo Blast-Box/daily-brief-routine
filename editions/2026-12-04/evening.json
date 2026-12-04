@@ -1,0 +1,1715 @@
+{
+ "schema_version": 2,
+ "edition_id": "2026-12-04-evening",
+ "date": "2026-12-04",
+ "slot": "evening",
+ "generated_at": "2026-12-04T17:16:15.470058+09:00",
+ "market_open": true,
+ "baseline": {
+  "date": "2026-12-07",
+  "price_type": "next_open"
+ },
+ "sources": [
+  {
+   "source_id": "SRC-EDINET-LIST",
+   "url": "https://api.edinet-fsa.go.jp/api/v2/documents.json?date=2026-12-04&type=2",
+   "publisher": "金融庁",
+   "publisher_type": "company_disclosure",
+   "title": "EDINET 書類一覧（2026年12月4日）",
+   "published_at": "2026-12-04",
+   "fetched_at": "2026-12-04T17:09:18+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "c3d328afd4a7ef574d8508852ad52f08d37103457da68c3e8f1e504eb3d56299",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/）をもとに本サイト作成",
+   "published_date_only": true,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/"
+  },
+  {
+   "source_id": "SRC-EDINET-LIST-PREV",
+   "url": "https://api.edinet-fsa.go.jp/api/v2/documents.json?date=2026-12-03&type=2",
+   "publisher": "金融庁",
+   "publisher_type": "company_disclosure",
+   "title": "EDINET 書類一覧（2026年12月3日）",
+   "published_at": "2026-12-03",
+   "fetched_at": "2026-12-04T17:09:24+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "27e20e797ea1f4d2eaaa72fbd5e5537a0cbeb5da46eef6053b7384f4415b1e11",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/）をもとに本サイト作成",
+   "published_date_only": true,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/"
+  },
+  {
+   "source_id": "SRC-001",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZM3R?type=1",
+   "publisher": "大阪製鐵株式会社",
+   "publisher_type": "company_disclosure",
+   "title": "公開買付報告書（大阪製鐵株式会社）",
+   "published_at": "2026-12-04T15:51:00+09:00",
+   "fetched_at": "2026-12-04T17:09:36+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "5432431139a2acff5dc1fad3974871b3a3bed78061c51ffc759331511254ccfe",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM3R）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM3R）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM3R"
+  },
+  {
+   "source_id": "SRC-002",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZM4D?type=1",
+   "publisher": "株式会社カチタス",
+   "publisher_type": "company_disclosure",
+   "title": "公開買付報告書（株式会社カチタス）",
+   "published_at": "2026-12-04T16:08:00+09:00",
+   "fetched_at": "2026-12-04T17:09:42+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "0ff5edd8f9c67e8e59fe9ade7fbdc510b9b2e07cf975b3b12d4e17162b65462f",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM4D）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM4D）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM4D"
+  },
+  {
+   "source_id": "SRC-005",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZLYR?type=1",
+   "publisher": "ＴＯＷＡ株式会社",
+   "publisher_type": "company_disclosure",
+   "title": "臨時報告書（ＴＯＷＡ株式会社）",
+   "published_at": "2026-12-04T16:31:00+09:00",
+   "fetched_at": "2026-12-04T17:10:04+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "973da44d900da7f5d6053cd020dfdfab9f3c5020b3fb43369ae7d574f5bad6a2",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLYR）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLYR）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLYR"
+  },
+  {
+   "source_id": "SRC-006",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZLLY?type=1",
+   "publisher": "月島ホールディングス株式会社",
+   "publisher_type": "company_disclosure",
+   "title": "臨時報告書（月島ホールディングス株式会社）",
+   "published_at": "2026-12-04T17:00:00+09:00",
+   "fetched_at": "2026-12-04T17:10:09+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "80849708e66730764c3410f2e3d7996204ada191dbd39d9250ebd7646b063a77",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLLY）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLLY）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLLY"
+  },
+  {
+   "source_id": "SRC-007",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZLD1?type=1",
+   "publisher": "永大産業株式会社",
+   "publisher_type": "company_disclosure",
+   "title": "臨時報告書（永大産業株式会社）",
+   "published_at": "2026-12-04T15:49:00+09:00",
+   "fetched_at": "2026-12-04T17:10:15+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "18242cee88780f79b245681c4c2776e46cf523a475cf876ec1b17c872a341108",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLD1）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLD1）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLD1"
+  },
+  {
+   "source_id": "SRC-008",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZM36?type=1",
+   "publisher": "株式会社駒井ハルテック",
+   "publisher_type": "company_disclosure",
+   "title": "臨時報告書（株式会社駒井ハルテック）",
+   "published_at": "2026-12-04T16:30:00+09:00",
+   "fetched_at": "2026-12-04T17:10:20+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "606e7e19cdfa97487c47f6011783e454155294852e197c33944bdad6570cd46d",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM36）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM36）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM36"
+  },
+  {
+   "source_id": "SRC-010",
+   "url": "https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/p20261204.htm",
+   "publisher": "財務省",
+   "publisher_type": "government_statistics",
+   "title": "個人向け国債の応募額（令和8年11月）",
+   "published_at": "2026-12-04",
+   "fetched_at": "2026-12-04T17:11:28+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "eae43a068740e65898869933fabf65dbb776f6c4f36032801ffe5f6ce32bfe28",
+   "usage": "quotable",
+   "attribution": "出典：財務省「個人向け国債の応募額（令和8年11月）」（https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/p20261204.htm）",
+   "processing_note": "財務省「個人向け国債の応募額（令和8年11月）」（https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/p20261204.htm）をもとに本サイト作成",
+   "published_date_only": true,
+   "view_url": null
+  },
+  {
+   "source_id": "SRC-011",
+   "url": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbi/proceedings/261127.html",
+   "publisher": "財務省",
+   "publisher_type": "government_statistics",
+   "title": "国債投資家懇談会（第101回）議事要旨",
+   "published_at": null,
+   "fetched_at": "2026-12-04T17:11:29+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "5e40d0c4a61a6a730fab787ee500603141c61f56e719a2af2007a80b7e0f9228",
+   "usage": "quotable",
+   "attribution": "出典：財務省「国債投資家懇談会（第101回）議事要旨」（https://www.mof.go.jp/about_mof/councils/meeting_of_jgbi/proceedings/261127.html）",
+   "processing_note": "財務省「国債投資家懇談会（第101回）議事要旨」（https://www.mof.go.jp/about_mof/councils/meeting_of_jgbi/proceedings/261127.html）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": null
+  },
+  {
+   "source_id": "SRC-012",
+   "url": "https://www.mof.go.jp/policy/budget/report/budget_use/fy2026/08_2gai.html",
+   "publisher": "財務省",
+   "publisher_type": "government_statistics",
+   "title": "令和8年度第2・四半期予算使用の状況の概要",
+   "published_at": null,
+   "fetched_at": "2026-12-04T17:11:31+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "3eff298bbe010db4a2916ee4223aaa1cecd501207a0bed01805da934381575a3",
+   "usage": "quotable",
+   "attribution": "出典：財務省「令和8年度第2・四半期予算使用の状況の概要」（https://www.mof.go.jp/policy/budget/report/budget_use/fy2026/08_2gai.html）",
+   "processing_note": "財務省「令和8年度第2・四半期予算使用の状況の概要」（https://www.mof.go.jp/policy/budget/report/budget_use/fy2026/08_2gai.html）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": null
+  }
+ ],
+ "sections": [
+  {
+   "section_id": "big",
+   "title": "大きな出来事",
+   "articles": [
+    {
+     "article_id": "ART-2026-12-04-001",
+     "event_id": "EVT-2026-12-04-001",
+     "headline": "国の一般会計、9月末までに歳入は予算の27.6%、歳出は48.9%が進む（財務省の予算使用の状況）",
+     "lines": [
+      {
+       "line_id": "L-001-01",
+       "text": "財務省によると、2026年度の一般会計の歳入予算額は1,254,227億円で、9月末までの累計で346,775億円（予算額の27.6%）が国に入った。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 1254227,
+         "unit": "億円",
+         "label": "一般会計の歳入予算額"
+        },
+        {
+         "value": 346775,
+         "unit": "億円",
+         "label": "第2・四半期までの歳入の累計"
+        },
+        {
+         "value": 27.6,
+         "unit": "%",
+         "label": "歳入予算額に対する累計の収入割合"
+        }
+       ],
+       "source_ref": "SRC-012",
+       "excerpt": "歳入 1,254,227 293,336 （前年同期　　14.3%）23.3% 346,775 （前年同期　　23.6%）27.6%",
+       "attribution": "出典：財務省「令和8年度第2・四半期予算使用の状況の概要」（https://www.mof.go.jp/policy/budget/report/budget_use/fy2026/08_2gai.html）",
+       "processing_note": "財務省「令和8年度第2・四半期予算使用の状況の概要」（https://www.mof.go.jp/policy/budget/report/budget_use/fy2026/08_2gai.html）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-02",
+       "text": "前の年の同じ時期の収入割合は23.6%だった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 23.6,
+         "unit": "%",
+         "label": "前年同期の累計の収入割合"
+        }
+       ],
+       "source_ref": "SRC-012",
+       "excerpt": "歳入 1,254,227 293,336 （前年同期　　14.3%）23.3% 346,775 （前年同期　　23.6%）27.6%",
+       "attribution": "出典：財務省「令和8年度第2・四半期予算使用の状況の概要」（https://www.mof.go.jp/policy/budget/report/budget_use/fy2026/08_2gai.html）",
+       "processing_note": "財務省「令和8年度第2・四半期予算使用の状況の概要」（https://www.mof.go.jp/policy/budget/report/budget_use/fy2026/08_2gai.html）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-03",
+       "text": "第2・四半期（7〜9月）の3か月間に国に入った金額は293,336億円で、予算額の23.3%（前年同期は14.3%）だった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 293336,
+         "unit": "億円",
+         "label": "第2・四半期に国に収納された金額"
+        },
+        {
+         "value": 23.3,
+         "unit": "%",
+         "label": "第2・四半期の収入割合"
+        },
+        {
+         "value": 14.3,
+         "unit": "%",
+         "label": "前年同期の第2・四半期の収入割合"
+        }
+       ],
+       "source_ref": "SRC-012",
+       "excerpt": "歳入 1,254,227 293,336 （前年同期　　14.3%）23.3% 346,775 （前年同期　　23.6%）27.6%",
+       "attribution": "出典：財務省「令和8年度第2・四半期予算使用の状況の概要」（https://www.mof.go.jp/policy/budget/report/budget_use/fy2026/08_2gai.html）",
+       "processing_note": "財務省「令和8年度第2・四半期予算使用の状況の概要」（https://www.mof.go.jp/policy/budget/report/budget_use/fy2026/08_2gai.html）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-04",
+       "text": "歳出は、今年度に使える額1,376,017億円のうち、9月末までの累計で673,194億円（48.9%）が支出された。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 1376017,
+         "unit": "億円",
+         "label": "一般会計の今年度に使用可能な額"
+        },
+        {
+         "value": 673194,
+         "unit": "億円",
+         "label": "第2・四半期までの支出の累計"
+        },
+        {
+         "value": 48.9,
+         "unit": "%",
+         "label": "使用可能な額に対する累計の支出割合"
+        }
+       ],
+       "source_ref": "SRC-012",
+       "excerpt": "歳出 1,376,017 282,721 （前年同期　　20.6%）20.5% 673,194 （前年同期　　49.7%）48.9%",
+       "attribution": "出典：財務省「令和8年度第2・四半期予算使用の状況の概要」（https://www.mof.go.jp/policy/budget/report/budget_use/fy2026/08_2gai.html）",
+       "processing_note": "財務省「令和8年度第2・四半期予算使用の状況の概要」（https://www.mof.go.jp/policy/budget/report/budget_use/fy2026/08_2gai.html）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-05",
+       "text": "前の年の同じ時期の支出割合は49.7%で、今年度はそれをわずかに下回った。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 49.7,
+         "unit": "%",
+         "label": "前年同期の累計の支出割合"
+        }
+       ],
+       "source_ref": "SRC-012",
+       "excerpt": "歳出 1,376,017 282,721 （前年同期　　20.6%）20.5% 673,194 （前年同期　　49.7%）48.9%",
+       "attribution": "出典：財務省「令和8年度第2・四半期予算使用の状況の概要」（https://www.mof.go.jp/policy/budget/report/budget_use/fy2026/08_2gai.html）",
+       "processing_note": "財務省「令和8年度第2・四半期予算使用の状況の概要」（https://www.mof.go.jp/policy/budget/report/budget_use/fy2026/08_2gai.html）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-06",
+       "text": "第2・四半期の3か月間に国から支出された金額は282,721億円（20.5%）だった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 282721,
+         "unit": "億円",
+         "label": "第2・四半期に国から支出された金額"
+        },
+        {
+         "value": 20.5,
+         "unit": "%",
+         "label": "第2・四半期の支出割合"
+        }
+       ],
+       "source_ref": "SRC-012",
+       "excerpt": "歳出 1,376,017 282,721 （前年同期　　20.6%）20.5% 673,194 （前年同期　　49.7%）48.9%",
+       "attribution": "出典：財務省「令和8年度第2・四半期予算使用の状況の概要」（https://www.mof.go.jp/policy/budget/report/budget_use/fy2026/08_2gai.html）",
+       "processing_note": "財務省「令和8年度第2・四半期予算使用の状況の概要」（https://www.mof.go.jp/policy/budget/report/budget_use/fy2026/08_2gai.html）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-07",
+       "text": "「予算使用の状況」は、国の予算がどれだけ使われ、税金などがどれだけ入ったかを、四半期ごとに国会と国民に報告するものである。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-12-04-001-1",
+       "text": "歳入の進み具合が前年を上回る状態が年度後半も続けば、年度途中の追加の国債発行を求める声が弱まり、国債を多く持つ銀行業や保険業の運用環境の見方に影響する可能性がある。",
+       "falsifier": "第3・四半期までの歳入の累計の割合が前年同期を下回れば、この見方は成り立たない。",
+       "check_metric": "財務省 令和8年度第3・四半期予算使用の状況の概要（一般会計の歳入の収入割合）",
+       "check_by": "2027-03-31"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    },
+    {
+     "article_id": "ART-2026-12-04-002",
+     "event_id": "EVT-2026-12-04-002",
+     "headline": "月島ホールディングス、三菱化工機との株式交換を臨時株主総会で可決：賛成比率は94.96%（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-002-01",
+       "text": "月島ホールディングスは12月4日の臨時株主総会で、三菱化工機との株式交換契約を承認する議案を、賛成296,748個・反対9,918個（賛成比率94.96%）で可決した。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 296748,
+         "unit": "個",
+         "label": "賛成した議決権の数"
+        },
+        {
+         "value": 9918,
+         "unit": "個",
+         "label": "反対した議決権の数"
+        },
+        {
+         "value": 94.96,
+         "unit": "%",
+         "label": "賛成比率"
+        }
+       ],
+       "source_ref": "SRC-006",
+       "excerpt": "株式交換契約承認の件  296,748  9,918  0  （注）１  94.96％  可決",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLLY）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLLY）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-02",
+       "text": "株式交換の効力が生じると、月島ホールディングスの株主は、共同持株会社となる三菱月島化工機ホールディングスの株主となる。三菱化工機は効力発生を条件に、2027年4月1日付で商号をこの名前に変える予定だ。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 2027,
+         "unit": "年",
+         "label": "日付（商号変更の年）"
+        }
+       ],
+       "source_ref": "SRC-006",
+       "excerpt": "三菱月島化工機ホールディングス株式会社（三菱化工機は本株式交換の効力発生を条件として2027年４月１日付で商号を左記のとおり変更する予定です",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLLY）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLLY）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-03",
+       "text": "定款の一部を変える議案も、賛成比率95.00%で可決された。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 95.0,
+         "unit": "%",
+         "label": "定款変更議案の賛成比率"
+        }
+       ],
+       "source_ref": "SRC-006",
+       "excerpt": "定款一部変更の件  296,889  9,777  0  （注）１  95.00％  可決",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLLY）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLLY）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-04",
+       "text": "株式交換は、ある会社の株主が持つ株を別の会社の株と取り替えて、完全な親会社と子会社の関係をつくる手続きである。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-12-04-002-1",
+       "text": "機械業では、持株会社をつくって同じ業種の会社どうしが事業をまとめる動きが続く可能性がある。",
+       "falsifier": "2027年4月1日までに株式交換が中止または延期されれば、この見方の前提が崩れる。",
+       "check_metric": "EDINETに提出される株式交換に関する臨時報告書・訂正臨時報告書の有無",
+       "check_by": "2027-04-01"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    }
+   ]
+  },
+  {
+   "section_id": "change",
+   "title": "新しい変化",
+   "articles": [
+    {
+     "article_id": "ART-2026-12-04-003",
+     "event_id": "EVT-2026-12-04-003",
+     "headline": "個人向け国債の11月の応募額、固定5年は7,298億円：発行は12月15日の予定（財務省）",
+     "lines": [
+      {
+       "line_id": "L-003-01",
+       "text": "財務省が12月4日に公表した11月の個人向け国債の応募額によると、固定5年（第188回債）は7,298億円だった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 188,
+         "unit": "回",
+         "label": "回号（固定5年）"
+        },
+        {
+         "value": 7298,
+         "unit": "億円",
+         "label": "固定5年の応募額"
+        }
+       ],
+       "source_ref": "SRC-010",
+       "excerpt": "個人向け利付国庫債券（固定 5年） 第188回債           7,298億円",
+       "attribution": "出典：財務省「個人向け国債の応募額（令和8年11月）」（https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/p20261204.htm）",
+       "processing_note": "財務省「個人向け国債の応募額（令和8年11月）」（https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/p20261204.htm）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-003-02",
+       "text": "固定3年（第198回債）は2,512億円だった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 198,
+         "unit": "回",
+         "label": "回号（固定3年）"
+        },
+        {
+         "value": 2512,
+         "unit": "億円",
+         "label": "固定3年の応募額"
+        }
+       ],
+       "source_ref": "SRC-010",
+       "excerpt": "個人向け利付国庫債券（固定 3年） 第198回債           2,512億円",
+       "attribution": "出典：財務省「個人向け国債の応募額（令和8年11月）」（https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/p20261204.htm）",
+       "processing_note": "財務省「個人向け国債の応募額（令和8年11月）」（https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/p20261204.htm）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-003-03",
+       "text": "変動10年（第200回債）は1,351億円だった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 200,
+         "unit": "回",
+         "label": "回号（変動10年）"
+        },
+        {
+         "value": 1351,
+         "unit": "億円",
+         "label": "変動10年の応募額"
+        }
+       ],
+       "source_ref": "SRC-010",
+       "excerpt": "個人向け利付国庫債券（変動10年）第200回債           1,351億円",
+       "attribution": "出典：財務省「個人向け国債の応募額（令和8年11月）」（https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/p20261204.htm）",
+       "processing_note": "財務省「個人向け国債の応募額（令和8年11月）」（https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/p20261204.htm）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-003-04",
+       "text": "発行日は12月15日の予定とされている。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 15,
+         "unit": "日",
+         "label": "日付（発行予定日）"
+        }
+       ],
+       "source_ref": "SRC-010",
+       "excerpt": "発行日は、令和8年12月15日を予定しています",
+       "attribution": "出典：財務省「個人向け国債の応募額（令和8年11月）」（https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/p20261204.htm）",
+       "processing_note": "財務省「個人向け国債の応募額（令和8年11月）」（https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/p20261204.htm）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-003-05",
+       "text": "個人向け国債は、国が個人などに向けて売る債券で、銀行や証券会社などの窓口で買える。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-12-04-003-1",
+       "text": "固定金利の個人向け国債への応募が多い状態が続けば、銀行業や証券業の窓口で、預金などから国債へお金が移る流れが続く可能性がある。",
+       "falsifier": "12月募集分の固定5年の応募額が11月の7,298億円を大きく下回れば、この見方は弱まる。",
+       "check_metric": "財務省 個人向け国債の応募額（令和8年12月）の固定5年の応募額",
+       "check_by": "2027-01-15"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    },
+    {
+     "article_id": "ART-2026-12-04-004",
+     "event_id": "EVT-2026-12-04-004",
+     "headline": "カチタスによる東武住販の公開買付けが成立：応募2,442,389株をすべて買付け、所有割合は90.13%に（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-004-01",
+       "text": "カチタスが東武住販の株を対象に行った公開買付けは、応募が2,442,389株で、成立の条件だった下限の1,776,600株以上となり、応募の全部を買い付ける。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 2442389,
+         "unit": "株",
+         "label": "応募株券等の総数"
+        },
+        {
+         "value": 1776600,
+         "unit": "株",
+         "label": "買付予定数の下限"
+        }
+       ],
+       "source_ref": "SRC-002",
+       "excerpt": "応募株券等の総数（2,442,389株）が買付予定数の下限（1,776,600株）以上となりましたので、公開買付開始公告及び公開買付届出書に記載のとおり、応募株券等の全部の買付け等を行います",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM4D）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM4D）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-004-02",
+       "text": "公開買付けの期間は2026年10月14日から12月3日までの35営業日だった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 35,
+         "unit": "営業日",
+         "label": "公開買付期間の長さ"
+        }
+       ],
+       "source_ref": "SRC-002",
+       "excerpt": "2026年10月14日（水曜日）から2026年12月３日（木曜日）まで（35営業日）",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM4D）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM4D）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-004-03",
+       "text": "買付け後のカチタスの株券等所有割合は90.13%になる。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 90.13,
+         "unit": "%",
+         "label": "買付け等後における株券等所有割合"
+        }
+       ],
+       "source_ref": "SRC-002",
+       "excerpt": "買付け等後における株券等所有割合 ((a＋d)／(g＋(b－c)＋(e－f))×100)（％）  90.13",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM4D）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM4D）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-004-04",
+       "text": "公開買付けは、決めた値段と期間で、株主から株を買い集める手続きである。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-12-04-004-1",
+       "text": "不動産業では、同じ業種の会社を公開買付けで子会社にする動きが続く可能性がある。",
+       "falsifier": "2027年3月末までに、不動産業の会社を対象とする公開買付届出書がEDINETにほとんど出なければ、この見方は成り立たない。",
+       "check_metric": "EDINETの公開買付届出書のうち、対象者が不動産業の件数",
+       "check_by": "2027-03-31"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    },
+    {
+     "article_id": "ART-2026-12-04-005",
+     "event_id": "EVT-2026-12-04-005",
+     "headline": "大阪製鐵の自社株の公開買付け、応募16,629,030株に対し2,800,000株を買付け（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-005-01",
+       "text": "大阪製鐵が自社の株を買い戻すために行った公開買付けには、16,629,030株の応募があった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 16629030,
+         "unit": "株",
+         "label": "応募数"
+        }
+       ],
+       "source_ref": "SRC-001",
+       "excerpt": "応募数（株）  16,629,030",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM3R）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM3R）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-02",
+       "text": "応募が買付予定数を超えたため、応募数に応じて割り振る方法（あん分比例）で計算し、2,800,000株を買い付けた。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 2800000,
+         "unit": "株",
+         "label": "買付けた株数"
+        }
+       ],
+       "source_ref": "SRC-001",
+       "excerpt": "あん分比例の方式により計算した各応募株主等からの買付け等をする株券等の数の合計は2,800,000株となり、この株数を買付けました",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM3R）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM3R）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-03",
+       "text": "買い付けなかった13,829,030株は、応募した株主に返される。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 13829030,
+         "unit": "株",
+         "label": "応募株主等に返還する株式数"
+        }
+       ],
+       "source_ref": "SRC-001",
+       "excerpt": "2,800,000  13,829,030",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM3R）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM3R）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-04",
+       "text": "公開買付けの期間は2026年11月5日から12月3日までの20営業日だった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 20,
+         "unit": "営業日",
+         "label": "公開買付期間の長さ"
+        }
+       ],
+       "source_ref": "SRC-001",
+       "excerpt": "2026年11月５日（木曜日）から2026年12月３日（木曜日）まで（20営業日）",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM3R）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM3R）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-05",
+       "text": "自社の株を公開買付けで買い戻すと、市場で売り買いされる株の数が減る。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-12-04-005-1",
+       "text": "鉄鋼業では、自社の株を公開買付けで買い戻して株主の構成を変える動きが続く可能性がある。",
+       "falsifier": "2027年3月末までに、鉄鋼業の会社による自社株の公開買付けの届け出が他に出なければ、この見方は成り立たない。",
+       "check_metric": "EDINETの公開買付届出書（発行者によるもの）のうち鉄鋼業の件数",
+       "check_by": "2027-03-31"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    }
+   ]
+  },
+  {
+   "section_id": "ripple",
+   "title": "波及を追う",
+   "articles": [
+    {
+     "article_id": "ART-2026-12-04-006",
+     "event_id": "EVT-2026-12-04-006",
+     "headline": "ＴＯＷＡに海外の投資会社が主要株主として加わる：議決権の割合は9.55%から11.15%に（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-006-01",
+       "text": "ＴＯＷＡの臨時報告書によると、主要株主となったエフィッシモ キャピタル マネージメントの議決権は、異動後に83,438個（11.15%）となった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 83438,
+         "unit": "個",
+         "label": "異動後の所有議決権の数"
+        },
+        {
+         "value": 11.15,
+         "unit": "%",
+         "label": "異動後の議決権の割合"
+        }
+       ],
+       "source_ref": "SRC-005",
+       "excerpt": "異動後  83,438個  11.15%",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLYR）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLYR）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-006-02",
+       "text": "異動前は71,448個（9.55%）だった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 71448,
+         "unit": "個",
+         "label": "異動前の所有議決権の数"
+        },
+        {
+         "value": 9.55,
+         "unit": "%",
+         "label": "異動前の議決権の割合"
+        }
+       ],
+       "source_ref": "SRC-005",
+       "excerpt": "異動前  71,448個  9.55%",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLYR）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLYR）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-006-03",
+       "text": "ＴＯＷＡの発行済株式総数は75,167,951株である。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 75167951,
+         "unit": "株",
+         "label": "発行済株式総数"
+        }
+       ],
+       "source_ref": "SRC-005",
+       "excerpt": "発行済株式総数　　普通株式　　 75,167,951株",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLYR）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLYR）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-006-04",
+       "text": "議決権の10%以上を持つ株主は法律で「主要株主」と呼ばれ、その顔ぶれが変わると、会社は臨時報告書を出す。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-12-04-006-1",
+       "text": "海外の投資会社が国内の製造業の株を買い増す動きが続けば、株主への還元や経営の見直しを求める声が機械業で強まる可能性がある。",
+       "falsifier": "2027年3月末までに、機械業の会社で海外の投資会社が主要株主となる臨時報告書がほとんど出なければ、この見方は成り立たない。",
+       "check_metric": "EDINETの主要株主の異動に関する臨時報告書のうち機械業の件数",
+       "check_by": "2027-03-31"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    },
+    {
+     "article_id": "ART-2026-12-04-007",
+     "event_id": "EVT-2026-12-04-007",
+     "headline": "永大産業、子会社どうしの合併を決議：資本金337百万円の特定子会社が2027年4月に消滅へ（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-007-01",
+       "text": "永大産業は12月4日付の取締役会で、特定子会社の異動をともなう連結子会社どうしの合併を決議した。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 2026,
+         "unit": "年",
+         "label": "日付（決議の年）"
+        }
+       ],
+       "source_ref": "SRC-007",
+       "excerpt": "2026年12月４日付けの取締役会において、特定子会社の異動を伴う連結子会社間の合併を行うことを決議いたしました",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLD1）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLD1）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-007-02",
+       "text": "合併で消える特定子会社の永大小名浜は、資本金が337百万円である。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 337,
+         "unit": "百万円",
+         "label": "特定子会社の資本金の額"
+        }
+       ],
+       "source_ref": "SRC-007",
+       "excerpt": "④ 資本金の額　　337百万円",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLD1）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLD1）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-007-03",
+       "text": "永大産業はこの子会社の議決権の100%を持っていた。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 100,
+         "unit": "%",
+         "label": "異動前の議決権の割合"
+        }
+       ],
+       "source_ref": "SRC-007",
+       "excerpt": "異動前      100％",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLD1）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLD1）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-007-04",
+       "text": "存続する連結子会社の関東住設産業は、合併の効力が生じる2027年4月1日に、商号を「プロダクツリンク」に変える。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 2027,
+         "unit": "年",
+         "label": "日付（合併の効力発生の年）"
+        }
+       ],
+       "source_ref": "SRC-007",
+       "excerpt": "関東住設産業株式会社（商号を合併効力発生日である2027年４月１日に「プロダクツリンク株式会社」へ変更）を存続会社とする吸収合併により消滅し",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLD1）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLD1）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-007-05",
+       "text": "特定子会社は、親会社に比べて規模が大きいなど、法律で決められた条件に当たる子会社のことで、その異動は臨時報告書で届け出る。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-12-04-007-1",
+       "text": "住宅向けの建材をつくる業種で、子会社をまとめて生産の体制を見直す動きが続く可能性がある。",
+       "falsifier": "2027年4月1日までに合併が中止または延期されれば、この見方の根拠が弱まる。",
+       "check_metric": "EDINETに提出される、この合併に関する訂正臨時報告書の有無",
+       "check_by": "2027-04-01"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    },
+    {
+     "article_id": "ART-2026-12-04-008",
+     "event_id": "EVT-2026-12-04-008",
+     "headline": "駒井ハルテック、個人の株主が主要株主でなくなる：議決権の割合は12.33%から9.46%に（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-008-01",
+       "text": "駒井ハルテックの臨時報告書によると、個人の株主が主要株主でなくなった。この株主の議決権は、異動前は5,582個（12.33%）だった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 5582,
+         "unit": "個",
+         "label": "異動前の所有議決権の数"
+        },
+        {
+         "value": 12.33,
+         "unit": "%",
+         "label": "異動前の議決権の割合"
+        }
+       ],
+       "source_ref": "SRC-008",
+       "excerpt": "異動前  5,582個  12.33%",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM36）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM36）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-008-02",
+       "text": "異動後は4,282個（9.46%）になった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 4282,
+         "unit": "個",
+         "label": "異動後の所有議決権の数"
+        },
+        {
+         "value": 9.46,
+         "unit": "%",
+         "label": "異動後の議決権の割合"
+        }
+       ],
+       "source_ref": "SRC-008",
+       "excerpt": "異動後  4,282個  9.46%",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM36）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM36）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-008-03",
+       "text": "駒井ハルテックの発行済株式総数は4,972,709株である。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 4972709,
+         "unit": "株",
+         "label": "発行済株式総数"
+        }
+       ],
+       "source_ref": "SRC-008",
+       "excerpt": "発行済株式総数　普通株式　4,972,709株",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM36）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM36）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    }
+   ]
+  },
+  {
+   "section_id": "deep",
+   "title": "深掘り",
+   "articles": [
+    {
+     "article_id": "ART-2026-12-04-009",
+     "event_id": "EVT-2026-12-04-009",
+     "headline": "深掘り：個人向け国債、今年度の発行は11月までで8兆円超──当初計画は5.9兆円（財務省の国債投資家懇談会の議事要旨）",
+     "lines": [
+      {
+       "line_id": "L-009-01",
+       "text": "財務省の議事要旨によると、理財局は11月27日の国債投資家懇談会で、個人向け国債は2026年度の当初発行計画で5.9兆円としていたが、11月分までの発行実績が8兆円を超える規模になり、計画額から大きく上振れていると説明した。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 5.9,
+         "unit": "兆円",
+         "label": "個人向け国債の令和8年度当初発行計画"
+        },
+        {
+         "value": 8,
+         "unit": "兆円",
+         "label": "11月分までの発行実績（超える規模）"
+        }
+       ],
+       "source_ref": "SRC-011",
+       "excerpt": "個人向け国債については、令和8年度当初発行計画では5.9兆円としていたが、11月分までの発行実績が8兆円を超える規模となっており",
+       "attribution": "出典：財務省「国債投資家懇談会（第101回）議事要旨」（https://www.mof.go.jp/about_mof/councils/meeting_of_jgbi/proceedings/261127.html）",
+       "processing_note": "財務省「国債投資家懇談会（第101回）議事要旨」（https://www.mof.go.jp/about_mof/councils/meeting_of_jgbi/proceedings/261127.html）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-009-02",
+       "text": "理財局は、新しい変動利付国債について、初回発行は2年債を想定し、市場のニーズを見極めたうえで発行規模などを決めると9月に伝えていたと説明した。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 2,
+         "unit": "年",
+         "label": "想定する初回発行の年限"
+        }
+       ],
+       "source_ref": "SRC-011",
+       "excerpt": "初回発行は2年債を想定し、市場のニーズをしっかり見極めた上で発行規模等を決める",
+       "attribution": "出典：財務省「国債投資家懇談会（第101回）議事要旨」（https://www.mof.go.jp/about_mof/councils/meeting_of_jgbi/proceedings/261127.html）",
+       "processing_note": "財務省「国債投資家懇談会（第101回）議事要旨」（https://www.mof.go.jp/about_mof/councils/meeting_of_jgbi/proceedings/261127.html）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-009-03",
+       "text": "そのうえで、令和9年（2027年）1〜3月期は変動利付国債の発行を行わないことを、前日の国債市場特別参加者会合で提案したと説明した。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 9,
+         "unit": "年",
+         "label": "日付（令和9年）"
+        }
+       ],
+       "source_ref": "SRC-011",
+       "excerpt": "令和9年1-3月期については発行を行わないこととし、来年の年央ヒアリングにおいて改めてニーズを確認し",
+       "attribution": "出典：財務省「国債投資家懇談会（第101回）議事要旨」（https://www.mof.go.jp/about_mof/councils/meeting_of_jgbi/proceedings/261127.html）",
+       "processing_note": "財務省「国債投資家懇談会（第101回）議事要旨」（https://www.mof.go.jp/about_mof/councils/meeting_of_jgbi/proceedings/261127.html）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-009-04",
+       "text": "変動利付国債は、市場の金利の動きに合わせて受け取る利子が変わる国債である。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-009-05",
+       "text": "出席者の中には、クライメート・トランジション国債（CT債）について、1回の入札あたり500億円程度の増額の余地があるとの意見もあった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 1,
+         "unit": "回",
+         "label": "件数（入札1回あたり）"
+        },
+        {
+         "value": 500,
+         "unit": "億円",
+         "label": "CT債の増額の余地（入札1回あたり）"
+        }
+       ],
+       "source_ref": "SRC-011",
+       "excerpt": "投資家の需要は強く1回の入札当たり500億円程度の増額の余地はあると考えている",
+       "attribution": "出典：財務省「国債投資家懇談会（第101回）議事要旨」（https://www.mof.go.jp/about_mof/councils/meeting_of_jgbi/proceedings/261127.html）",
+       "processing_note": "財務省「国債投資家懇談会（第101回）議事要旨」（https://www.mof.go.jp/about_mof/councils/meeting_of_jgbi/proceedings/261127.html）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-009-06",
+       "text": "別の出席者からは、流動性供給入札の残存1〜5年のゾーンについて、現状の金額から1,000億円程度は増額の余地があるとの意見が出た。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 1000,
+         "unit": "億円",
+         "label": "流動性供給入札の増額の余地"
+        }
+       ],
+       "source_ref": "SRC-011",
+       "excerpt": "現状の金額から1,000億円程度は増額余地があると考えている",
+       "attribution": "出典：財務省「国債投資家懇談会（第101回）議事要旨」（https://www.mof.go.jp/about_mof/councils/meeting_of_jgbi/proceedings/261127.html）",
+       "processing_note": "財務省「国債投資家懇談会（第101回）議事要旨」（https://www.mof.go.jp/about_mof/councils/meeting_of_jgbi/proceedings/261127.html）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-009-07",
+       "text": "国債の発行計画は、どの年限の国債をどれだけ出すかを、国が年度ごとに決めたものである。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-12-04-009-1",
+       "text": "個人向け国債の発行が計画を上回る状態が続けば、令和9年度の国債発行計画で、個人向けの発行予定額が引き上げられる可能性がある。",
+       "falsifier": "12月下旬に示される令和9年度国債発行計画で、個人向け国債の予定額が令和8年度当初の5.9兆円以下なら、この見方は外れる。",
+       "check_metric": "財務省 令和9年度国債発行計画の個人向け国債の発行予定額",
+       "check_by": "2026-12-31"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    }
+   ]
+  }
+ ],
+ "baseline_late": false,
+ "verification": {
+  "script_version": "2.0.0",
+  "run_at": "2026-12-04T17:16:15.470058+09:00",
+  "first_run": {
+   "run_at": "2026-12-04T17:16:15.470058+09:00",
+   "baseline_late": false,
+   "market_open_reported": null,
+   "source_policy_overwritten": 11,
+   "generated_at_reported": null,
+   "generated_at_parsed": false,
+   "generated_at_drift_minutes": null,
+   "hypotheses_generated_at_reported": null,
+   "hypotheses_generated_at_parsed": false,
+   "hypotheses_generated_at_drift_minutes": null
+  },
+  "lines_total": 44,
+  "passed": 35,
+  "unverified": 0,
+  "reported_unverified": 0,
+  "explainer": 9,
+  "recommendation_stop_hits": 0,
+  "recommendation_stop_removed": 0,
+  "recommendation_warn_hits": 0,
+  "recommendation_warnings": [],
+  "stale_source_hits": 0,
+  "stale_source_hits_by_kind": {
+   "timed": 0,
+   "date_only": 0
+  },
+  "unknown_published_at_hits": 0,
+  "stale_check_skipped": 0,
+  "inference_dropped": 0,
+  "inference_company_name_removed": {
+   "count": 0,
+   "removed": []
+  },
+  "inference_company_name_check_skipped": false,
+  "hypothesis_violations": 0,
+  "unverified_reasons": {},
+  "ticker_crosscheck": "applied",
+  "edinet_doclist_partial": [],
+  "edinet_published_at_overwritten": 8,
+  "edinet_other_url_hits": 0,
+  "edinet_doc_files": {
+   "SRC-001": {
+    "files": [
+     "XBRL/PublicDoc/0100000_honbun_jptoi040000-tor-001_E01262-000_2026-12-04_01_2026-12-04_ixbrl.htm",
+     "XBRL/PublicDoc/0200000_honbun_jptoi040000-tor-001_E01262-000_2026-12-04_01_2026-12-04_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jptoi040000-tor-001_E01262-000_2026-12-04_01_2026-12-04_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-002": {
+    "files": [
+     "XBRL/PublicDoc/0101010_honbun_jptoo060000-tor-001_E33622-000_2026-12-04_01_2026-12-04_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jptoo060000-tor-001_E33622-000_2026-12-04_01_2026-12-04_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-005": {
+    "files": [
+     "XBRL/PublicDoc/0100010_honbun_jpcrp050300-esr-001_E01708-000_2026-12-04_01_2026-12-04_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp050300-esr-001_E01708-000_2026-12-04_01_2026-12-04_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-006": {
+    "files": [
+     "XBRL/PublicDoc/0101010_honbun_jpcrp050300-esr-001_E01537-000_2026-12-04_01_2026-12-04_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp050300-esr-001_E01537-000_2026-12-04_01_2026-12-04_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-007": {
+    "files": [
+     "XBRL/PublicDoc/0101010_honbun_jpcrp050300-esr-001_E00631-000_2026-12-04_01_2026-12-04_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp050300-esr-001_E00631-000_2026-12-04_01_2026-12-04_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-008": {
+    "files": [
+     "XBRL/PublicDoc/0101010_honbun_jpcrp050300-esr-001_E01362-000_2026-12-04_01_2026-12-04_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp050300-esr-001_E01362-000_2026-12-04_01_2026-12-04_ixbrl.htm"
+    ],
+    "fallback": false
+   }
+  },
+  "edinet_view_url_count": 8,
+  "attribution_overwritten": 46,
+  "attribution_generation_skipped": 0,
+  "baseline_late": false,
+  "slot_expected": "evening",
+  "slot_mismatch": false,
+  "source_usage_invalid_hits": 0,
+  "source_policy_applied": true,
+  "source_policy_overwritten": 11,
+  "source_policy_unlisted_domains": [],
+  "market_open_source": "calendar",
+  "market_open_overwritten": true,
+  "market_open_reported": null,
+  "codelist_unavailable": false,
+  "baseline_date_check_skipped": 0,
+  "evidence_filer_name_overridden": 5,
+  "evidence_doc_type_overridden": 5,
+  "impact_kind_overridden": 3,
+  "impact_kind_source_counts": {
+   "edinet_doctype": 3,
+   "edinet_doctype_unmapped": 2
+  },
+  "impact_kind_undetermined_by_doc_type": {
+   "180": 2
+  },
+  "edinet_url_unparsed": 0,
+  "edinet_doclist_unavailable": false,
+  "horizon_overridden": 5,
+  "deadline_uncomputable": 0,
+  "horizon_recount_mismatch": 0,
+  "horizon_recount_skipped": 0,
+  "tob_side_subject_code_missing": 0,
+  "check11_removed": [],
+  "name_match_stage": {
+   "raw": 5,
+   "nfkc": 0,
+   "match_name": 0
+  },
+  "check11_longer_name_check_skipped": 0,
+  "check37_removed": [],
+  "check37_line_ids_trimmed": [],
+  "primary_line_ids_trimmed": [],
+  "corrections_removed": 0,
+  "deprecated_keys_removed": {
+   "direction": 0,
+   "evidence_excerpt": 0,
+   "falsifier": 0
+  },
+  "field_type_invalid_removed": [],
+  "industry_pick_field_type_invalid_removed": [],
+  "published_date_not_found": {
+   "count": 0,
+   "source_ids": [],
+   "reasons": {},
+   "dropped_line_ids": []
+  },
+  "published_timed_date_not_found": {
+   "count": 0,
+   "source_ids": [],
+   "reasons": {},
+   "dropped_line_ids": []
+  },
+  "published_at_unverified_hits": 0,
+  "published_at_unverified_sources": [],
+  "sources_published_at_null": {
+   "count": 2,
+   "source_ids": [
+    "SRC-011",
+    "SRC-012"
+   ]
+  },
+  "number_coverage": {
+   "text_number_tokens": 98,
+   "numbers_declared": 54,
+   "gap": 44,
+   "by_mark": {
+    "source_number_match": {
+     "text_number_tokens": 97,
+     "numbers_declared": 54
+    },
+    "explainer": {
+     "text_number_tokens": 1,
+     "numbers_declared": 0
+    }
+   }
+  },
+  "rerun_detected": false,
+  "date_only_number_lines": {
+   "count": 5,
+   "line_ids": [
+    "L-002-02",
+    "L-003-04",
+    "L-007-01",
+    "L-007-04",
+    "L-009-03"
+   ]
+  },
+  "self_declared_unverified": {
+   "count": 0,
+   "line_ids": []
+  },
+  "banned_word_hits": [
+   {
+    "word": "主要",
+    "location": "headline",
+    "id": "ART-2026-12-04-006"
+   },
+   {
+    "word": "主要",
+    "location": "line_text",
+    "id": "L-006-01"
+   },
+   {
+    "word": "主要",
+    "location": "line_text",
+    "id": "L-006-04"
+   },
+   {
+    "word": "主要",
+    "location": "headline",
+    "id": "ART-2026-12-04-008"
+   },
+   {
+    "word": "主要",
+    "location": "line_text",
+    "id": "L-008-01"
+   },
+   {
+    "word": "主要",
+    "location": "hypothesis_relation_text",
+    "id": "2026-12-04-evening-5"
+   },
+   {
+    "word": "主要",
+    "location": "hypothesis_impact_reason",
+    "id": "2026-12-04-evening-5"
+   }
+  ],
+  "speculative_word_counts": {
+   "relation_text": {
+    "恩恵": 0,
+    "見込まれる": 0,
+    "意識される": 0,
+    "なりやすい": 0
+   },
+   "impact_reason": {
+    "恩恵": 0,
+    "見込まれる": 0,
+    "意識される": 0,
+    "なりやすい": 0
+   }
+  },
+  "change_verified_lines_by_section": {
+   "big": 9,
+   "change": 11,
+   "ripple": 10,
+   "deep": 5
+  },
+  "recent_headlines_failed": false,
+  "published_date_only_sources": {
+   "count": 3,
+   "source_ids": [
+    "SRC-EDINET-LIST",
+    "SRC-EDINET-LIST-PREV",
+    "SRC-010"
+   ]
+  },
+  "empty_title_or_url_refs": {
+   "count": 0,
+   "line_ids": []
+  },
+  "reported_without_source": {
+   "count": 0,
+   "line_ids": []
+  },
+  "excerpt_spans_lines": {
+   "count": 0,
+   "line_ids": []
+  },
+  "excerpt_line_check_skipped": {
+   "count": 0,
+   "source_ids": []
+  },
+  "excerpt_check_log": {
+   "status": "ok",
+   "problems": {
+    "unreadable_lines": 0,
+    "other_edition_lines": 0
+   },
+   "run_count": 1,
+   "first_run_at": "2026-12-04T17:16:09.617801+09:00",
+   "last_run_at": "2026-12-04T17:16:09.617801+09:00",
+   "edited_after_last_check": false,
+   "removed_line_ids": [],
+   "added_line_ids": [],
+   "changed_marks": [],
+   "numbers_removed": [],
+   "last_counts": {
+    "ok": 35,
+    "spans_lines": 0,
+    "excerpt_not_found": 0,
+    "number_missing": 0,
+    "skipped": 0,
+    "body_check_failed": 0,
+    "reported_source_not_snippet": 0
+   },
+   "last_exit_code": 0
+  },
+  "upper_trading_between": [
+   {
+    "hypothesis_id": "2026-12-04-evening-1",
+    "company_name": "株式会社カチタス",
+    "submitted_at": "2026-12-04T16:08:00+09:00",
+    "baseline_point": "2026-12-07T09:00:00+09:00",
+    "trading_minutes": 0,
+    "reason": null
+   },
+   {
+    "hypothesis_id": "2026-12-04-evening-2",
+    "company_name": "株式会社東武住販",
+    "submitted_at": "2026-12-04T16:08:00+09:00",
+    "baseline_point": "2026-12-07T09:00:00+09:00",
+    "trading_minutes": 0,
+    "reason": null
+   },
+   {
+    "hypothesis_id": "2026-12-04-evening-3",
+    "company_name": "大阪製鐵株式会社",
+    "submitted_at": "2026-12-04T15:51:00+09:00",
+    "baseline_point": "2026-12-07T09:00:00+09:00",
+    "trading_minutes": 0,
+    "reason": null
+   },
+   {
+    "hypothesis_id": "2026-12-04-evening-4",
+    "company_name": "月島ホールディングス株式会社",
+    "submitted_at": "2026-12-04T17:00:00+09:00",
+    "baseline_point": "2026-12-07T09:00:00+09:00",
+    "trading_minutes": 0,
+    "reason": null
+   },
+   {
+    "hypothesis_id": "2026-12-04-evening-5",
+    "company_name": "ＴＯＷＡ株式会社",
+    "submitted_at": "2026-12-04T16:31:00+09:00",
+    "baseline_point": "2026-12-07T09:00:00+09:00",
+    "trading_minutes": 0,
+    "reason": null
+   }
+  ],
+  "unregistered_numbers": {
+   "lines_with_unregistered": 4,
+   "total_unregistered": 7,
+   "excluded_date_time_tokens": 42,
+   "lines": [
+    {
+     "line_id": "L-001-03",
+     "values": [
+      "2",
+      "7",
+      "3"
+     ]
+    },
+    {
+     "line_id": "L-001-06",
+     "values": [
+      "2",
+      "3"
+     ]
+    },
+    {
+     "line_id": "L-009-03",
+     "values": [
+      "1"
+     ]
+    },
+    {
+     "line_id": "L-009-06",
+     "values": [
+      "1"
+     ]
+    }
+   ]
+  },
+  "short_excerpts": {
+   "threshold": 3,
+   "count": 2,
+   "zero_letter_count": 1,
+   "lines": [
+    {
+     "line_id": "L-005-03",
+     "letters": 0
+    },
+    {
+     "line_id": "L-007-03",
+     "letters": 3
+    }
+   ]
+  },
+  "reported_name_in_snippet": [],
+  "relation_text_role_mismatch": [],
+  "industry_picks_not_shown": [],
+  "industries_shown_status": "ok",
+  "source_body_check": {
+   "machine_saved": {
+    "count": 3,
+    "source_ids": [
+     "SRC-010",
+     "SRC-011",
+     "SRC-012"
+    ]
+   },
+   "not_machine_saved": {
+    "count": 0,
+    "source_ids": []
+   },
+   "reconvert_mismatch": {
+    "count": 0,
+    "source_ids": [],
+    "details": []
+   },
+   "reconvert_skipped": {
+    "count": 0,
+    "source_ids": []
+   }
+  },
+  "source_body_downgraded": {
+   "count": 0,
+   "line_ids": [],
+   "by_reason": {}
+  },
+  "reported_source_not_snippet": {
+   "count": 0,
+   "line_ids": []
+  },
+  "reported_relation_text_mismatch": {
+   "count": 0,
+   "hypothesis_ids": []
+  },
+  "recent_editions_index_unavailable": false,
+  "recent_editions_unreadable": [],
+  "cross_edition_duplicates": {
+   "count": 0,
+   "duplicates": []
+  },
+  "followup_counts": {
+   "followup": 0,
+   "not_followup": 9
+  },
+  "followup_without_new_source": {
+   "count": 0,
+   "article_ids": []
+  },
+  "url_normalized_matches": {
+   "count": 0,
+   "matches": []
+  },
+  "followup_headline_mismatch": {
+   "count": 0,
+   "articles": []
+  },
+  "industry_picks_discarded": 0,
+  "industry_picks_total": 5,
+  "industry_examples_total": 0,
+  "industry_example_violations": {
+   "total": 0,
+   "reasons": {}
+  },
+  "ai_written_examples_discarded": 0,
+  "slot_violations": {
+   "total": 0,
+   "reasons": {}
+  },
+  "short_name_match_count": {
+   "count": 0,
+   "names": []
+  },
+  "allowed_industries_count": 30,
+  "legacy_substring_rule_dropped": {
+   "count": 0,
+   "names": []
+  },
+  "generic_name_dropped": {
+   "count": 0,
+   "names": []
+  }
+ }
+}

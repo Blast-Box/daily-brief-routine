@@ -1,0 +1,267 @@
+{
+ "schema_version": 3,
+ "edition_id": "2026-12-04-evening",
+ "generated_at": "2026-12-04T17:16:15.470058+09:00",
+ "market_open": true,
+ "baseline_late": false,
+ "hypotheses": [
+  {
+   "hypothesis_id": "2026-12-04-evening-1",
+   "event_id": "EVT-2026-12-04-004",
+   "company_name": "株式会社カチタス",
+   "ticker": "8919",
+   "ticker_source": "edinet_seccode",
+   "article_id": "ART-2026-12-04-004",
+   "line_ids": [
+    "L-004-01",
+    "L-004-03"
+   ],
+   "evidence_grade": "primary",
+   "evidence_source_ref": "SRC-002",
+   "evidence_filer_name": "株式会社カチタス",
+   "evidence_doc_type": "公開買付報告書",
+   "evidence_role": "filer_self",
+   "impact_kind": "price_stated",
+   "impact_reason": "公開買付報告書。本文に応募株券等の総数（2,442,389株）の全部を買い付けると書かれている。",
+   "news_entity": null,
+   "entity_relation": "same",
+   "relation_text": "株式会社カチタスは、株式会社東武住販の株に対する公開買付けの結果を、公開買付報告書で自ら届け出た買付者という立場にある。",
+   "auto_check_target": true,
+   "added_by": "auto",
+   "baseline_date": "2026-12-07",
+   "baseline_price_type": "next_open",
+   "baseline_observed_at": null,
+   "baseline_benchmark_price": null,
+   "baseline_benchmark_observed_at": null,
+   "baseline_late_input": false,
+   "horizon_business_days": 5,
+   "deadline_date": "2026-12-14",
+   "links": {
+    "price_history": "https://finance.yahoo.co.jp/quote/8919.T/history",
+    "disclosure_search": "https://www.release.tdnet.info/inbs/I_main_00.html"
+   },
+   "impact_kind_source": "edinet_doctype",
+   "tob_side": "bidder",
+   "duplicate_of": null
+  },
+  {
+   "hypothesis_id": "2026-12-04-evening-2",
+   "event_id": "EVT-2026-12-04-004",
+   "company_name": "株式会社東武住販",
+   "ticker": "3297",
+   "ticker_source": "edinet_codelist",
+   "article_id": "ART-2026-12-04-004",
+   "line_ids": [
+    "L-004-01",
+    "L-004-03"
+   ],
+   "evidence_grade": "primary",
+   "evidence_source_ref": "SRC-002",
+   "evidence_filer_name": "株式会社カチタス",
+   "evidence_doc_type": "公開買付報告書",
+   "evidence_role": "mentioned",
+   "impact_kind": "price_stated",
+   "impact_reason": "公開買付報告書。本文に株式会社東武住販が対象者であり、応募株券等の総数（2,442,389株）の全部を買い付けると書かれている。",
+   "news_entity": null,
+   "entity_relation": "same",
+   "relation_text": "株式会社東武住販は、株式会社カチタスが行った公開買付けの対象という立場にある。",
+   "auto_check_target": true,
+   "added_by": "auto",
+   "baseline_date": "2026-12-07",
+   "baseline_price_type": "next_open",
+   "baseline_observed_at": null,
+   "baseline_benchmark_price": null,
+   "baseline_benchmark_observed_at": null,
+   "baseline_late_input": false,
+   "horizon_business_days": 5,
+   "deadline_date": "2026-12-14",
+   "links": {
+    "price_history": "https://finance.yahoo.co.jp/quote/3297.T/history",
+    "disclosure_search": "https://www.release.tdnet.info/inbs/I_main_00.html"
+   },
+   "impact_kind_source": "edinet_doctype",
+   "tob_side": "target",
+   "duplicate_of": null
+  },
+  {
+   "hypothesis_id": "2026-12-04-evening-3",
+   "event_id": "EVT-2026-12-04-005",
+   "company_name": "大阪製鐵株式会社",
+   "ticker": "5449",
+   "ticker_source": "edinet_seccode",
+   "article_id": "ART-2026-12-04-005",
+   "line_ids": [
+    "L-005-01",
+    "L-005-02"
+   ],
+   "evidence_grade": "primary",
+   "evidence_source_ref": "SRC-001",
+   "evidence_filer_name": "大阪製鐵株式会社",
+   "evidence_doc_type": "公開買付報告書",
+   "evidence_role": "filer_self",
+   "impact_kind": "price_stated",
+   "impact_reason": "公開買付報告書。本文にあん分比例の方式で2,800,000株を買い付けたと書かれている。",
+   "news_entity": null,
+   "entity_relation": "same",
+   "relation_text": "大阪製鐵株式会社は、自社の株を買い戻す公開買付けの結果を、公開買付報告書で自ら届け出た買付者という立場にある。",
+   "auto_check_target": true,
+   "added_by": "auto",
+   "baseline_date": "2026-12-07",
+   "baseline_price_type": "next_open",
+   "baseline_observed_at": null,
+   "baseline_benchmark_price": null,
+   "baseline_benchmark_observed_at": null,
+   "baseline_late_input": false,
+   "horizon_business_days": 5,
+   "deadline_date": "2026-12-14",
+   "links": {
+    "price_history": "https://finance.yahoo.co.jp/quote/5449.T/history",
+    "disclosure_search": "https://www.release.tdnet.info/inbs/I_main_00.html"
+   },
+   "impact_kind_source": "edinet_doctype",
+   "tob_side": "bidder",
+   "duplicate_of": null
+  },
+  {
+   "hypothesis_id": "2026-12-04-evening-4",
+   "event_id": "EVT-2026-12-04-002",
+   "company_name": "月島ホールディングス株式会社",
+   "ticker": "6332",
+   "ticker_source": "edinet_seccode",
+   "article_id": "ART-2026-12-04-002",
+   "line_ids": [
+    "L-002-01"
+   ],
+   "evidence_grade": "primary",
+   "evidence_source_ref": "SRC-006",
+   "evidence_filer_name": "月島ホールディングス株式会社",
+   "evidence_doc_type": "臨時報告書",
+   "evidence_role": "filer_self",
+   "impact_kind": null,
+   "impact_reason": "臨時報告書。本文に株式交換契約承認の件が賛成比率94.96%で可決されたと書かれている。",
+   "news_entity": null,
+   "entity_relation": "same",
+   "relation_text": "月島ホールディングス株式会社は、三菱化工機株式会社との株式交換契約を臨時株主総会で可決したことを、臨時報告書で自ら届け出た立場にある。",
+   "auto_check_target": false,
+   "added_by": "auto",
+   "baseline_date": "2026-12-07",
+   "baseline_price_type": "next_open",
+   "baseline_observed_at": null,
+   "baseline_benchmark_price": null,
+   "baseline_benchmark_observed_at": null,
+   "baseline_late_input": false,
+   "horizon_business_days": 20,
+   "deadline_date": "2027-01-06",
+   "links": {
+    "price_history": "https://finance.yahoo.co.jp/quote/6332.T/history",
+    "disclosure_search": "https://www.release.tdnet.info/inbs/I_main_00.html"
+   },
+   "impact_kind_source": "edinet_doctype_unmapped",
+   "tob_side": null,
+   "duplicate_of": null
+  },
+  {
+   "hypothesis_id": "2026-12-04-evening-5",
+   "event_id": "EVT-2026-12-04-006",
+   "company_name": "ＴＯＷＡ株式会社",
+   "ticker": "6315",
+   "ticker_source": "edinet_seccode",
+   "article_id": "ART-2026-12-04-006",
+   "line_ids": [
+    "L-006-01"
+   ],
+   "evidence_grade": "primary",
+   "evidence_source_ref": "SRC-005",
+   "evidence_filer_name": "ＴＯＷＡ株式会社",
+   "evidence_doc_type": "臨時報告書",
+   "evidence_role": "filer_self",
+   "impact_kind": null,
+   "impact_reason": "臨時報告書。本文に主要株主となるものの議決権の割合が異動後に11.15%と書かれている。",
+   "news_entity": null,
+   "entity_relation": "same",
+   "relation_text": "ＴＯＷＡ株式会社は、主要株主の異動を臨時報告書で自ら届け出た立場にある。",
+   "auto_check_target": false,
+   "added_by": "auto",
+   "baseline_date": "2026-12-07",
+   "baseline_price_type": "next_open",
+   "baseline_observed_at": null,
+   "baseline_benchmark_price": null,
+   "baseline_benchmark_observed_at": null,
+   "baseline_late_input": false,
+   "horizon_business_days": 20,
+   "deadline_date": "2027-01-06",
+   "links": {
+    "price_history": "https://finance.yahoo.co.jp/quote/6315.T/history",
+    "disclosure_search": "https://www.release.tdnet.info/inbs/I_main_00.html"
+   },
+   "impact_kind_source": "edinet_doctype_unmapped",
+   "tob_side": null,
+   "duplicate_of": null
+  }
+ ],
+ "industry_picks": [
+  {
+   "article_id": "ART-2026-12-04-002",
+   "event_id": "EVT-2026-12-04-002",
+   "industry": "機械",
+   "industry_line_ids": [
+    "L-002-01"
+   ]
+  },
+  {
+   "article_id": "ART-2026-12-04-003",
+   "event_id": "EVT-2026-12-04-003",
+   "industry": "銀行業",
+   "industry_line_ids": [
+    "L-003-01"
+   ]
+  },
+  {
+   "article_id": "ART-2026-12-04-003",
+   "event_id": "EVT-2026-12-04-003",
+   "industry": "証券、商品先物取引業",
+   "industry_line_ids": [
+    "L-003-01"
+   ]
+  },
+  {
+   "article_id": "ART-2026-12-04-004",
+   "event_id": "EVT-2026-12-04-004",
+   "industry": "不動産業",
+   "industry_line_ids": [
+    "L-004-01"
+   ]
+  },
+  {
+   "article_id": "ART-2026-12-04-005",
+   "event_id": "EVT-2026-12-04-005",
+   "industry": "鉄鋼",
+   "industry_line_ids": [
+    "L-005-01"
+   ]
+  }
+ ],
+ "industry_examples": [],
+ "industries_shown": [
+  {
+   "article_id": "ART-2026-12-04-002",
+   "industry": "機械"
+  },
+  {
+   "article_id": "ART-2026-12-04-003",
+   "industry": "銀行業"
+  },
+  {
+   "article_id": "ART-2026-12-04-003",
+   "industry": "証券、商品先物取引業"
+  },
+  {
+   "article_id": "ART-2026-12-04-004",
+   "industry": "不動産業"
+  },
+  {
+   "article_id": "ART-2026-12-04-005",
+   "industry": "鉄鋼"
+  }
+ ]
+}
