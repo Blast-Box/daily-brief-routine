@@ -1,0 +1,1791 @@
+{
+ "schema_version": 2,
+ "edition_id": "2026-12-05-evening",
+ "date": "2026-12-05",
+ "slot": "evening",
+ "generated_at": "2026-12-05T17:15:07.258848+09:00",
+ "market_open": false,
+ "baseline": {
+  "date": "2026-12-07",
+  "price_type": "next_open"
+ },
+ "sources": [
+  {
+   "source_id": "SRC-EDINET-LIST",
+   "url": "https://api.edinet-fsa.go.jp/api/v2/documents.json?date=2026-12-05&type=2",
+   "publisher": "金融庁",
+   "publisher_type": "company_disclosure",
+   "title": "EDINET 書類一覧（2026年12月5日）",
+   "published_at": "2026-12-05",
+   "fetched_at": "2026-12-05T17:08:48+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "4b58854b01a7a30119421d31c50c51c90befca16ab40fcae78a29df4ed04e230",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/）をもとに本サイト作成",
+   "published_date_only": true,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/"
+  },
+  {
+   "source_id": "SRC-EDINET-LIST-PREV",
+   "url": "https://api.edinet-fsa.go.jp/api/v2/documents.json?date=2026-12-04&type=2",
+   "publisher": "金融庁",
+   "publisher_type": "company_disclosure",
+   "title": "EDINET 書類一覧（2026年12月4日）",
+   "published_at": "2026-12-04",
+   "fetched_at": "2026-12-05T17:08:59+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "2abe2d81b93f3128b046e403d503a090af40876948c91ca093a145dd617c81db",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/）をもとに本サイト作成",
+   "published_date_only": true,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/"
+  },
+  {
+   "source_id": "SRC-001",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZM2N?type=1",
+   "publisher": "新都ホールディングス株式会社",
+   "publisher_type": "company_disclosure",
+   "title": "臨時報告書（新都ホールディングス株式会社）",
+   "published_at": "2026-12-04T15:23:00+09:00",
+   "fetched_at": "2026-12-05T17:09:27+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "7180a11723559b6a7598d5161d8ecdf35ff2a6a79dcc5752dab985c77b17bc90",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM2N）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM2N）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM2N"
+  },
+  {
+   "source_id": "SRC-002",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZM30?type=1",
+   "publisher": "ＭａｂＧｅｎｅｓｉｓ株式会社",
+   "publisher_type": "company_disclosure",
+   "title": "臨時報告書（ＭａｂＧｅｎｅｓｉｓ株式会社）",
+   "published_at": "2026-12-04T15:30:00+09:00",
+   "fetched_at": "2026-12-05T17:09:34+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "2a13a7e53d9ead73b109ceab40b589fad2b233ba00c44d174ee465ed301074de",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM30）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM30）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM30"
+  },
+  {
+   "source_id": "SRC-003",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZLTF?type=1",
+   "publisher": "ＨＹＵＧＡ　ＰＲＩＭＡＲＹ　ＣＡＲＥ株式会社",
+   "publisher_type": "company_disclosure",
+   "title": "臨時報告書（ＨＹＵＧＡ　ＰＲＩＭＡＲＹ　ＣＡＲＥ株式会社）",
+   "published_at": "2026-12-04T15:39:00+09:00",
+   "fetched_at": "2026-12-05T17:09:39+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "7afa76187b89093ee00bce448418c7dbb8b4f47515cdfcd6c9147b3aa2d75a1e",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLTF）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLTF）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLTF"
+  },
+  {
+   "source_id": "SRC-004",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZLZC?type=1",
+   "publisher": "アストマックス株式会社",
+   "publisher_type": "company_disclosure",
+   "title": "臨時報告書（アストマックス株式会社）",
+   "published_at": "2026-12-04T16:13:00+09:00",
+   "fetched_at": "2026-12-05T17:09:45+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "553e4187e5278a39ed7cb23446fec91c72b19533a8cd18ff20409e438d073a57",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLZC）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLZC）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLZC"
+  },
+  {
+   "source_id": "SRC-005",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZM4X?type=1",
+   "publisher": "株式会社ＺＵＵ",
+   "publisher_type": "company_disclosure",
+   "title": "臨時報告書（株式会社ＺＵＵ）",
+   "published_at": "2026-12-04T16:41:00+09:00",
+   "fetched_at": "2026-12-05T17:09:50+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "7520c0f764be179d789ae82710aaae4b67bc3beb9cead04e364e1a4ce36796ad",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM4X）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM4X）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM4X"
+  },
+  {
+   "source_id": "SRC-006",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZLYY?type=1",
+   "publisher": "株式会社東武住販",
+   "publisher_type": "company_disclosure",
+   "title": "臨時報告書（株式会社東武住販）",
+   "published_at": "2026-12-04T16:05:00+09:00",
+   "fetched_at": "2026-12-05T17:09:56+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "9a362cac1bcca6bf149f315cd20f277048fdd4c75330001c96f476f1f67c0262",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLYY）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLYY）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLYY"
+  },
+  {
+   "source_id": "SRC-007",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZM1I?type=1",
+   "publisher": "京王電鉄株式会社",
+   "publisher_type": "company_disclosure",
+   "title": "有価証券届出書（参照方式）（京王電鉄株式会社）",
+   "published_at": "2026-12-04T16:36:00+09:00",
+   "fetched_at": "2026-12-05T17:10:04+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "31d81a0a739de71680a5499f9422a6ef0cd2ce3a768f2d8692b9fbf2eb0eae5f",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM1I）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM1I）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM1I"
+  },
+  {
+   "source_id": "SRC-008",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZM2U?type=1",
+   "publisher": "株式会社カイオム・バイオサイエンス",
+   "publisher_type": "company_disclosure",
+   "title": "有価証券届出書（組込方式）（株式会社カイオム・バイオサイエンス）",
+   "published_at": "2026-12-04T15:31:00+09:00",
+   "fetched_at": "2026-12-05T17:10:10+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "c4765d45badfe338b15645fa946c0242cf798881e23b15e728e94d4fe771be5a",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM2U）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM2U）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM2U"
+  }
+ ],
+ "sections": [
+  {
+   "section_id": "big",
+   "title": "大きな出来事",
+   "articles": [
+    {
+     "article_id": "ART-2026-12-05-001",
+     "event_id": "EVT-2026-12-05-001",
+     "headline": "在宅訪問薬局のHYUGA PRIMARY CARE、株式併合で非公開化へ：1,393,072株を1株に、2027年2月9日に上場廃止の予定（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-001-01",
+       "text": "株式併合は、いくつかの株をまとめて1株にする手続きで、大きな比率でまとめると、少ない株しか持たない株主は株主でなくなり、代わりにお金を受け取る。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-02",
+       "text": "HYUGA PRIMARY CARE（在宅訪問薬局などを営む会社）の経営陣が加わる買収（MBO）では、投資ファンド系の会社が11月10日まで公開買付けを行い、議決権の数で見た所有割合は52.03％になった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 3864488,
+         "unit": "株",
+         "label": "公開買付け後の買付者の所有株式数（新株予約権の分を含む）"
+        },
+        {
+         "value": 52.03,
+         "unit": "%",
+         "label": "公開買付け後の買付者の所有割合"
+        }
+       ],
+       "source_ref": "SRC-003",
+       "excerpt": "（合計3,864,488株、所有割合：52.03％）を所有するに至りました",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLTF）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLTF）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-03",
+       "text": "同社は12月4日の取締役会で、株式の併合を議題とする臨時株主総会を2027年1月6日に開く予定とした。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 6,
+         "unit": "日",
+         "label": "日付（臨時株主総会の開催予定日）"
+        }
+       ],
+       "source_ref": "SRC-003",
+       "excerpt": "2027年１月６日開催予定の臨時株主総会",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLTF）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLTF）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-04",
+       "text": "併合の割合は、1,393,072株を1株にまとめるというもの。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 1393072,
+         "unit": "株",
+         "label": "併合の割合（この株数を1株に）"
+        }
+       ],
+       "source_ref": "SRC-003",
+       "excerpt": "当社株式1,393,072株を１株に併合いたします",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLTF）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLTF）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-05",
+       "text": "1株に満たない端数になる株主には、持っていた株の数に、公開買付けの価格と同じ2,110円を掛けた額のお金が渡るように売却額を決める予定としている。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 2110,
+         "unit": "円",
+         "label": "端数の株1株あたりに交付される予定の金額"
+        }
+       ],
+       "source_ref": "SRC-003",
+       "excerpt": "本公開買付価格と同額である2,110円を乗じた金額に相当する金銭を各株主の皆様に交付できるような価格に設定する予定",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLTF）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLTF）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-06",
+       "text": "同社の株は、2027年2月9日に上場廃止となる予定。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 9,
+         "unit": "日",
+         "label": "日付（上場廃止の予定日）"
+        }
+       ],
+       "source_ref": "SRC-003",
+       "excerpt": "当社株式が2027年２月９日をもって上場廃止となる予定",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLTF）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLTF）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-12-05-001-1",
+       "text": "在宅医療や介護のように人手のかかる分野では、投資ファンドの資金を使って非公開化し、買収で規模を広げる動きが続く可能性がある。",
+       "falsifier": "今後半年の間に、医療・介護の分野の上場会社で、投資ファンドが加わる非公開化の公開買付けが1件も出なければ、この見方は弱まる。",
+       "check_metric": "EDINETの公開買付届出書のうち、医療・介護の分野の会社を対象とするものの件数",
+       "check_by": "2027-06-30"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    }
+   ]
+  },
+  {
+   "section_id": "change",
+   "title": "新しい変化",
+   "articles": [
+    {
+     "article_id": "ART-2026-12-05-002",
+     "event_id": "EVT-2026-12-05-002",
+     "headline": "ＺＵＵ、融資型クラウドファンディングの子会社を500百万円で譲渡：約642百万円の特別利益を見込む（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-002-01",
+       "text": "ＺＵＵは、子会社を通じて持つ株式会社COOL（融資型クラウドファンディング「COOL」の運営などを行う会社）の全株式を、JP Concordia株式会社に譲渡することを12月1日の取締役会で決めた。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 1,
+         "unit": "日",
+         "label": "日付（取締役会の日）"
+        }
+       ],
+       "source_ref": "SRC-005",
+       "excerpt": "2026年12月１日の取締役会（書面決議）において、当社の連結子会社である株式会社COOL SERVICESが、その完全子会社（当社の孫会社）である株式会社COOLの全株式をJP Concordia株式会社に譲渡することを決議いたしました",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM4X）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM4X）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-02",
+       "text": "譲渡する株式の価額は500百万円。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 500,
+         "unit": "百万円",
+         "label": "譲渡価額"
+        }
+       ],
+       "source_ref": "SRC-005",
+       "excerpt": "譲渡価額　　　　　：500百万円",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM4X）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM4X）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-03",
+       "text": "譲渡の実行日は、2026年12月8日の予定。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 8,
+         "unit": "日",
+         "label": "日付（譲渡の実行予定日）"
+        }
+       ],
+       "source_ref": "SRC-005",
+       "excerpt": "株式譲渡実行日　　：2026年12月８日（予定）",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM4X）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM4X）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-04",
+       "text": "同社は、この譲渡で、2027年3月期の連結決算に特別利益として約642百万円を計上する見込みとしているが、実際の額は譲渡の実行日のCOOLの純資産額などで変わる可能性があるとしている。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 642,
+         "unit": "百万円",
+         "label": "特別利益の見込み額"
+        }
+       ],
+       "source_ref": "SRC-005",
+       "excerpt": "特別利益として約642百万円を計上する見込みであります。なお、実際の特別利益額は、本株式譲渡の実行日における株式会社COOLの純資産額等により変動する可能性があります",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM4X）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM4X）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-05",
+       "text": "COOLの資本金は88,000,000円。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 88000000,
+         "unit": "円",
+         "label": "COOLの資本金"
+        }
+       ],
+       "source_ref": "SRC-005",
+       "excerpt": "資本金　　　：88,000,000円",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM4X）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM4X）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-06",
+       "text": "特別利益は、本業とは別に一時的に生じた利益で、子会社や土地を帳簿の値段より高く売ったときなどに計上される。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-12-05-002-1",
+       "text": "金利が上がる局面では、個人のお金を集めて企業に貸す融資型クラウドファンディングの事業で、運営会社の売却や統合が増える可能性がある。",
+       "falsifier": "今後半年の臨時報告書などで、融資型クラウドファンディングの運営会社の売却が他に1件も出なければ、この見方は弱まる。",
+       "check_metric": "EDINETの臨時報告書のうち、第二種金融商品取引業の子会社の異動の件数",
+       "check_by": "2027-06-30"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    },
+    {
+     "article_id": "ART-2026-12-05-003",
+     "event_id": "EVT-2026-12-05-003",
+     "headline": "新都ホールディングス、個人の主要株主から自社株5,450,400株を取得：代金の債権448,000,000円の代わりに受け取る（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-003-01",
+       "text": "代物弁済は、お金で返してもらう代わりに、別の財産を受け取って貸し借りを清算するやり方である。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-003-02",
+       "text": "新都ホールディングスは、個人の主要株主が持つ自社の普通株式5,450,400株を、その株主に対して持つ株式の譲渡代金の債権448,000,000円の代わりに受け取る形（代物弁済）で取得した。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 5450400,
+         "unit": "株",
+         "label": "取得した自己株式の数"
+        },
+        {
+         "value": 448000000,
+         "unit": "円",
+         "label": "代物弁済にあてた金銭債権の額"
+        }
+       ],
+       "source_ref": "SRC-001",
+       "excerpt": "当社普通株式5,450,400株を、当社が同氏に対して有する金銭債権（株式譲渡代金）448,000,000円の代物弁済として取得したことにより",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM2N）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM2N）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-003-03",
+       "text": "その株主の議決権の割合は、異動前（2026年9月30日現在）は10.75％だった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 60004,
+         "unit": "個",
+         "label": "異動前の議決権の数"
+        },
+        {
+         "value": 6000400,
+         "unit": "株",
+         "label": "異動前の所有株式数"
+        },
+        {
+         "value": 10.75,
+         "unit": "%",
+         "label": "異動前の議決権の割合"
+        }
+       ],
+       "source_ref": "SRC-001",
+       "excerpt": "異動前（2026 年９月30日 現在）  　　60,004個  （6,000,400株）  　10.75%",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM2N）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM2N）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-003-04",
+       "text": "異動後（12月4日現在）は1.09％となり、主要株主ではなくなった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 5500,
+         "unit": "個",
+         "label": "異動後の議決権の数"
+        },
+        {
+         "value": 550000,
+         "unit": "株",
+         "label": "異動後の所有株式数"
+        },
+        {
+         "value": 1.09,
+         "unit": "%",
+         "label": "異動後の議決権の割合"
+        }
+       ],
+       "source_ref": "SRC-001",
+       "excerpt": "異動後（2026 年12月４日 現在）  　　 5,500個    （550,000株）     1.09%",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM2N）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM2N）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-003-05",
+       "text": "この異動は2026年12月4日付。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 4,
+         "unit": "日",
+         "label": "日付（異動日）"
+        }
+       ],
+       "source_ref": "SRC-001",
+       "excerpt": "②異動年月日 2026年12月４日",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM2N）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM2N）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-003-06",
+       "text": "主要株主は、会社の議決権の10％以上を持つ株主のことで、主要株主が変わると会社は臨時報告書で届け出る。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-12-05-003-1",
+       "text": "会社が大株主から自社株をまとめて引き取ると、市場で売買される株の割合が変わり、株価の動きの大きさが変わる可能性がある。",
+       "falsifier": "今後3か月、同じような大株主からの自社株の取得を届け出た会社で、売買の量に目立った変化が見られなければ、この見方は弱まる。",
+       "check_metric": "東京証券取引所の売買高（大株主からの自己株式取得を届け出た会社の、取得前後3か月）",
+       "check_by": "2027-03-31"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    },
+    {
+     "article_id": "ART-2026-12-05-004",
+     "event_id": "EVT-2026-12-05-004",
+     "headline": "アストマックス、自社株2,784,900株を取得：ヒューリック系の会社が持ち株をすべて売却し、主要株主が入れ替わる（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-004-01",
+       "text": "アストマックスは、12月3日の取締役会で、東京証券取引所の立会外取引（ToSTNeT-3）による自社株の買付けを決め、12月4日に実施した。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 3,
+         "unit": "日",
+         "label": "日付（取締役会の日）"
+        },
+        {
+         "value": 4,
+         "unit": "日",
+         "label": "日付（買付けの実施日）"
+        }
+       ],
+       "source_ref": "SRC-004",
+       "excerpt": "2026年12月３日開催の取締役会において自己株式の取得及び自己株式立会外買付取引（ToSTNeT-３）による自己株式の買付けを決議し、2026年12月４日に実施いたしました",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLZC）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLZC）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-004-02",
+       "text": "ToSTNeT-3は、東京証券取引所の、通常の売買の時間とは別に、会社が自社の株を買い付けるための仕組みである。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-004-03",
+       "text": "この取得で同社が持つことになった自己株式は2,784,900株。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 2784900,
+         "unit": "株",
+         "label": "取得した自己株式の数"
+        }
+       ],
+       "source_ref": "SRC-004",
+       "excerpt": "自己株式の取得により所有するに至った自己株式2,784,900株",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLZC）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLZC）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-004-04",
+       "text": "主要株主だったヒューリックプロパティソリューション株式会社（異動前の議決権の割合は18.07％）は、この取得に際して持ち株をすべて売却し、主要株主ではなくなった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 23625,
+         "unit": "個",
+         "label": "ヒューリックプロパティソリューションの異動前の議決権の数"
+        },
+        {
+         "value": 18.07,
+         "unit": "%",
+         "label": "ヒューリックプロパティソリューションの異動前の議決権の割合"
+        }
+       ],
+       "source_ref": "SRC-004",
+       "excerpt": "異動前  23,625個  18.07％",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLZC）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLZC）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-004-05",
+       "text": "一方、有限会社啓尚企画の議決権の数は11,720個のまま変わらず、割合は異動前の8.96％から、",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 11720,
+         "unit": "個",
+         "label": "啓尚企画の議決権の数"
+        },
+        {
+         "value": 8.96,
+         "unit": "%",
+         "label": "啓尚企画の異動前の議決権の割合"
+        }
+       ],
+       "source_ref": "SRC-004",
+       "excerpt": "異動前  11,720個  8.96％",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLZC）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLZC）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-004-06",
+       "text": "自社株の取得で議決権の総数が減ったため異動後は11.39％に上がり、新たに主要株主となった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 11720,
+         "unit": "個",
+         "label": "啓尚企画の議決権の数"
+        },
+        {
+         "value": 11.39,
+         "unit": "%",
+         "label": "啓尚企画の異動後の議決権の割合"
+        }
+       ],
+       "source_ref": "SRC-004",
+       "excerpt": "異動後  11,720個  11.39％",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLZC）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLZC）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-12-05-004-1",
+       "text": "不動産などの大手が、本業と関係の薄い会社の持ち株を手放す動きが続けば、その株を受け皿として自社株買いで引き取る会社が増える可能性がある。",
+       "falsifier": "今後半年、ToSTNeT-3による自社株の買付けで大株主が持ち株を手放したという臨時報告書が増えていなければ、この見方は弱まる。",
+       "check_metric": "EDINETの臨時報告書のうち、自己株式取得による主要株主の異動の件数",
+       "check_by": "2027-06-30"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    },
+    {
+     "article_id": "ART-2026-12-05-005",
+     "event_id": "EVT-2026-12-05-005",
+     "headline": "MabGenesisに主要株主が加わる：個人の株主の議決権の割合が7.52％から11.22％に（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-005-01",
+       "text": "MabGenesisによると、個人の株主の議決権の割合は、異動前は7.52％（6,060個）だった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 6060,
+         "unit": "個",
+         "label": "異動前の議決権の数"
+        },
+        {
+         "value": 7.52,
+         "unit": "%",
+         "label": "異動前の議決権の割合"
+        }
+       ],
+       "source_ref": "SRC-002",
+       "excerpt": "異動前  6,060個  7.52％",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM30）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM30）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-02",
+       "text": "12月4日付の異動後は11.22％（9,040個）となり、この株主は主要株主となった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 9040,
+         "unit": "個",
+         "label": "異動後の議決権の数"
+        },
+        {
+         "value": 11.22,
+         "unit": "%",
+         "label": "異動後の議決権の割合"
+        }
+       ],
+       "source_ref": "SRC-002",
+       "excerpt": "異動後  9,040個  11.22％",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM30）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM30）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-03",
+       "text": "異動前の数字は、株の売出しの際のオーバーアロットメントのため、この株主が証券会社に12月4日を期限として貸し出していた298,000株（議決権2,980個）を除いて計算されている。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 298000,
+         "unit": "株",
+         "label": "証券会社に貸し出していた株数"
+        },
+        {
+         "value": 2980,
+         "unit": "個",
+         "label": "貸し出していた株の議決権の数"
+        }
+       ],
+       "source_ref": "SRC-002",
+       "excerpt": "東海東京証券株式会社に対し2026年12月４日を期限として貸出した株式298,000株に係る議決権の数（2,980個）を除いて算出しております",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM30）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM30）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-04",
+       "text": "オーバーアロットメントは、株を売り出すときに、買いたい人が多い場合に、証券会社が大株主から借りた株を追加で売る仕組みで、借りた株は後で返される。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-12-05-005-1",
+       "text": "新しく上場した会社では、売出しのために貸し出した株が返されると、創業者などの議決権の割合が元に戻り、主要株主の届け出が出ることがある。",
+       "falsifier": "今後3か月、新規上場の会社でオーバーアロットメントの貸株の返却に伴う主要株主の異動の届け出が他に見られなければ、この見方は一般的とはいえない。",
+       "check_metric": "EDINETの臨時報告書のうち、貸株の返却に伴う主要株主の異動の件数",
+       "check_by": "2027-03-31"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    }
+   ]
+  },
+  {
+   "section_id": "ripple",
+   "title": "波及を追う",
+   "articles": [
+    {
+     "article_id": "ART-2026-12-05-006",
+     "event_id": "EVT-2026-12-05-006",
+     "headline": "続報：カチタスの公開買付けを受け、東武住販の親会社が12月10日に変わる予定：カチタスの議決権の割合は90.13％に（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-006-01",
+       "text": "東武住販は、公開買付けの決済が始まる2026年12月10日に、公開買付けをしたカチタスの議決権の割合が50％を超え、カチタスが新たに親会社になると届け出た。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 10,
+         "unit": "日",
+         "label": "日付（親会社が変わる予定日）"
+        },
+        {
+         "value": 50,
+         "unit": "%",
+         "label": "親会社となる議決権の割合の基準"
+        }
+       ],
+       "source_ref": "SRC-006",
+       "excerpt": "2026年12月10日(本公開買付けの決済の開始日)に本公開買付けの決済が行われた場合には、同日付で、当社の総株主等の議決権に対する公開買付者の所有する議決権の合計の割合が50％超となるため",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLYY）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLYY）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-006-02",
+       "text": "中古住宅の再生を営むカチタスの議決権は、異動後に24,423個、割合は90.13％になる。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 24423,
+         "unit": "個",
+         "label": "カチタスの異動後の議決権の数"
+        },
+        {
+         "value": 90.13,
+         "unit": "%",
+         "label": "カチタスの異動後の議決権の割合"
+        }
+       ],
+       "source_ref": "SRC-006",
+       "excerpt": "異動後  24,423個  90.13％",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLYY）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLYY）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-006-03",
+       "text": "一方、これまで主要株主だった個人の株主（異動前の議決権の割合は38.66％）は、主要株主でなくなる。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 10477,
+         "unit": "個",
+         "label": "個人の株主の異動前の議決権の数"
+        },
+        {
+         "value": 38.66,
+         "unit": "%",
+         "label": "個人の株主の異動前の議決権の割合"
+        }
+       ],
+       "source_ref": "SRC-006",
+       "excerpt": "異動前  10,477個  38.66％",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLYY）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLYY）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-006-04",
+       "text": "ある会社の議決権の半分を超えて持つ会社は、その会社の親会社となり、親会社が変わると臨時報告書で届け出る。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-12-05-006-1",
+       "text": "中古住宅の再生の分野では、大手が地域の不動産会社を子会社にして、物件を仕入れる地域を広げる動きが続く可能性がある。",
+       "falsifier": "今後半年、中古住宅の分野で上場会社どうしの買収の届け出が他に出なければ、この見方は弱まる。",
+       "check_metric": "EDINETの公開買付届出書・臨時報告書のうち、不動産業の会社を子会社にするものの件数",
+       "check_by": "2027-06-30"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    },
+    {
+     "article_id": "ART-2026-12-05-007",
+     "event_id": "EVT-2026-12-05-001",
+     "headline": "波及を追う：HYUGA PRIMARY CAREの非公開化、応募しなかった大株主の会社からは1株1,718円で自社株を買い取る──2027年4月上旬には株式交換も予定（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-007-01",
+       "text": "経営陣が加わる買収では、あらかじめ公開買付けに応募しないと約束した大株主（不応募株主）が残る形で進められることがある。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-007-02",
+       "text": "HYUGA PRIMARY CAREは、応募しなかった株主のうちシーユーシー、エムスリー、エムスリーキャリアが持つ株の一部、合わせて646,928株を、1株1,718円で自社株として買い取る公開買付けを行っている。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 646928,
+         "unit": "株",
+         "label": "自社株の公開買付けで取得する株数"
+        },
+        {
+         "value": 1718,
+         "unit": "円",
+         "label": "自社株の公開買付けの1株あたりの価格"
+        }
+       ],
+       "source_ref": "SRC-003",
+       "excerpt": "シーユーシー、エムスリー及びエムスリーキャリアが所有する当社株式の一部（合計646,928株）を取得することを目的とした１株当たり1,718円での自己株式の公開買付け",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLTF）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLTF）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-007-03",
+       "text": "この自社株の公開買付けの期間は、2026年11月18日から12月16日まで。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 18,
+         "unit": "日",
+         "label": "日付（期間の初日）"
+        },
+        {
+         "value": 16,
+         "unit": "日",
+         "label": "日付（期間の最終日）"
+        }
+       ],
+       "source_ref": "SRC-003",
+       "excerpt": "2026年11月18日から2026年12月16日までを買付け等の期間として",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLTF）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLTF）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-007-04",
+       "text": "書類では、この1,718円は、税の扱いを考えると、エムスリーのグループが公開買付けに応募した場合の税引き後の手取り額を上回らない金額となるよう決めたと説明している。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 1718,
+         "unit": "円",
+         "label": "自社株の取得価格"
+        }
+       ],
+       "source_ref": "SRC-003",
+       "excerpt": "（いずれも１株当たり1,718円）は、みなし配当の益金不算入規定が適用されるエムスリーグループの税引後手取り額が、本公開買付けに応募した場合の税引後手取り額を上回らない金額となるよう設定されており",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLTF）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLTF）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-007-05",
+       "text": "株式併合の後、2027年3月上旬には、エムスリーが持つ株の一部を同じ1株1,718円で取得する予定としている。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 1718,
+         "unit": "円",
+         "label": "エムスリーからの取得価格"
+        }
+       ],
+       "source_ref": "SRC-003",
+       "excerpt": "エムスリーの所有する当社株式の一部を１株当たり1,718円（本株式併合の効力発生前の当社株式１株当たりの価格）で取得（以下「本自己株式取得」といいます。）することを2027年３月上旬に",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLTF）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLTF）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-007-06",
+       "text": "さらに2027年4月上旬には、買付者の会社を親会社とし、HYUGA PRIMARY CAREを完全子会社とする株式交換を予定している。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 4,
+         "unit": "月",
+         "label": "日付（株式交換の予定月）"
+        }
+       ],
+       "source_ref": "SRC-003",
+       "excerpt": "公開買付者を株式交換完全親会社、当社を株式交換完全子会社とする株式交換（以下「本株式交換」といいます。）を2027年４月上旬にそれぞれ予定しております",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLTF）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLTF）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-007-07",
+       "text": "会社が自社の株を買い取るとき、払うお金の一部は税の上で配当とみなされることがあり、受け取る側が会社か個人かで手取りが変わる。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-12-05-007-1",
+       "text": "医療・介護の分野の非公開化では、事業でつながる大株主の会社が株を持ち続け、買収後も提携先として残る形が増える可能性がある。",
+       "falsifier": "今後半年の医療・介護の分野の非公開化で、不応募株主を置く形のものが他に出なければ、この見方は弱まる。",
+       "check_metric": "EDINETの公開買付届出書のうち、不応募の合意がある案件の件数",
+       "check_by": "2027-06-30"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    }
+   ]
+  },
+  {
+   "section_id": "deep",
+   "title": "深掘り",
+   "articles": [
+    {
+     "article_id": "ART-2026-12-05-008",
+     "event_id": "EVT-2026-12-05-007",
+     "headline": "深掘り：株を渡す・株で資金を集める届け出──カイオム・バイオサイエンスは最大19,500,000株分の新株予約権、京王電鉄は役員向けに247,400株を処分（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-008-01",
+       "text": "新株予約権は、決められた値段で会社の株を受け取れる権利で、権利を持つ人が使う（行使する）と、会社にお金が入り、株が渡される。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-008-02",
+       "text": "カイオム・バイオサイエンスは、12月4日の取締役会で、第三者割当てによる第24回新株予約権195,000個の発行を決めた。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 195000,
+         "unit": "個",
+         "label": "新株予約権の発行数"
+        }
+       ],
+       "source_ref": "SRC-008",
+       "excerpt": "発行数  195,000個",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM2U）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM2U）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-008-03",
+       "text": "新株予約権そのものの発行価額の総額は15,600,000円。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 15600000,
+         "unit": "円",
+         "label": "新株予約権の発行価額の総額"
+        }
+       ],
+       "source_ref": "SRC-008",
+       "excerpt": "発行価額の総額  15,600,000円",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM2U）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM2U）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-008-04",
+       "text": "すべて行使されると渡す株は19,500,000株で、2026年6月30日現在の発行済株式総数の24.70％にあたる。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 19500000,
+         "unit": "株",
+         "label": "新株予約権の目的となる株式の総数"
+        },
+        {
+         "value": 24.7,
+         "unit": "%",
+         "label": "発行済株式総数に対する割合"
+        }
+       ],
+       "source_ref": "SRC-008",
+       "excerpt": "本新株予約権の目的となる株式の総数は19,500,000株（2026年６月30日現在の発行済株式総数に対する割合は24.70％",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM2U）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM2U）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-008-05",
+       "text": "行使の値段は当初81円で、その後は行使の前の取引日の終値の91％に合わせて変わる。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 81,
+         "unit": "円",
+         "label": "当初の行使価額"
+        },
+        {
+         "value": 91,
+         "unit": "%",
+         "label": "行使価額を決める終値に対する割合"
+        }
+       ],
+       "source_ref": "SRC-008",
+       "excerpt": "本新株予約権の当初行使価額は81円に設定されており、その後、本新株予約権の行使価額は、本新株予約権の各行使請求の効力発生日の直前取引日の終値の91％に相当する金額に修正されます",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM2U）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM2U）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-008-06",
+       "text": "行使の値段の下限は当初44円で、発行を決めた日の前の取引日の終値の50％にあたる。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 44,
+         "unit": "円",
+         "label": "行使価額の下限"
+        },
+        {
+         "value": 50,
+         "unit": "%",
+         "label": "下限の、終値に対する割合"
+        }
+       ],
+       "source_ref": "SRC-008",
+       "excerpt": "行使価額の下限：当初44円（発行決議日直前取引日の終値の50％に相当する金額",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM2U）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM2U）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-008-07",
+       "text": "下限の値段ですべて行使された場合に集まるお金は873,600,000円だが、新株予約権は行使されない可能性もあるとしている。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 873600000,
+         "unit": "円",
+         "label": "下限の値段ですべて行使された場合の資金調達額"
+        }
+       ],
+       "source_ref": "SRC-008",
+       "excerpt": "本新株予約権が全て行使された場合の資金調達額の下限（本欄第４項に記載の行使価額の下限にて本新株予約権が全て行使された場合の資金調達額）：873,600,000円（但し、本新株予約権は行使されない可能性がある。）",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM2U）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM2U）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-008-08",
+       "text": "自己株式の処分は、会社が持っている自社の株を、新しく株を発行する代わりに人に渡すことである。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-008-09",
+       "text": "京王電鉄は、12月4日の取締役会で、役員向けの株式交付信託に247,400株の自己株式を処分することを決め、払込金額の総額は177,930,080円となる。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 247400,
+         "unit": "株",
+         "label": "処分する自己株式の数"
+        },
+        {
+         "value": 177930080,
+         "unit": "円",
+         "label": "払込金額の総額"
+        }
+       ],
+       "source_ref": "SRC-007",
+       "excerpt": "その他の者に対する割当  247,400株  177,930,080  ―",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM1I）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM1I）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-008-10",
+       "text": "1株あたりの払込金額は719.2円で、払込期日は2026年12月21日。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 719.2,
+         "unit": "円",
+         "label": "1株あたりの払込金額"
+        }
+       ],
+       "source_ref": "SRC-007",
+       "excerpt": "719.2  ―  100株  2026年12月21日  ―  2026年12月21日",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM1I）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM1I）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-008-11",
+       "text": "株を受け取る対象は、同社の取締役3名と、",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 3,
+         "unit": "名",
+         "label": "対象となる取締役の人数"
+        }
+       ],
+       "source_ref": "SRC-007",
+       "excerpt": "当社の取締役  ３名",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM1I）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM1I）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-008-12",
+       "text": "執行役員12名である。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 12,
+         "unit": "名",
+         "label": "対象となる執行役員の人数"
+        }
+       ],
+       "source_ref": "SRC-007",
+       "excerpt": "当社の執行役員  12名",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM1I）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM1I）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-12-05-008-1",
+       "text": "株価に合わせて行使の値段が変わる新株予約権で研究開発の資金を集める方法は、利益がまだ出ていない創薬の会社で続く可能性がある。",
+       "falsifier": "今後半年、行使価額修正条項付きの新株予約権を出す創薬の会社が他に出なければ、この見方は弱まる。",
+       "check_metric": "EDINETの有価証券届出書のうち、行使価額修正条項付新株予約権を含むものの件数",
+       "check_by": "2027-06-30"
+      }
+     ],
+     "followup": {
+      "is_followup": true,
+      "first_seen": "2026-12-05",
+      "first_seen_edition_id": "2026-12-05-noon",
+      "has_new_source": true
+     }
+    }
+   ]
+  }
+ ],
+ "baseline_late": false,
+ "verification": {
+  "script_version": "2.0.0",
+  "run_at": "2026-12-05T17:15:07.258848+09:00",
+  "first_run": {
+   "run_at": "2026-12-05T17:15:07.258848+09:00",
+   "baseline_late": false,
+   "market_open_reported": null,
+   "source_policy_overwritten": 10,
+   "generated_at_reported": null,
+   "generated_at_parsed": false,
+   "generated_at_drift_minutes": null,
+   "hypotheses_generated_at_reported": null,
+   "hypotheses_generated_at_parsed": false,
+   "hypotheses_generated_at_drift_minutes": null
+  },
+  "lines_total": 51,
+  "passed": 40,
+  "unverified": 0,
+  "reported_unverified": 0,
+  "explainer": 11,
+  "recommendation_stop_hits": 0,
+  "recommendation_stop_removed": 0,
+  "recommendation_warn_hits": 0,
+  "recommendation_warnings": [],
+  "stale_source_hits": 0,
+  "stale_source_hits_by_kind": {
+   "timed": 0,
+   "date_only": 0
+  },
+  "unknown_published_at_hits": 0,
+  "stale_check_skipped": 0,
+  "inference_dropped": 0,
+  "inference_company_name_removed": {
+   "count": 0,
+   "removed": []
+  },
+  "inference_company_name_check_skipped": false,
+  "hypothesis_violations": 0,
+  "unverified_reasons": {},
+  "ticker_crosscheck": "applied",
+  "edinet_doclist_partial": [],
+  "edinet_published_at_overwritten": 10,
+  "edinet_other_url_hits": 0,
+  "edinet_doc_files": {
+   "SRC-001": {
+    "files": [
+     "XBRL/PublicDoc/0101010_honbun_jpcrp050300-esr-001_E02960-000_2026-12-04_01_2026-12-04_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp050300-esr-001_E02960-000_2026-12-04_01_2026-12-04_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-002": {
+    "files": [
+     "XBRL/PublicDoc/0100010_honbun_jpcrp050300-esr-001_E42213-000_2026-12-04_01_2026-12-04_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp050300-esr-001_E42213-000_2026-12-04_01_2026-12-04_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-003": {
+    "files": [
+     "XBRL/PublicDoc/0101010_honbun_jpcrp050300-esr-001_E37198-000_2026-12-04_01_2026-12-04_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp050300-esr-001_E37198-000_2026-12-04_01_2026-12-04_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-004": {
+    "files": [
+     "XBRL/PublicDoc/0101010_honbun_jpcrp050300-esr-001_E26813-000_2026-12-04_01_2026-12-04_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp050300-esr-001_E26813-000_2026-12-04_01_2026-12-04_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-005": {
+    "files": [
+     "XBRL/PublicDoc/0100010_honbun_jpcrp050300-esr-001_E34094-000_2026-12-04_01_2026-12-04_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp050300-esr-001_E34094-000_2026-12-04_01_2026-12-04_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-006": {
+    "files": [
+     "XBRL/PublicDoc/0101010_honbun_jpcrp050300-esr-001_E30598-000_2026-12-04_01_2026-12-04_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp050300-esr-001_E30598-000_2026-12-04_01_2026-12-04_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-007": {
+    "files": [
+     "XBRL/PublicDoc/0101010_honbun_jpcrp020300-srs-001_E04092-000_2026-03-31_01_2026-12-04_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp020300-srs-001_E04092-000_2026-03-31_01_2026-12-04_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-008": {
+    "files": [
+     "XBRL/PublicDoc/0101010_honbun_jpcrp020200-srs-001_E26096-000_2026-12-04_01_2026-12-04_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp020200-srs-001_E26096-000_2026-12-04_01_2026-12-04_ixbrl.htm"
+    ],
+    "fallback": false
+   }
+  },
+  "edinet_view_url_count": 10,
+  "attribution_overwritten": 50,
+  "attribution_generation_skipped": 0,
+  "baseline_late": false,
+  "slot_expected": "evening",
+  "slot_mismatch": false,
+  "source_usage_invalid_hits": 0,
+  "source_policy_applied": true,
+  "source_policy_overwritten": 10,
+  "source_policy_unlisted_domains": [],
+  "market_open_source": "calendar",
+  "market_open_overwritten": true,
+  "market_open_reported": null,
+  "codelist_unavailable": false,
+  "baseline_date_check_skipped": 0,
+  "evidence_filer_name_overridden": 0,
+  "evidence_doc_type_overridden": 0,
+  "impact_kind_overridden": 0,
+  "impact_kind_source_counts": {},
+  "impact_kind_undetermined_by_doc_type": {},
+  "edinet_url_unparsed": 0,
+  "edinet_doclist_unavailable": false,
+  "horizon_overridden": 0,
+  "deadline_uncomputable": 0,
+  "horizon_recount_mismatch": 0,
+  "horizon_recount_skipped": 0,
+  "tob_side_subject_code_missing": 0,
+  "check11_removed": [],
+  "name_match_stage": {
+   "raw": 0,
+   "nfkc": 0,
+   "match_name": 0
+  },
+  "check11_longer_name_check_skipped": 0,
+  "check37_removed": [],
+  "check37_line_ids_trimmed": [],
+  "primary_line_ids_trimmed": [],
+  "corrections_removed": 0,
+  "deprecated_keys_removed": {
+   "direction": 0,
+   "evidence_excerpt": 0,
+   "falsifier": 0
+  },
+  "field_type_invalid_removed": [],
+  "industry_pick_field_type_invalid_removed": [],
+  "published_date_not_found": {
+   "count": 0,
+   "source_ids": [],
+   "reasons": {},
+   "dropped_line_ids": []
+  },
+  "published_timed_date_not_found": {
+   "count": 0,
+   "source_ids": [],
+   "reasons": {},
+   "dropped_line_ids": []
+  },
+  "published_at_unverified_hits": 0,
+  "published_at_unverified_sources": [],
+  "sources_published_at_null": {
+   "count": 0,
+   "source_ids": []
+  },
+  "number_coverage": {
+   "text_number_tokens": 108,
+   "numbers_declared": 62,
+   "gap": 46,
+   "by_mark": {
+    "explainer": {
+     "text_number_tokens": 3,
+     "numbers_declared": 0
+    },
+    "source_number_match": {
+     "text_number_tokens": 105,
+     "numbers_declared": 62
+    }
+   }
+  },
+  "rerun_detected": false,
+  "date_only_number_lines": {
+   "count": 8,
+   "line_ids": [
+    "L-001-03",
+    "L-001-06",
+    "L-002-01",
+    "L-002-03",
+    "L-003-05",
+    "L-004-01",
+    "L-007-03",
+    "L-007-06"
+   ]
+  },
+  "self_declared_unverified": {
+   "count": 0,
+   "line_ids": []
+  },
+  "banned_word_hits": [
+   {
+    "word": "主要",
+    "location": "headline",
+    "id": "ART-2026-12-05-003"
+   },
+   {
+    "word": "主要",
+    "location": "line_text",
+    "id": "L-003-02"
+   },
+   {
+    "word": "主要",
+    "location": "line_text",
+    "id": "L-003-04"
+   },
+   {
+    "word": "主要",
+    "location": "line_text",
+    "id": "L-003-06"
+   },
+   {
+    "word": "主要",
+    "location": "headline",
+    "id": "ART-2026-12-05-004"
+   },
+   {
+    "word": "主要",
+    "location": "line_text",
+    "id": "L-004-04"
+   },
+   {
+    "word": "主要",
+    "location": "line_text",
+    "id": "L-004-06"
+   },
+   {
+    "word": "主要",
+    "location": "headline",
+    "id": "ART-2026-12-05-005"
+   },
+   {
+    "word": "主要",
+    "location": "line_text",
+    "id": "L-005-02"
+   },
+   {
+    "word": "主要",
+    "location": "inference_text",
+    "id": "ART-2026-12-05-005"
+   },
+   {
+    "word": "主要",
+    "location": "line_text",
+    "id": "L-006-03"
+   }
+  ],
+  "speculative_word_counts": {
+   "relation_text": {
+    "恩恵": 0,
+    "見込まれる": 0,
+    "意識される": 0,
+    "なりやすい": 0
+   },
+   "impact_reason": {
+    "恩恵": 0,
+    "見込まれる": 0,
+    "意識される": 0,
+    "なりやすい": 0
+   }
+  },
+  "change_verified_lines_by_section": {
+   "big": 5,
+   "change": 17,
+   "ripple": 8,
+   "deep": 10
+  },
+  "recent_headlines_failed": false,
+  "published_date_only_sources": {
+   "count": 2,
+   "source_ids": [
+    "SRC-EDINET-LIST",
+    "SRC-EDINET-LIST-PREV"
+   ]
+  },
+  "empty_title_or_url_refs": {
+   "count": 0,
+   "line_ids": []
+  },
+  "reported_without_source": {
+   "count": 0,
+   "line_ids": []
+  },
+  "excerpt_spans_lines": {
+   "count": 0,
+   "line_ids": []
+  },
+  "excerpt_line_check_skipped": {
+   "count": 0,
+   "source_ids": []
+  },
+  "excerpt_check_log": {
+   "status": "ok",
+   "problems": {
+    "unreadable_lines": 0,
+    "other_edition_lines": 0
+   },
+   "run_count": 2,
+   "first_run_at": "2026-12-05T17:14:54.854253+09:00",
+   "last_run_at": "2026-12-05T17:15:02.002159+09:00",
+   "edited_after_last_check": false,
+   "removed_line_ids": [],
+   "added_line_ids": [],
+   "changed_marks": [],
+   "numbers_removed": [],
+   "last_counts": {
+    "ok": 40,
+    "spans_lines": 0,
+    "excerpt_not_found": 0,
+    "number_missing": 0,
+    "skipped": 0,
+    "body_check_failed": 0,
+    "reported_source_not_snippet": 0
+   },
+   "last_exit_code": 0
+  },
+  "upper_trading_between": [],
+  "unregistered_numbers": {
+   "lines_with_unregistered": 6,
+   "total_unregistered": 6,
+   "excluded_date_time_tokens": 55,
+   "lines": [
+    {
+     "line_id": "L-001-04",
+     "values": [
+      "1"
+     ]
+    },
+    {
+     "line_id": "L-001-05",
+     "values": [
+      "1"
+     ]
+    },
+    {
+     "line_id": "L-007-02",
+     "values": [
+      "1"
+     ]
+    },
+    {
+     "line_id": "L-007-05",
+     "values": [
+      "1"
+     ]
+    },
+    {
+     "line_id": "L-008-02",
+     "values": [
+      "24"
+     ]
+    },
+    {
+     "line_id": "L-008-10",
+     "values": [
+      "1"
+     ]
+    }
+   ]
+  },
+  "short_excerpts": {
+   "threshold": 3,
+   "count": 0,
+   "zero_letter_count": 0,
+   "lines": []
+  },
+  "reported_name_in_snippet": [],
+  "relation_text_role_mismatch": [],
+  "industry_picks_not_shown": [],
+  "industries_shown_status": "market_closed",
+  "source_body_check": {
+   "machine_saved": {
+    "count": 0,
+    "source_ids": []
+   },
+   "not_machine_saved": {
+    "count": 0,
+    "source_ids": []
+   },
+   "reconvert_mismatch": {
+    "count": 0,
+    "source_ids": [],
+    "details": []
+   },
+   "reconvert_skipped": {
+    "count": 0,
+    "source_ids": []
+   }
+  },
+  "source_body_downgraded": {
+   "count": 0,
+   "line_ids": [],
+   "by_reason": {}
+  },
+  "reported_source_not_snippet": {
+   "count": 0,
+   "line_ids": []
+  },
+  "reported_relation_text_mismatch": {
+   "count": 0,
+   "hypothesis_ids": []
+  },
+  "recent_editions_index_unavailable": false,
+  "recent_editions_unreadable": [],
+  "cross_edition_duplicates": {
+   "count": 0,
+   "duplicates": []
+  },
+  "followup_counts": {
+   "followup": 1,
+   "not_followup": 7
+  },
+  "followup_without_new_source": {
+   "count": 0,
+   "article_ids": []
+  },
+  "url_normalized_matches": {
+   "count": 0,
+   "matches": []
+  },
+  "followup_headline_mismatch": {
+   "count": 2,
+   "articles": [
+    {
+     "article_id": "ART-2026-12-05-006",
+     "headline_has_word": true,
+     "is_followup": false
+    },
+    {
+     "article_id": "ART-2026-12-05-008",
+     "headline_has_word": false,
+     "is_followup": true
+    }
+   ]
+  },
+  "industry_picks_discarded": 0,
+  "legacy_substring_rule_dropped": {
+   "count": 0,
+   "names": []
+  },
+  "generic_name_dropped": {
+   "count": 0,
+   "names": []
+  }
+ }
+}
