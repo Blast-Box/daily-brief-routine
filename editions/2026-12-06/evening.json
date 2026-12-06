@@ -1,0 +1,1257 @@
+{
+ "schema_version": 2,
+ "edition_id": "2026-12-06-evening",
+ "date": "2026-12-06",
+ "slot": "evening",
+ "generated_at": "2026-12-06T17:13:12.523009+09:00",
+ "market_open": false,
+ "baseline": {
+  "date": "2026-12-07",
+  "price_type": "next_open"
+ },
+ "sources": [
+  {
+   "source_id": "SRC-EDINET-LIST",
+   "url": "https://api.edinet-fsa.go.jp/api/v2/documents.json?date=2026-12-06&type=2",
+   "publisher": "金融庁",
+   "publisher_type": "company_disclosure",
+   "title": "EDINET 書類一覧（2026年12月6日）",
+   "published_at": "2026-12-06",
+   "fetched_at": "2026-12-06T17:08:41+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "c0b1967d190da64ba597d3d0bd3ac12a11af5a8c99512350cb5bd0eaa069be7e",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/）をもとに本サイト作成",
+   "published_date_only": true,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/"
+  },
+  {
+   "source_id": "SRC-EDINET-LIST-PREV",
+   "url": "https://api.edinet-fsa.go.jp/api/v2/documents.json?date=2026-12-04&type=2",
+   "publisher": "金融庁",
+   "publisher_type": "company_disclosure",
+   "title": "EDINET 書類一覧（2026年12月4日）",
+   "published_at": "2026-12-04",
+   "fetched_at": "2026-12-06T17:08:47+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "05db9bbaf8c33caa311e178a166898c19490e730f0b7bb9b510b20da0e1b4f6d",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/）をもとに本サイト作成",
+   "published_date_only": true,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/"
+  },
+  {
+   "source_id": "SRC-004",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZLYI?type=1",
+   "publisher": "株式会社アイシン",
+   "publisher_type": "company_disclosure",
+   "title": "自己株券買付状況報告書（法２４条の６第１項に基づくもの）（株式会社アイシン）",
+   "published_at": "2026-12-04T16:10:00+09:00",
+   "fetched_at": "2026-12-06T17:09:28+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "3fb73cf61c163d3951041398b4e76f71cceaef236ede4e15108fc76f928c3575",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLYI）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLYI）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLYI"
+  },
+  {
+   "source_id": "SRC-005",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZLWZ?type=1",
+   "publisher": "ＳＭＣ株式会社",
+   "publisher_type": "company_disclosure",
+   "title": "自己株券買付状況報告書（法２４条の６第１項に基づくもの）（ＳＭＣ株式会社）",
+   "published_at": "2026-12-04T09:48:00+09:00",
+   "fetched_at": "2026-12-06T17:09:34+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "f9944dba4a6a1795dff551f4a0c54b2e96113ff681530d8294ab27718020bb16",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLWZ）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLWZ）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLWZ"
+  },
+  {
+   "source_id": "SRC-006",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZLY3?type=1",
+   "publisher": "富士電機株式会社",
+   "publisher_type": "company_disclosure",
+   "title": "自己株券買付状況報告書（法２４条の６第１項に基づくもの）（富士電機株式会社）",
+   "published_at": "2026-12-04T12:10:00+09:00",
+   "fetched_at": "2026-12-06T17:09:40+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "f183a53dd218ddd8fbbd8f6fc88ea6d2e1247dcd5f0fe1647ba8f81fd8539d3b",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLY3）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLY3）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLY3"
+  },
+  {
+   "source_id": "SRC-007",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZLUB?type=1",
+   "publisher": "ブラザー工業株式会社",
+   "publisher_type": "company_disclosure",
+   "title": "自己株券買付状況報告書（法２４条の６第１項に基づくもの）（ブラザー工業株式会社）",
+   "published_at": "2026-12-04T15:32:00+09:00",
+   "fetched_at": "2026-12-06T17:09:45+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "406ff7d409adcad985a8d725468926312aeca6af2dad64cb63cb5cc352f45d15",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLUB）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLUB）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLUB"
+  },
+  {
+   "source_id": "SRC-008",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZIPK?type=1",
+   "publisher": "株式会社テノックス",
+   "publisher_type": "company_disclosure",
+   "title": "大量保有報告書（株式会社テノックス）",
+   "published_at": "2026-12-04T17:04:00+09:00",
+   "fetched_at": "2026-12-06T17:09:51+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "708370b9bdaaf3ffcd102fc0f9256572c100a1eb304a035eb049e9d86dabdd10",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZIPK）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZIPK）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZIPK"
+  }
+ ],
+ "sections": [
+  {
+   "section_id": "big",
+   "title": "大きな出来事",
+   "articles": [
+    {
+     "article_id": "ART-2026-12-06-001",
+     "event_id": "EVT-2026-12-06-001",
+     "headline": "アイシン、11月に自社の株を3,664,400株買い戻す：1,000億円の枠のうち金額で85.54％まで進む（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-001-01",
+       "text": "アイシンが12月4日に出した11月分の報告によると、11月に買い戻した自社の株は合計3,664,400株、金額は7,992,195,700円だった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 3664400,
+         "unit": "株",
+         "label": "11月に取得した自己株式の数（合計）"
+        },
+        {
+         "value": 7992195700,
+         "unit": "円",
+         "label": "11月に取得した自己株式の価額の総額"
+        }
+       ],
+       "source_ref": "SRC-004",
+       "excerpt": "計 － 3,664,400 7,992,195,700",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLYI）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLYI）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-02",
+       "text": "自社株買いは、会社が市場などで自分の会社の株を買い戻すことで、株主にお金を返す方法の一つである。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-03",
+       "text": "この買い戻しは4月28日の取締役会で決めたもので、上限は65,000,000株、金額で100,000,000,000円（1,000億円）とされている。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 65000000,
+         "unit": "株",
+         "label": "取締役会で決めた取得株数の上限"
+        },
+        {
+         "value": 100000000000,
+         "unit": "円",
+         "label": "取締役会で決めた取得価額の総額の上限"
+        }
+       ],
+       "source_ref": "SRC-004",
+       "excerpt": "取締役会（2026年４月28日）での決議状況 （取得期間 2026年４月30日～2027年３月31日） 65,000,000 100,000,000,000",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLYI）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLYI）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-04",
+       "text": "11月末までの累計は41,149,500株、金額は85,538,137,700円になった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 41149500,
+         "unit": "株",
+         "label": "11月末までの累計取得株数"
+        },
+        {
+         "value": 85538137700,
+         "unit": "円",
+         "label": "11月末までの累計取得価額"
+        }
+       ],
+       "source_ref": "SRC-004",
+       "excerpt": "報告月末現在の累計取得自己株式 41,149,500 85,538,137,700",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLYI）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLYI）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-05",
+       "text": "決めた上限に対する進み具合は、株数で63.31％、金額で85.54％。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 63.31,
+         "unit": "%",
+         "label": "進捗（株数）"
+        },
+        {
+         "value": 85.54,
+         "unit": "%",
+         "label": "進捗（金額）"
+        }
+       ],
+       "source_ref": "SRC-004",
+       "excerpt": "自己株式取得の進捗状況（％） 63.31% 85.54%",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLYI）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLYI）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-07",
+       "text": "11月30日時点の発行済株式の総数は726,023,902株。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 726023902,
+         "unit": "株",
+         "label": "発行済株式総数"
+        }
+       ],
+       "source_ref": "SRC-004",
+       "excerpt": "発行済株式総数 726,023,902",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLYI）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLYI）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-08",
+       "text": "同じ時点で会社自身が持っている株は42,042,974株。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 42042974,
+         "unit": "株",
+         "label": "保有自己株式数"
+        }
+       ],
+       "source_ref": "SRC-004",
+       "excerpt": "保有自己株式数 42,042,974",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLYI）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLYI）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-12-06-001-1",
+       "text": "大きな自社株買いの枠を早いペースで使っている会社では、枠を使い切る時期が取得期間の終わりより前になる可能性がある。",
+       "falsifier": "12月以降の毎月の買い戻し額が11月より大きく減れば、この見方は成り立たない。",
+       "check_metric": "EDINETに毎月出る自己株券買付状況報告書の累計取得価額",
+       "check_by": "2027-03-31"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    },
+    {
+     "article_id": "ART-2026-12-06-002",
+     "event_id": "EVT-2026-12-06-002",
+     "headline": "ＳＭＣ、500億円の自社株買いをもう1回始める：前の枠は金額で99.9％、新しい枠は11月25日から4日間で2,516,651,000円（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-002-01",
+       "text": "ＳＭＣが12月4日に出した報告によると、5月14日の取締役会で決めた自社株買いは、上限800,000株・50,000,000,000円（500億円）の枠だった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 800000,
+         "unit": "株",
+         "label": "5月の決議の取得株数の上限"
+        },
+        {
+         "value": 50000000000,
+         "unit": "円",
+         "label": "5月の決議の取得価額の上限"
+        }
+       ],
+       "source_ref": "SRC-005",
+       "excerpt": "取締役会(2026年５月14日)での決議状況(取得期間2026年５月20日～2027年３月24日) 800,000 50,000,000,000",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLWZ）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLWZ）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-02",
+       "text": "この枠での累計は720,700株、49,997,845,000円。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 720700,
+         "unit": "株",
+         "label": "5月の決議分の累計取得株数"
+        },
+        {
+         "value": 49997845000,
+         "unit": "円",
+         "label": "5月の決議分の累計取得価額"
+        }
+       ],
+       "source_ref": "SRC-005",
+       "excerpt": "報告月末現在の累計取得自己株式 720,700 49,997,845,000",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLWZ）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLWZ）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-03",
+       "text": "進み具合は株数で90.1％、金額で99.9％と、金額ではほぼ使い切っている。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 90.1,
+         "unit": "%",
+         "label": "5月の決議分の進捗（株数）"
+        },
+        {
+         "value": 99.9,
+         "unit": "%",
+         "label": "5月の決議分の進捗（金額）"
+        }
+       ],
+       "source_ref": "SRC-005",
+       "excerpt": "自己株式取得の進捗状況(％) 90.1 99.9",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLWZ）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLWZ）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-04",
+       "text": "11月13日の取締役会では、新たに上限1,000,000株・50,000,000,000円の買い戻しを決めた。取得期間は11月25日から2027年3月24日まで。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 1000000,
+         "unit": "株",
+         "label": "11月の決議の取得株数の上限"
+        },
+        {
+         "value": 50000000000,
+         "unit": "円",
+         "label": "11月の決議の取得価額の上限"
+        }
+       ],
+       "source_ref": "SRC-005",
+       "excerpt": "取締役会(2026年11月13日)での決議状況(取得期間2026年11月25日～2027年３月24日) 1,000,000 50,000,000,000",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLWZ）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLWZ）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-05",
+       "text": "新しい枠の初日の11月25日には16,500株を930,134,000円で買った。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 16500,
+         "unit": "株",
+         "label": "11月25日の取得株数"
+        },
+        {
+         "value": 930134000,
+         "unit": "円",
+         "label": "11月25日の取得価額"
+        }
+       ],
+       "source_ref": "SRC-005",
+       "excerpt": "11月25日 16,500 930,134,000",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLWZ）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLWZ）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-06",
+       "text": "11月末までの4日間の合計は43,700株、2,516,651,000円。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 43700,
+         "unit": "株",
+         "label": "11月の新しい枠での取得株数"
+        },
+        {
+         "value": 2516651000,
+         "unit": "円",
+         "label": "11月の新しい枠での取得価額"
+        }
+       ],
+       "source_ref": "SRC-005",
+       "excerpt": "計 ― 43,700 2,516,651,000",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLWZ）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLWZ）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-07",
+       "text": "新しい枠の進み具合は、株数で4.4％、金額で5.0％。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 4.4,
+         "unit": "%",
+         "label": "11月の決議分の進捗（株数）"
+        },
+        {
+         "value": 5.0,
+         "unit": "%",
+         "label": "11月の決議分の進捗（金額）"
+        }
+       ],
+       "source_ref": "SRC-005",
+       "excerpt": "自己株式取得の進捗状況(％) 4.4 5.0",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLWZ）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLWZ）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-08",
+       "text": "ある枠を使い切った後に、会社が新しい枠を決め直すこともある。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-12-06-002-1",
+       "text": "工場の自動化に使う機器の会社で、自社株買いの枠を続けて設ける動きは、手元のお金に余裕があると経営側が見ていることの表れである可能性がある。",
+       "falsifier": "次の決算で、現金と預金の残高が大きく減っていれば、この見方は成り立たない。",
+       "check_metric": "EDINETの半期報告書・有価証券報告書の現金及び預金の残高",
+       "check_by": "2027-06-30"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    }
+   ]
+  },
+  {
+   "section_id": "change",
+   "title": "新しい変化",
+   "articles": []
+  },
+  {
+   "section_id": "ripple",
+   "title": "波及を追う",
+   "articles": [
+    {
+     "article_id": "ART-2026-12-06-003",
+     "event_id": "EVT-2026-12-06-003",
+     "headline": "波及を追う：杭打ち工事のテノックス、ジャパンホームシールドの株を30.00％保有──資本・業務提携のため（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-003-01",
+       "text": "大量保有報告書は、上場会社の株を、法律で決められた割合を超えて持った人や会社が、国に出す届け出である。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-003-02",
+       "text": "テノックスが12月4日に出した大量保有報告書によると、同社が持つジャパンホームシールドの株券等の保有割合は30.00％。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 30.0,
+         "unit": "%",
+         "label": "株券等保有割合"
+        }
+       ],
+       "source_ref": "SRC-008",
+       "excerpt": "上記提出者の株券等保有割合（％）（AB/（AD+AE-AF）×100）30.00",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZIPK）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZIPK）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-003-03",
+       "text": "持っている株は2,098,500株。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 2098500,
+         "unit": "株",
+         "label": "保有株券等の数"
+        }
+       ],
+       "source_ref": "SRC-008",
+       "excerpt": "株券又は投資証券等（株・口）2,098,500",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZIPK）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZIPK）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-003-04",
+       "text": "ジャパンホームシールドの発行済株式等の総数は、11月30日時点で6,995,000株。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 6995000,
+         "unit": "株",
+         "label": "発行済株式等総数"
+        }
+       ],
+       "source_ref": "SRC-008",
+       "excerpt": "発行済株式等総数（株・口）（2026年11月30日現在）AD6,995,000",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZIPK）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZIPK）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-003-05",
+       "text": "報告の義務が生じた日は11月30日とされている。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 30,
+         "unit": "日",
+         "label": "日付（報告義務発生日）"
+        }
+       ],
+       "source_ref": "SRC-008",
+       "excerpt": "【報告義務発生日】2026年11月30日",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZIPK）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZIPK）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-003-06",
+       "text": "テノックスは、2026年1月に発行者の株120,350株を既存の株主から譲り受け、89,500株を第三者割当増資の引受けで取得していた。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 120350,
+         "unit": "株",
+         "label": "既存株主から譲り受けた株数"
+        },
+        {
+         "value": 89500,
+         "unit": "株",
+         "label": "第三者割当増資で取得した株数"
+        }
+       ],
+       "source_ref": "SRC-008",
+       "excerpt": "発行者株式120,350株を既存株主より譲り受け、また89,500株を第三者割当増資の引受けにより取得しております。",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZIPK）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZIPK）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-003-07",
+       "text": "その後の株式分割で、それぞれ1,203,500株と895,000株になった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 1203500,
+         "unit": "株",
+         "label": "分割後の譲受株式の数"
+        },
+        {
+         "value": 895000,
+         "unit": "株",
+         "label": "分割後の第三者割当増資株式の数"
+        }
+       ],
+       "source_ref": "SRC-008",
+       "excerpt": "譲受株式は1,203,500株、第三者割当増資株式は895,000株になっております。",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZIPK）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZIPK）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-003-08",
+       "text": "テノックスは、持っている全株式を2027年5月28日まで原則として売らないと誓約している。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 28,
+         "unit": "日",
+         "label": "日付（処分しない期間の終わり）"
+        }
+       ],
+       "source_ref": "SRC-008",
+       "excerpt": "当該全株式については、2026年11月18日から2027年5月28日までの期間、原則として譲渡その他の処分を行わないことを誓約しております。",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZIPK）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZIPK）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-003-09",
+       "text": "取得に使ったお金は、すべて自己資金で2,413,275千円。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 2413275,
+         "unit": "千円",
+         "label": "取得資金（自己資金）"
+        }
+       ],
+       "source_ref": "SRC-008",
+       "excerpt": "自己資金額（AG）（千円）2,413,275",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZIPK）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZIPK）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-12-06-003-1",
+       "text": "建物の基礎工事の会社が、住宅の地盤に関わる会社と資本でつながると、工事の受注の入り口が広がる可能性がある。",
+       "falsifier": "今後の提携先の決算資料で、提携による取引の増加が示されなければ、この見方は成り立たない。",
+       "check_metric": "EDINETの有価証券報告書の関連当事者・主要な取引先の記載",
+       "check_by": "2027-12-31"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    }
+   ]
+  },
+  {
+   "section_id": "deep",
+   "title": "深掘り",
+   "articles": [
+    {
+     "article_id": "ART-2026-12-06-004",
+     "event_id": "EVT-2026-12-06-004",
+     "headline": "深掘り：自社株買いの進み具合を並べる──富士電機は金額で100.00％、ブラザー工業は62.33％（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-004-01",
+       "text": "自社株買いの枠を決めた会社は、毎月、どれだけ買ったかを自己株券買付状況報告書で国に届け出る。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-004-02",
+       "text": "富士電機が4月28日の取締役会で決めた枠は、上限2,500,000株・21,000,000,000円。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 2500000,
+         "unit": "株",
+         "label": "富士電機の取得株数の上限"
+        },
+        {
+         "value": 21000000000,
+         "unit": "円",
+         "label": "富士電機の取得価額の上限"
+        }
+       ],
+       "source_ref": "SRC-006",
+       "excerpt": "取締役会（2026年４月28日）での決議状況 （取得期間 2026年５月１日～2027年３月31日） 2,500,000 21,000,000,000",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLY3）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLY3）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-004-03",
+       "text": "富士電機の11月末までの累計は1,404,600株、20,998,986,500円。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 1404600,
+         "unit": "株",
+         "label": "富士電機の累計取得株数"
+        },
+        {
+         "value": 20998986500,
+         "unit": "円",
+         "label": "富士電機の累計取得価額"
+        }
+       ],
+       "source_ref": "SRC-006",
+       "excerpt": "報告月末現在の累計取得自己株式 1,404,600 20,998,986,500",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLY3）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLY3）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-004-04",
+       "text": "富士電機の進み具合は株数で56.18％、金額で100.00％となっている。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 56.18,
+         "unit": "%",
+         "label": "富士電機の進捗（株数）"
+        },
+        {
+         "value": 100.0,
+         "unit": "%",
+         "label": "富士電機の進捗（金額）"
+        }
+       ],
+       "source_ref": "SRC-006",
+       "excerpt": "自己株式取得の進捗状況（％） 56.18 100.00",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLY3）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLY3）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-004-05",
+       "text": "ブラザー工業が5月8日の取締役会で決めた枠は、上限10,000,000株・20,000,000,000円。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 10000000,
+         "unit": "株",
+         "label": "ブラザー工業の取得株数の上限"
+        },
+        {
+         "value": 20000000000,
+         "unit": "円",
+         "label": "ブラザー工業の取得価額の上限"
+        }
+       ],
+       "source_ref": "SRC-007",
+       "excerpt": "取締役会（2026年５月８日）での決議状況 （取得期間 2026年５月11日～2027年４月30日） 10,000,000 20,000,000,000",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLUB）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLUB）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-004-06",
+       "text": "ブラザー工業は11月に568,500株を2,467,280,400円で買った。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 568500,
+         "unit": "株",
+         "label": "ブラザー工業の11月の取得株数"
+        },
+        {
+         "value": 2467280400,
+         "unit": "円",
+         "label": "ブラザー工業の11月の取得価額"
+        }
+       ],
+       "source_ref": "SRC-007",
+       "excerpt": "計 － 568,500 2,467,280,400",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLUB）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLUB）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-004-07",
+       "text": "ブラザー工業の11月末までの累計は3,020,300株、12,466,897,100円。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 3020300,
+         "unit": "株",
+         "label": "ブラザー工業の累計取得株数"
+        },
+        {
+         "value": 12466897100,
+         "unit": "円",
+         "label": "ブラザー工業の累計取得価額"
+        }
+       ],
+       "source_ref": "SRC-007",
+       "excerpt": "報告月末現在の累計取得自己株式 3,020,300 12,466,897,100",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLUB）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLUB）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-004-08",
+       "text": "ブラザー工業の進み具合は株数で30.20％、金額で62.33％。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 30.2,
+         "unit": "%",
+         "label": "ブラザー工業の進捗（株数）"
+        },
+        {
+         "value": 62.33,
+         "unit": "%",
+         "label": "ブラザー工業の進捗（金額）"
+        }
+       ],
+       "source_ref": "SRC-007",
+       "excerpt": "自己株式取得の進捗状況（％） 30.20 62.33",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLUB）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLUB）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-004-09",
+       "text": "金額の上限に達すると、株数の上限に届いていなくても、その枠での買い戻しは終わる。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-12-06-004-1",
+       "text": "電機・機械の会社で、自社株買いの枠を金額で使い切る例が続くと、年明け以降に新しい枠を決める会社が出てくる可能性がある。",
+       "falsifier": "2027年3月末までに、枠を使い切った会社から新しい自社株買いの決議が出なければ、この見方は成り立たない。",
+       "check_metric": "EDINETの自己株券買付状況報告書（新しい取締役会決議の欄）",
+       "check_by": "2027-04-30"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    }
+   ]
+  }
+ ],
+ "baseline_late": false,
+ "verification": {
+  "script_version": "2.0.0",
+  "run_at": "2026-12-06T17:13:12.523009+09:00",
+  "first_run": {
+   "run_at": "2026-12-06T17:13:12.523009+09:00",
+   "baseline_late": false,
+   "market_open_reported": null,
+   "source_policy_overwritten": 7,
+   "generated_at_reported": null,
+   "generated_at_parsed": false,
+   "generated_at_drift_minutes": null,
+   "hypotheses_generated_at_reported": null,
+   "hypotheses_generated_at_parsed": false,
+   "hypotheses_generated_at_drift_minutes": null
+  },
+  "lines_total": 33,
+  "passed": 28,
+  "unverified": 0,
+  "reported_unverified": 0,
+  "explainer": 5,
+  "recommendation_stop_hits": 0,
+  "recommendation_stop_removed": 0,
+  "recommendation_warn_hits": 0,
+  "recommendation_warnings": [],
+  "stale_source_hits": 0,
+  "stale_source_hits_by_kind": {
+   "timed": 0,
+   "date_only": 0
+  },
+  "unknown_published_at_hits": 0,
+  "stale_check_skipped": 0,
+  "inference_dropped": 0,
+  "inference_company_name_removed": {
+   "count": 0,
+   "removed": []
+  },
+  "inference_company_name_check_skipped": false,
+  "hypothesis_violations": 0,
+  "unverified_reasons": {},
+  "ticker_crosscheck": "applied",
+  "edinet_doclist_partial": [],
+  "edinet_published_at_overwritten": 7,
+  "edinet_other_url_hits": 0,
+  "edinet_doc_files": {
+   "SRC-004": {
+    "files": [
+     "XBRL/PublicDoc/0100010_honbun_jpcrp170000-sbr-001_E01593-000_2026-12-04_01_2026-12-04_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp170000-sbr-001_E01593-000_2026-12-04_01_2026-12-04_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-005": {
+    "files": [
+     "XBRL/PublicDoc/0100000_honbun_jpcrp170000-sbr-001_E01673-000_2026-12-04_01_2026-12-04_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp170000-sbr-001_E01673-000_2026-12-04_01_2026-12-04_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-006": {
+    "files": [
+     "XBRL/PublicDoc/0100010_honbun_jpcrp170000-sbr-001_E01740-000_2026-12-04_01_2026-12-04_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp170000-sbr-001_E01740-000_2026-12-04_01_2026-12-04_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-007": {
+    "files": [
+     "XBRL/PublicDoc/0100010_honbun_jpcrp170000-sbr-001_E01594-000_2026-12-04_01_2026-12-04_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp170000-sbr-001_E01594-000_2026-12-04_01_2026-12-04_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-008": {
+    "files": [
+     "XBRL/PublicDoc/0101010_honbun_jplvh010000-lvh-001_E00232-000_2026-11-30_01_2026-12-04_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jplvh010000-lvh-001_E00232-000_2026-11-30_01_2026-12-04_ixbrl.htm"
+    ],
+    "fallback": false
+   }
+  },
+  "edinet_view_url_count": 7,
+  "attribution_overwritten": 35,
+  "attribution_generation_skipped": 0,
+  "baseline_late": false,
+  "slot_expected": "evening",
+  "slot_mismatch": false,
+  "source_usage_invalid_hits": 0,
+  "source_policy_applied": true,
+  "source_policy_overwritten": 7,
+  "source_policy_unlisted_domains": [],
+  "market_open_source": "calendar",
+  "market_open_overwritten": true,
+  "market_open_reported": null,
+  "codelist_unavailable": false,
+  "baseline_date_check_skipped": 0,
+  "evidence_filer_name_overridden": 0,
+  "evidence_doc_type_overridden": 0,
+  "impact_kind_overridden": 0,
+  "impact_kind_source_counts": {},
+  "impact_kind_undetermined_by_doc_type": {},
+  "edinet_url_unparsed": 0,
+  "edinet_doclist_unavailable": false,
+  "horizon_overridden": 0,
+  "deadline_uncomputable": 0,
+  "horizon_recount_mismatch": 0,
+  "horizon_recount_skipped": 0,
+  "tob_side_subject_code_missing": 0,
+  "check11_removed": [],
+  "name_match_stage": {
+   "raw": 0,
+   "nfkc": 0,
+   "match_name": 0
+  },
+  "check11_longer_name_check_skipped": 0,
+  "check37_removed": [],
+  "check37_line_ids_trimmed": [],
+  "primary_line_ids_trimmed": [],
+  "corrections_removed": 0,
+  "deprecated_keys_removed": {
+   "direction": 0,
+   "evidence_excerpt": 0,
+   "falsifier": 0
+  },
+  "field_type_invalid_removed": [],
+  "industry_pick_field_type_invalid_removed": [],
+  "published_date_not_found": {
+   "count": 0,
+   "source_ids": [],
+   "reasons": {},
+   "dropped_line_ids": []
+  },
+  "published_timed_date_not_found": {
+   "count": 0,
+   "source_ids": [],
+   "reasons": {},
+   "dropped_line_ids": []
+  },
+  "published_at_unverified_hits": 0,
+  "published_at_unverified_sources": [],
+  "sources_published_at_null": {
+   "count": 0,
+   "source_ids": []
+  },
+  "number_coverage": {
+   "text_number_tokens": 90,
+   "numbers_declared": 48,
+   "gap": 42,
+   "by_mark": {
+    "source_number_match": {
+     "text_number_tokens": 90,
+     "numbers_declared": 48
+    },
+    "explainer": {
+     "text_number_tokens": 0,
+     "numbers_declared": 0
+    }
+   }
+  },
+  "rerun_detected": false,
+  "date_only_number_lines": {
+   "count": 2,
+   "line_ids": [
+    "L-003-05",
+    "L-003-08"
+   ]
+  },
+  "self_declared_unverified": {
+   "count": 0,
+   "line_ids": []
+  },
+  "banned_word_hits": [],
+  "speculative_word_counts": {
+   "relation_text": {
+    "恩恵": 0,
+    "見込まれる": 0,
+    "意識される": 0,
+    "なりやすい": 0
+   },
+   "impact_reason": {
+    "恩恵": 0,
+    "見込まれる": 0,
+    "意識される": 0,
+    "なりやすい": 0
+   }
+  },
+  "change_verified_lines_by_section": {
+   "big": 13,
+   "change": 0,
+   "ripple": 8,
+   "deep": 7
+  },
+  "recent_headlines_failed": false,
+  "published_date_only_sources": {
+   "count": 2,
+   "source_ids": [
+    "SRC-EDINET-LIST",
+    "SRC-EDINET-LIST-PREV"
+   ]
+  },
+  "empty_title_or_url_refs": {
+   "count": 0,
+   "line_ids": []
+  },
+  "reported_without_source": {
+   "count": 0,
+   "line_ids": []
+  },
+  "excerpt_spans_lines": {
+   "count": 0,
+   "line_ids": []
+  },
+  "excerpt_line_check_skipped": {
+   "count": 0,
+   "source_ids": []
+  },
+  "excerpt_check_log": {
+   "status": "ok",
+   "problems": {
+    "unreadable_lines": 0,
+    "other_edition_lines": 0
+   },
+   "run_count": 3,
+   "first_run_at": "2026-12-06T17:12:48.348840+09:00",
+   "last_run_at": "2026-12-06T17:13:12.398411+09:00",
+   "edited_after_last_check": false,
+   "removed_line_ids": [
+    "L-001-06"
+   ],
+   "added_line_ids": [],
+   "changed_marks": [],
+   "numbers_removed": [],
+   "last_counts": {
+    "ok": 28,
+    "spans_lines": 0,
+    "excerpt_not_found": 0,
+    "number_missing": 0,
+    "skipped": 0,
+    "body_check_failed": 0,
+    "reported_source_not_snippet": 0
+   },
+   "last_exit_code": 0
+  },
+  "upper_trading_between": [],
+  "unregistered_numbers": {
+   "lines_with_unregistered": 2,
+   "total_unregistered": 2,
+   "excluded_date_time_tokens": 42,
+   "lines": [
+    {
+     "line_id": "L-001-03",
+     "values": [
+      "1000"
+     ]
+    },
+    {
+     "line_id": "L-002-01",
+     "values": [
+      "500"
+     ]
+    }
+   ]
+  },
+  "short_excerpts": {
+   "threshold": 3,
+   "count": 4,
+   "zero_letter_count": 0,
+   "lines": [
+    {
+     "line_id": "L-001-01",
+     "letters": 1
+    },
+    {
+     "line_id": "L-002-05",
+     "letters": 2
+    },
+    {
+     "line_id": "L-002-06",
+     "letters": 1
+    },
+    {
+     "line_id": "L-004-06",
+     "letters": 1
+    }
+   ]
+  },
+  "reported_name_in_snippet": [],
+  "relation_text_role_mismatch": [],
+  "industry_picks_not_shown": [],
+  "industries_shown_status": "market_closed",
+  "source_body_check": {
+   "machine_saved": {
+    "count": 0,
+    "source_ids": []
+   },
+   "not_machine_saved": {
+    "count": 0,
+    "source_ids": []
+   },
+   "reconvert_mismatch": {
+    "count": 0,
+    "source_ids": [],
+    "details": []
+   },
+   "reconvert_skipped": {
+    "count": 0,
+    "source_ids": []
+   }
+  },
+  "source_body_downgraded": {
+   "count": 0,
+   "line_ids": [],
+   "by_reason": {}
+  },
+  "reported_source_not_snippet": {
+   "count": 0,
+   "line_ids": []
+  },
+  "reported_relation_text_mismatch": {
+   "count": 0,
+   "hypothesis_ids": []
+  },
+  "recent_editions_index_unavailable": false,
+  "recent_editions_unreadable": [],
+  "cross_edition_duplicates": {
+   "count": 0,
+   "duplicates": []
+  },
+  "followup_counts": {
+   "followup": 0,
+   "not_followup": 4
+  },
+  "followup_without_new_source": {
+   "count": 0,
+   "article_ids": []
+  },
+  "url_normalized_matches": {
+   "count": 0,
+   "matches": []
+  },
+  "followup_headline_mismatch": {
+   "count": 0,
+   "articles": []
+  },
+  "industry_picks_discarded": 0,
+  "legacy_substring_rule_dropped": {
+   "count": 0,
+   "names": []
+  },
+  "generic_name_dropped": {
+   "count": 0,
+   "names": []
+  }
+ }
+}
