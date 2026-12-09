@@ -1,0 +1,1694 @@
+{
+ "schema_version": 2,
+ "edition_id": "2026-12-09-evening",
+ "date": "2026-12-09",
+ "slot": "evening",
+ "generated_at": "2026-12-09T17:13:42.489358+09:00",
+ "market_open": true,
+ "baseline": {
+  "date": "2026-12-10",
+  "price_type": "next_open"
+ },
+ "sources": [
+  {
+   "source_id": "SRC-EDINET-LIST",
+   "url": "https://api.edinet-fsa.go.jp/api/v2/documents.json?date=2026-12-09&type=2",
+   "publisher": "金融庁",
+   "publisher_type": "company_disclosure",
+   "title": "EDINET 書類一覧（2026年12月9日）",
+   "published_at": "2026-12-09",
+   "fetched_at": "2026-12-09T17:08:01+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "6d02f50e9e70705bb7f6f50cee50e781374048af215eef0ee39b9e8f65af37de",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/）をもとに本サイト作成",
+   "published_date_only": true,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/"
+  },
+  {
+   "source_id": "SRC-EDINET-LIST-PREV",
+   "url": "https://api.edinet-fsa.go.jp/api/v2/documents.json?date=2026-12-08&type=2",
+   "publisher": "金融庁",
+   "publisher_type": "company_disclosure",
+   "title": "EDINET 書類一覧（2026年12月8日）",
+   "published_at": "2026-12-08",
+   "fetched_at": "2026-12-09T17:08:08+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "e87f604591f8a3ebe6ce31b024a6958029f6eb89566d0c2aa6cc31476129b03d",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/）をもとに本サイト作成",
+   "published_date_only": true,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/"
+  },
+  {
+   "source_id": "SRC-001",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZMPU?type=1",
+   "publisher": "王子ホールディングス株式会社",
+   "publisher_type": "company_disclosure",
+   "title": "臨時報告書（王子ホールディングス株式会社）",
+   "published_at": "2026-12-09T14:00:00+09:00",
+   "fetched_at": "2026-12-09T17:08:26+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "33e4c4cf10eed25b484c23d34d654d40026a053e242f18d1535a4f58c5cb165e",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMPU）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMPU）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMPU"
+  },
+  {
+   "source_id": "SRC-002",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZMVC?type=1",
+   "publisher": "三菱ケミカルグループ株式会社",
+   "publisher_type": "company_disclosure",
+   "title": "臨時報告書（三菱ケミカルグループ株式会社）",
+   "published_at": "2026-12-09T14:47:00+09:00",
+   "fetched_at": "2026-12-09T17:08:32+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "a2c7d74f15a5015d0b1a0067f0914ca5c5a9f3900979e92c153adc1e99728718",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMVC）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMVC）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMVC"
+  },
+  {
+   "source_id": "SRC-003",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZMTP?type=1",
+   "publisher": "北陸電気工業株式会社",
+   "publisher_type": "company_disclosure",
+   "title": "訂正意見表明報告書（北陸電気工業株式会社）",
+   "published_at": "2026-12-09T14:00:00+09:00",
+   "fetched_at": "2026-12-09T17:08:38+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "75c67834c2771d764a60777c7907e756795c0aa8068fc2da55bd8842e4c090db",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMTP）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMTP）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMTP"
+  },
+  {
+   "source_id": "SRC-004",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZMR2?type=1",
+   "publisher": "株式会社レオパレス２１",
+   "publisher_type": "company_disclosure",
+   "title": "臨時報告書（株式会社レオパレス２１）",
+   "published_at": "2026-12-09T15:52:00+09:00",
+   "fetched_at": "2026-12-09T17:08:44+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "cde8b2abfe4407eeef04678615fcaee733689b44242a206fc92c6a25451f02d0",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMR2）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMR2）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMR2"
+  },
+  {
+   "source_id": "SRC-005",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZMW2?type=1",
+   "publisher": "株式会社アルプス技研",
+   "publisher_type": "company_disclosure",
+   "title": "臨時報告書（株式会社アルプス技研）",
+   "published_at": "2026-12-09T15:39:00+09:00",
+   "fetched_at": "2026-12-09T17:08:50+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "e2c2e8bdd552f39af56684d80bf4574f273130666b4c8a27604f86f805ff6198",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMW2）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMW2）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMW2"
+  },
+  {
+   "source_id": "SRC-006",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZMV7?type=1",
+   "publisher": "株式会社ベクトル",
+   "publisher_type": "company_disclosure",
+   "title": "臨時報告書（株式会社ベクトル）",
+   "published_at": "2026-12-09T15:30:00+09:00",
+   "fetched_at": "2026-12-09T17:08:55+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "53d990c9205c23e503d87c1ee2781cebf18d94c1539f4040c73942bc0eacb75c",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMV7）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMV7）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMV7"
+  },
+  {
+   "source_id": "SRC-007",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZMK6?type=1",
+   "publisher": "大黒屋ホールディングス株式会社",
+   "publisher_type": "company_disclosure",
+   "title": "臨時報告書（大黒屋ホールディングス株式会社）",
+   "published_at": "2026-12-09T13:45:00+09:00",
+   "fetched_at": "2026-12-09T17:09:01+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "04700d29c7f7743025ee970090aafd0d411d3d2479e2c2082fa7af6e91277b76",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMK6）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMK6）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMK6"
+  },
+  {
+   "source_id": "SRC-008",
+   "url": "https://disclosure2.edinet-fsa.go.jp/api/v2/documents/S100ZMQH?type=1",
+   "publisher": "アスカ株式会社",
+   "publisher_type": "company_disclosure",
+   "title": "臨時報告書（アスカ株式会社）",
+   "published_at": "2026-12-09T09:25:00+09:00",
+   "fetched_at": "2026-12-09T17:09:07+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "63a85b8a0bda557958b5c6c66323e35e0d987a5bd30e09538ef688c282484198",
+   "usage": "quotable",
+   "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMQH）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+   "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMQH）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMQH"
+  },
+  {
+   "source_id": "SRC-009",
+   "url": "https://www.boj.or.jp/statistics/money/ms/ms2611.pdf",
+   "publisher": "日本銀行",
+   "publisher_type": "central_bank",
+   "title": "マネーストック速報（２０２６年１１月）",
+   "published_at": "2026-12-09T08:50:00+09:00",
+   "fetched_at": "2026-12-09T17:10:00+09:00",
+   "fetch_method": "urllib",
+   "content_sha256": "07ae3f6e969e0a79f98e01ccdcd0667e2ac656d3d4904e3cd850836cc4f26ec6",
+   "usage": "quotable",
+   "attribution": "出典：日本銀行「マネーストック速報（２０２６年１１月）」（https://www.boj.or.jp/statistics/money/ms/ms2611.pdf）",
+   "processing_note": "日本銀行「マネーストック速報（２０２６年１１月）」（https://www.boj.or.jp/statistics/money/ms/ms2611.pdf）をもとに本サイト作成",
+   "published_date_only": false,
+   "view_url": null
+  }
+ ],
+ "sections": [
+  {
+   "section_id": "big",
+   "title": "大きな出来事",
+   "articles": [
+    {
+     "article_id": "ART-2026-12-09-001",
+     "event_id": "EVT-2026-12-09-001",
+     "headline": "レオパレス２１、株を53,433,130株ずつ1株にまとめる株式併合へ：上場をやめるための2段階目の手続き（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-001-01",
+       "text": "レオパレス２１は、12月9日の取締役会で、2027年1月14日に臨時株主総会を開くことを決めた。議題は、株をまとめる「株式併合」である。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 14,
+         "unit": "日",
+         "label": "日付（臨時株主総会の開催予定日）"
+        }
+       ],
+       "source_ref": "SRC-004",
+       "excerpt": "2027年１月14日開催予定の当社臨時株主総会(以下「本臨時株主総会」といいます。)を招集することを決議いたしました",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMR2）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMR2）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-02",
+       "text": "併合の割合は、53,433,130株を1株にまとめるというものである。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 53433130,
+         "unit": "株",
+         "label": "併合前の株数（1株にまとめる単位）"
+        },
+        {
+         "value": 1,
+         "unit": "株",
+         "label": "併合後の株数"
+        }
+       ],
+       "source_ref": "SRC-004",
+       "excerpt": "当社株式について、53,433,130株を１株に併合いたします。",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMR2）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMR2）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-03",
+       "text": "株式併合で大株主以外の株主の持ち株が1株に満たなくなると、その端数分は会社がまとめて売り、株主にはお金が渡される。上場をやめて株主を絞るときによく使われる手続きである。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-04",
+       "text": "この併合の前に、株式会社K891による公開買付けがあり、11月9日の決済の開始日をもって、K891はレオパレス２１の株を207,044,870株、所有割合で63.34%持つようになった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 207044870,
+         "unit": "株",
+         "label": "公開買付け後にK891が持つ株数"
+        },
+        {
+         "value": 63.34,
+         "unit": "%",
+         "label": "公開買付け後のK891の所有割合"
+        }
+       ],
+       "source_ref": "SRC-004",
+       "excerpt": "公開買付者は当社株式207,044,870株（所有割合（注２）：63.34％）を所有するに至りました",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMR2）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMR2）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-05",
+       "text": "その公開買付けの値段は、1株1,000円だった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 1000,
+         "unit": "円",
+         "label": "公開買付けの1株あたりの価格"
+        }
+       ],
+       "source_ref": "SRC-004",
+       "excerpt": "本公開買付価格（1,000円）について",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMR2）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMR2）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-06",
+       "text": "書類によると、レオパレス２１の株は2027年2月2日をもって上場廃止となる予定である。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 2,
+         "unit": "日",
+         "label": "日付（上場廃止の予定日）"
+        }
+       ],
+       "source_ref": "SRC-004",
+       "excerpt": "当社株式が2027年２月２日をもって上場廃止となる予定であり",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMR2）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMR2）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-001-07",
+       "text": "公開買付けで大半の株を集め、その後に株式併合で残りの株主から株を引き取る流れは「二段階買収」と呼ばれる。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-12-09-001-1",
+       "text": "賃貸住宅を管理する大手が上場をやめる動きは、不動産業で、投資会社などと組んで非上場の形で事業を進める例の一つである可能性がある。",
+       "falsifier": "2027年の間に、不動産業で同じような非上場化の公開買付けがほとんど出なければ、この見方は当てはまらない。",
+       "check_metric": "EDINETに出る不動産業の会社を対象にした公開買付届出書の件数",
+       "check_by": "2027-12-31"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    }
+   ]
+  },
+  {
+   "section_id": "change",
+   "title": "新しい変化",
+   "articles": [
+    {
+     "article_id": "ART-2026-12-09-002",
+     "event_id": "EVT-2026-12-09-002",
+     "headline": "大黒屋ホールディングスの公開買付けが成立：合同会社広大が議決権の65.39％を持つ親会社に（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-002-01",
+       "text": "大黒屋ホールディングスは12月9日、同社の株を対象にした合同会社広大の公開買付けについて、485,055,772株の応募があったと報告を受けた。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 485055772,
+         "unit": "株",
+         "label": "応募された株数"
+        }
+       ],
+       "source_ref": "SRC-007",
+       "excerpt": "当社株式485,055,772株の応募があり",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMK6）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMK6）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-02",
+       "text": "応募は買付予定数の下限の485,055,672株以上となり、公開買付けは成立した。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 485055672,
+         "unit": "株",
+         "label": "買付予定数の下限"
+        }
+       ],
+       "source_ref": "SRC-007",
+       "excerpt": "買付予定数の下限（485,055,672株）以上となり、本公開買付けが成立したことから",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMK6）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMK6）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-03",
+       "text": "合同会社広大が取得するのは485,055,700株である。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 485055700,
+         "unit": "株",
+         "label": "取得する株数"
+        }
+       ],
+       "source_ref": "SRC-007",
+       "excerpt": "当社株式485,055,700株を取得することとなった",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMK6）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMK6）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-04",
+       "text": "異動の後、合同会社広大の議決権は4,850,557個、総株主の議決権に対する割合で65.39%となり、新たに親会社になる。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 4850557,
+         "unit": "個",
+         "label": "異動後の合同会社広大の議決権の数"
+        },
+        {
+         "value": 65.39,
+         "unit": "%",
+         "label": "異動後の合同会社広大の議決権の割合"
+        }
+       ],
+       "source_ref": "SRC-007",
+       "excerpt": "異動後 4,850,557個 65.39％",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMK6）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMK6）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-05",
+       "text": "これまでの親会社だった合同会社Ｓバンクも応募したが、応募が買付予定数を超えたため比例して売る形になり、売った後に持つ株は72株となって、親会社ではなくなる。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 72,
+         "unit": "株",
+         "label": "異動後に合同会社Ｓバンクが持つ株数"
+        }
+       ],
+       "source_ref": "SRC-007",
+       "excerpt": "Ｓバンクの所有する当社株式は72株となり、当社の親会社に該当しないことになります。",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMK6）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMK6）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-06",
+       "text": "決済が始まる2026年12月15日付で、合同会社広大の議決権の割合は50%を超え、同社は大黒屋ホールディングスの親会社になる見通しである。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 15,
+         "unit": "日",
+         "label": "日付（親会社が替わる予定日）"
+        },
+        {
+         "value": 50,
+         "unit": "%",
+         "label": "親会社になる議決権の割合の目安"
+        }
+       ],
+       "source_ref": "SRC-007",
+       "excerpt": "2026年12月15日（本公開買付けの決済の開始日）付で、当社の総株主の議決権の数に対する公開買付者の所有する議決権の数の割合は50％を超えることになるため",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMK6）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMK6）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-002-07",
+       "text": "会社の議決権の半分を超えて持つ会社は、その会社の「親会社」と呼ばれ、株主総会で多くのことを決められる立場になる。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-12-09-002-1",
+       "text": "中古品の買い取り・販売を手がける会社で親会社が替わると、経営の方針や資金の出し手が変わり、事業の組み替えが進む可能性がある。",
+       "falsifier": "親会社の交代から半年の間に、事業の売却や大きな資金調達などの届け出が何も出なければ、この見方は当てはまらない。",
+       "check_metric": "EDINETに出る同社の臨時報告書・有価証券届出書の有無",
+       "check_by": "2027-06-30"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    },
+    {
+     "article_id": "ART-2026-12-09-003",
+     "event_id": "EVT-2026-12-09-003",
+     "headline": "北陸電気工業への1株4,180円の公開買付け：コーセルも応募に合意したと訂正の届け出（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-003-01",
+       "text": "北陸電気工業は12月9日、同社の株を対象にした公開買付けへの意見を書いた報告書を訂正した。公開買付けをしているのは株式会社BCJ-116で、買付けの値段は1株4,180円である。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 4180,
+         "unit": "円",
+         "label": "公開買付けの1株あたりの価格"
+        }
+       ],
+       "source_ref": "SRC-003",
+       "excerpt": "普通株式１株につき 金4,180円",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMTP）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMTP）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-003-02",
+       "text": "訂正後の書類によると、公開買付者は12月8日付で、北陸電気工業の株112,600株（所有割合1.43%）を持つコーセル株式会社と、その株を応募する契約を結んだ。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 112600,
+         "unit": "株",
+         "label": "コーセルが応募に合意した株数"
+        },
+        {
+         "value": 1.43,
+         "unit": "%",
+         "label": "コーセルが応募に合意した株の所有割合"
+        }
+       ],
+       "source_ref": "SRC-003",
+       "excerpt": "本応募合意株式（コーセル）の全て（112,600株、所有割合：1.43％）について、本公開買付けに応募する旨の合意をしているとのことです。",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMTP）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMTP）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-003-03",
+       "text": "公開買付けの期間は11月11日から12月23日までの30営業日である。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 30,
+         "unit": "営業日",
+         "label": "公開買付けの期間の営業日数"
+        }
+       ],
+       "source_ref": "SRC-003",
+       "excerpt": "2026年11月11日（水曜日）から2026年12月23日（水曜日）まで（30営業日）",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMTP）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMTP）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-003-04",
+       "text": "応募が買付予定数の下限の5,232,600株（所有割合66.67%）に届かなければ、公開買付けは成立しない。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 5232600,
+         "unit": "株",
+         "label": "買付予定数の下限"
+        },
+        {
+         "value": 66.67,
+         "unit": "%",
+         "label": "買付予定数の下限の所有割合"
+        }
+       ],
+       "source_ref": "SRC-003",
+       "excerpt": "買付予定数の下限を5,232,600株（所有割合：66.67％）と設定しており",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMTP）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMTP）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-003-06",
+       "text": "意見表明報告書は、公開買付けの対象になった会社が、その公開買付けに賛成か反対かなどの意見を書いて出す書類である。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    },
+    {
+     "article_id": "ART-2026-12-09-004",
+     "event_id": "EVT-2026-12-09-004",
+     "headline": "会社の代表者が替わる届け出が相次ぐ──三菱ケミカルグループは外部から代表執行役、ベクトル・アルプス技研・アスカも（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-004-01",
+       "text": "三菱ケミカルグループは、12月8日の取締役会で、新たに代表執行役を1人選んだと届け出た。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 1,
+         "unit": "人",
+         "label": "件数（新たに選んだ代表執行役）"
+        }
+       ],
+       "source_ref": "SRC-002",
+       "excerpt": "新たに代表執行役１名を選定いたしました",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMVC）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMVC）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-004-02",
+       "text": "書類によると、新たに代表執行役になる人は2027年1月1日に入社する予定で、代表執行役に就くのは2027年4月1日である。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 4,
+         "unit": "月",
+         "label": "日付（代表執行役に就く予定の月）"
+        }
+       ],
+       "source_ref": "SRC-002",
+       "excerpt": "(2027年１月１日入社予定) 2027年４月１日",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMVC）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMVC）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-004-03",
+       "text": "ベクトルは、12月9日の取締役会で、代表取締役を異動することを決議した。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 9,
+         "unit": "日",
+         "label": "日付（取締役会の決議）"
+        }
+       ],
+       "source_ref": "SRC-006",
+       "excerpt": "2026年12月9日開催の取締役会において、代表取締役を異動することについて決議いたしました",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMV7）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMV7）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-004-04",
+       "text": "ベクトルでは、代表取締役会長が同日付で社長を兼ねる「代表取締役会長兼社長」になった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 9,
+         "unit": "日",
+         "label": "日付（異動日）"
+        }
+       ],
+       "source_ref": "SRC-006",
+       "excerpt": "代表取締役会長兼社長 代表取締役会長 2026年12月９日",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMV7）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMV7）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-004-05",
+       "text": "アルプス技研は、代表取締役会長が2027年1月1日付で取締役相談役になる予定だと届け出た。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 1,
+         "unit": "日",
+         "label": "日付（異動予定日）"
+        }
+       ],
+       "source_ref": "SRC-005",
+       "excerpt": "取締役相談役 代表取締役会長 2027年１月１日 （予定）",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMW2）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMW2）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-004-06",
+       "text": "アスカは、11月27日の取締役会で代表取締役の異動を決議した。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 27,
+         "unit": "日",
+         "label": "日付（取締役会の決議）"
+        }
+       ],
+       "source_ref": "SRC-008",
+       "excerpt": "2026年11月27日開催の取締役会において、代表取締役の異動について決議いたしました",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMQH）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMQH）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-004-07",
+       "text": "アスカでは、12月1日付で専務取締役が代表取締役社長になった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 1,
+         "unit": "日",
+         "label": "日付（異動日）"
+        }
+       ],
+       "source_ref": "SRC-008",
+       "excerpt": "代表取締役社長 専務取締役 2026年12月１日",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMQH）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMQH）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-004-08",
+       "text": "上場会社は、会社を代表する役員（代表取締役や代表執行役）が替わると、臨時報告書という書類で国に届け出ることになっている。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-12-09-004-1",
+       "text": "大手の化学会社が外部から財務の責任者を代表者に迎える動きは、化学業で事業の選別や資金の使い方を見直す流れと結びついている可能性がある。",
+       "falsifier": "2027年の間に、化学業の大手で事業の売却や再編の届け出がほとんど出なければ、この見方は当てはまらない。",
+       "check_metric": "EDINETに出る化学業の会社の臨時報告書（子会社の異動など）の件数",
+       "check_by": "2027-12-31"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    }
+   ]
+  },
+  {
+   "section_id": "ripple",
+   "title": "波及を追う",
+   "articles": [
+    {
+     "article_id": "ART-2026-12-09-005",
+     "event_id": "EVT-2026-12-09-005",
+     "headline": "王子ホールディングス、米国で森林を持つ子会社3社をつくる：資本金はそれぞれ103,115千米ドル（法定書類から）",
+     "lines": [
+      {
+       "line_id": "L-005-01",
+       "text": "王子ホールディングスは、11月6日の取締役会で、米国で森林資産を取得し管理するための子会社をつくることを決めたと、12月9日に届け出た。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 6,
+         "unit": "日",
+         "label": "日付（取締役会の決議）"
+        }
+       ],
+       "source_ref": "SRC-001",
+       "excerpt": "2026年11月６日の取締役会において、米国における森林資産の取得及び管理を目的として子会社の設立を決議しました",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMPU）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMPU）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-02",
+       "text": "新しい子会社3社の資本金は、それぞれ103,115千米ドルである。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 103115,
+         "unit": "千米ドル",
+         "label": "子会社1社あたりの資本金"
+        }
+       ],
+       "source_ref": "SRC-001",
+       "excerpt": "d. 資本金 103,115千米ドル",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMPU）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMPU）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-03",
+       "text": "3社とも、王子ホールディングスが議決権の100%を持つ（すべて間接的な持ち分）。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 100,
+         "unit": "%",
+         "label": "異動後の出資割合"
+        }
+       ],
+       "source_ref": "SRC-001",
+       "excerpt": "異動後 100％（うち間接所有100％）",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMPU）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMPU）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-04",
+       "text": "出資額も、103,115千米ドルのすべてが間接的な持ち分である。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 103115,
+         "unit": "千米ドル",
+         "label": "異動後の出資額"
+        }
+       ],
+       "source_ref": "SRC-001",
+       "excerpt": "異動後 103,115千米ドル（うち間接所有103,115千米ドル）",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMPU）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMPU）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-05",
+       "text": "3社の資本金はそれぞれ王子ホールディングスの資本金の100分の10以上にあたるため、法律上の「特定子会社」になる。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 3,
+         "unit": "社",
+         "label": "件数（特定子会社になる会社）"
+        },
+        {
+         "value": 100,
+         "unit": "",
+         "label": "割合の分母"
+        },
+        {
+         "value": 10,
+         "unit": "",
+         "label": "割合の分子"
+        }
+       ],
+       "source_ref": "SRC-001",
+       "excerpt": "当該３社の資本金の額がそれぞれ当社の資本金の額の100分の10以上に相当し、当該３社は当社の特定子会社に該当することとなるため。",
+       "attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMPU）、PDL1.0（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）",
+       "processing_note": "EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMPU）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-06",
+       "text": "紙やパルプの原料は木材である。製紙会社が森林を持つと、原料を自前で確保できるほか、木を育てて売る林業そのものも事業になる。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-005-07",
+       "text": "特定子会社とは、親会社に比べて規模が大きい子会社のことで、できたり無くなったりすると、親会社は臨時報告書で届け出る。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-12-09-005-1",
+       "text": "製紙業で海外の森林を自ら持つ動きが広がると、木材を輸入・販売する商社や林業の取引の流れにも影響が及ぶ可能性がある。",
+       "falsifier": "2027年の間に、製紙業の他の会社から海外の森林の取得を伝える届け出が出なければ、広がりの見方は当てはまらない。",
+       "check_metric": "EDINETに出るパルプ・紙業の会社の臨時報告書（特定子会社の異動）の件数",
+       "check_by": "2027-12-31"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    }
+   ]
+  },
+  {
+   "section_id": "deep",
+   "title": "深掘り",
+   "articles": [
+    {
+     "article_id": "ART-2026-12-09-006",
+     "event_id": "EVT-2026-12-09-006",
+     "headline": "深掘り：お金の量の伸びが鈍る11月──M2は前年比1.5％増、預金は伸びず、投資信託と国債は2けた増（日本銀行）",
+     "lines": [
+      {
+       "line_id": "L-006-01",
+       "text": "日本銀行が12月9日に公表したマネーストック速報によると、11月のM2（現金と国内銀行などの預金の合計）の平均残高は、前の年の同じ月より1.5%多かった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 1.5,
+         "unit": "%",
+         "label": "M2の平均残高の前年同月比"
+        }
+       ],
+       "source_ref": "SRC-009",
+       "excerpt": "11 1.5 0.2 0.7 -0.3 -0.7 -1.4 -0.6 4.4 -17.3 3.9 1.4",
+       "attribution": "出典：日本銀行「マネーストック速報（２０２６年１１月）」（https://www.boj.or.jp/statistics/money/ms/ms2611.pdf）",
+       "processing_note": "日本銀行「マネーストック速報（２０２６年１１月）」（https://www.boj.or.jp/statistics/money/ms/ms2611.pdf）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-006-02",
+       "text": "伸び率は10月の1.7%から縮んだ。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 1.7,
+         "unit": "%",
+         "label": "10月のM2の前年同月比"
+        }
+       ],
+       "source_ref": "SRC-009",
+       "excerpt": "10 1.7 r -0.6 0.9",
+       "attribution": "出典：日本銀行「マネーストック速報（２０２６年１１月）」（https://www.boj.or.jp/statistics/money/ms/ms2611.pdf）",
+       "processing_note": "日本銀行「マネーストック速報（２０２６年１１月）」（https://www.boj.or.jp/statistics/money/ms/ms2611.pdf）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-006-03",
+       "text": "11月のM2の平均残高は1,295.3兆円だった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 1295.3,
+         "unit": "兆円",
+         "label": "11月のM2の平均残高"
+        }
+       ],
+       "source_ref": "SRC-009",
+       "excerpt": "11 1,295.3 1,296.1 1,635.7 1,635.9 1,077.9 109.3 968.6 537.0 20.8 2,345.5 2,345.7",
+       "attribution": "出典：日本銀行「マネーストック速報（２０２６年１１月）」（https://www.boj.or.jp/statistics/money/ms/ms2611.pdf）",
+       "processing_note": "日本銀行「マネーストック速報（２０２６年１１月）」（https://www.boj.or.jp/statistics/money/ms/ms2611.pdf）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-006-04",
+       "text": "すぐ使えるお金であるM1は前の年より0.7%少なく、その内訳の現金通貨は1.4%、普通預金などの預金通貨は0.6%少なかった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": -0.7,
+         "unit": "%",
+         "label": "M1の前年同月比"
+        },
+        {
+         "value": -1.4,
+         "unit": "%",
+         "label": "現金通貨の前年同月比"
+        },
+        {
+         "value": -0.6,
+         "unit": "%",
+         "label": "預金通貨の前年同月比"
+        }
+       ],
+       "source_ref": "SRC-009",
+       "excerpt": "11 1.5 0.2 0.7 -0.3 -0.7 -1.4 -0.6 4.4 -17.3 3.9 1.4",
+       "attribution": "出典：日本銀行「マネーストック速報（２０２６年１１月）」（https://www.boj.or.jp/statistics/money/ms/ms2611.pdf）",
+       "processing_note": "日本銀行「マネーストック速報（２０２６年１１月）」（https://www.boj.or.jp/statistics/money/ms/ms2611.pdf）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-006-05",
+       "text": "一方で、定期預金などの準通貨は4.4%多かった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 4.4,
+         "unit": "%",
+         "label": "準通貨の前年同月比"
+        }
+       ],
+       "source_ref": "SRC-009",
+       "excerpt": "11 1.5 0.2 0.7 -0.3 -0.7 -1.4 -0.6 4.4 -17.3 3.9 1.4",
+       "attribution": "出典：日本銀行「マネーストック速報（２０２６年１１月）」（https://www.boj.or.jp/statistics/money/ms/ms2611.pdf）",
+       "processing_note": "日本銀行「マネーストック速報（２０２６年１１月）」（https://www.boj.or.jp/statistics/money/ms/ms2611.pdf）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-006-06",
+       "text": "預金の外にある投資信託や国債も含めた広義流動性は3.9%多かった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 3.9,
+         "unit": "%",
+         "label": "広義流動性の前年同月比"
+        }
+       ],
+       "source_ref": "SRC-009",
+       "excerpt": "11 1.5 0.2 0.7 -0.3 -0.7 -1.4 -0.6 4.4 -17.3 3.9 1.4",
+       "attribution": "出典：日本銀行「マネーストック速報（２０２６年１１月）」（https://www.boj.or.jp/statistics/money/ms/ms2611.pdf）",
+       "processing_note": "日本銀行「マネーストック速報（２０２６年１１月）」（https://www.boj.or.jp/statistics/money/ms/ms2611.pdf）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-006-07",
+       "text": "広義流動性の内訳では、投資信託が14.3%、国債が22.7%多かった。",
+       "claimed_mark": "source_number_match",
+       "numbers": [
+        {
+         "value": 14.3,
+         "unit": "%",
+         "label": "投資信託の前年同月比"
+        },
+        {
+         "value": 22.7,
+         "unit": "%",
+         "label": "国債の前年同月比"
+        }
+       ],
+       "source_ref": "SRC-009",
+       "excerpt": "11 3.9 0.7 11.2 14.3 0.1 298.6 1,232.9 22.7 3.7",
+       "attribution": "出典：日本銀行「マネーストック速報（２０２６年１１月）」（https://www.boj.or.jp/statistics/money/ms/ms2611.pdf）",
+       "processing_note": "日本銀行「マネーストック速報（２０２６年１１月）」（https://www.boj.or.jp/statistics/money/ms/ms2611.pdf）をもとに本サイト作成",
+       "mark": "source_number_match",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-006-08",
+       "text": "マネーストックは、会社や個人が持っているお金の量を表す統計である。M1・M2・M3などは、どこまでをお金に数えるかの違いで分かれている。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      },
+      {
+       "line_id": "L-006-09",
+       "text": "普通預金から定期預金や投資信託、国債にお金が移ると、M1は伸びにくくなり、より広い範囲を数える指標のほうが伸びやすくなる。",
+       "claimed_mark": "explainer",
+       "numbers": [],
+       "source_ref": null,
+       "excerpt": null,
+       "attribution": null,
+       "processing_note": null,
+       "mark": "explainer",
+       "mark_reason": null
+      }
+     ],
+     "inferences": [
+      {
+       "inference_id": "INF-2026-12-09-006-1",
+       "text": "金利が上がる中で、家計や会社のお金が普通預金から定期預金・投資信託・国債に移っている可能性があり、銀行業では預金を集めるための金利の負担が増えやすい。",
+       "falsifier": "12月分の速報で、準通貨の伸びが縮み、預金通貨の伸びがプラスに戻れば、この見方は当てはまらない。",
+       "check_metric": "日本銀行 マネーストック速報 2026年12月分の準通貨・預金通貨の前年同月比",
+       "check_by": "2027-01-20"
+      }
+     ],
+     "followup": {
+      "is_followup": false,
+      "first_seen": null,
+      "first_seen_edition_id": null,
+      "has_new_source": null
+     }
+    }
+   ]
+  }
+ ],
+ "baseline_late": false,
+ "verification": {
+  "script_version": "2.0.0",
+  "run_at": "2026-12-09T17:13:42.489358+09:00",
+  "first_run": {
+   "run_at": "2026-12-09T17:13:42.489358+09:00",
+   "baseline_late": false,
+   "market_open_reported": null,
+   "source_policy_overwritten": 11,
+   "generated_at_reported": null,
+   "generated_at_parsed": false,
+   "generated_at_drift_minutes": null,
+   "hypotheses_generated_at_reported": null,
+   "hypotheses_generated_at_parsed": false,
+   "hypotheses_generated_at_drift_minutes": null
+  },
+  "lines_total": 43,
+  "passed": 34,
+  "unverified": 0,
+  "reported_unverified": 0,
+  "explainer": 9,
+  "recommendation_stop_hits": 0,
+  "recommendation_stop_removed": 0,
+  "recommendation_warn_hits": 0,
+  "recommendation_warnings": [],
+  "stale_source_hits": 0,
+  "stale_source_hits_by_kind": {
+   "timed": 0,
+   "date_only": 0
+  },
+  "unknown_published_at_hits": 0,
+  "stale_check_skipped": 0,
+  "inference_dropped": 0,
+  "inference_company_name_removed": {
+   "count": 1,
+   "removed": [
+    {
+     "article_id": "ART-2026-12-09-003",
+     "hits": [
+      {
+       "field": "check_metric",
+       "company_name": "北陸電気工業株式会社",
+       "matched_word": "北陸電気工業",
+       "alias": null
+      }
+     ]
+    }
+   ]
+  },
+  "inference_company_name_check_skipped": false,
+  "hypothesis_violations": 0,
+  "unverified_reasons": {},
+  "ticker_crosscheck": "applied",
+  "edinet_doclist_partial": [],
+  "edinet_published_at_overwritten": 10,
+  "edinet_other_url_hits": 0,
+  "edinet_doc_files": {
+   "SRC-001": {
+    "files": [
+     "XBRL/PublicDoc/0101010_honbun_jpcrp050300-esr-001_E00642-000_2026-12-08_01_2026-12-08_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp050300-esr-001_E00642-000_2026-12-08_01_2026-12-08_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-002": {
+    "files": [
+     "XBRL/PublicDoc/0101010_honbun_jpcrp050300-esr-001_E00808-000_2026-12-09_01_2026-12-09_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp050300-esr-001_E00808-000_2026-12-09_01_2026-12-09_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-003": {
+    "files": [
+     "XBRL/PublicDoc/0100010_honbun_jptoo040000-pst-001_E01817-000_2026-11-11_03_2026-12-09_ixbrl.htm",
+     "PublicDoc/0000000_header.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-004": {
+    "files": [
+     "XBRL/PublicDoc/0101010_honbun_jpcrp050300-esr-001_E03943-000_2026-12-09_01_2026-12-09_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp050300-esr-001_E03943-000_2026-12-09_01_2026-12-09_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-005": {
+    "files": [
+     "XBRL/PublicDoc/0100010_honbun_jpcrp050300-esr-001_E04954-000_2026-12-09_01_2026-12-09_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp050300-esr-001_E04954-000_2026-12-09_01_2026-12-09_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-006": {
+    "files": [
+     "XBRL/PublicDoc/0100010_honbun_jpcrp050300-esr-001_E26428-000_2026-12-09_01_2026-12-09_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp050300-esr-001_E26428-000_2026-12-09_01_2026-12-09_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-007": {
+    "files": [
+     "XBRL/PublicDoc/0100010_honbun_jpcrp050300-esr-001_E01891-000_2026-12-09_01_2026-12-09_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp050300-esr-001_E01891-000_2026-12-09_01_2026-12-09_ixbrl.htm"
+    ],
+    "fallback": false
+   },
+   "SRC-008": {
+    "files": [
+     "XBRL/PublicDoc/0100010_honbun_jpcrp050300-esr-001_E02233-000_2026-12-09_01_2026-12-09_ixbrl.htm",
+     "XBRL/PublicDoc/0000000_header_jpcrp050300-esr-001_E02233-000_2026-12-09_01_2026-12-09_ixbrl.htm"
+    ],
+    "fallback": false
+   }
+  },
+  "edinet_view_url_count": 10,
+  "attribution_overwritten": 45,
+  "attribution_generation_skipped": 0,
+  "baseline_late": false,
+  "slot_expected": "evening",
+  "slot_mismatch": false,
+  "source_usage_invalid_hits": 0,
+  "source_policy_applied": true,
+  "source_policy_overwritten": 11,
+  "source_policy_unlisted_domains": [],
+  "market_open_source": "calendar",
+  "market_open_overwritten": true,
+  "market_open_reported": null,
+  "codelist_unavailable": false,
+  "baseline_date_check_skipped": 0,
+  "evidence_filer_name_overridden": 4,
+  "evidence_doc_type_overridden": 4,
+  "impact_kind_overridden": 0,
+  "impact_kind_source_counts": {
+   "edinet_doctype_unmapped": 4
+  },
+  "impact_kind_undetermined_by_doc_type": {
+   "180": 3,
+   "300": 1
+  },
+  "edinet_url_unparsed": 0,
+  "edinet_doclist_unavailable": false,
+  "horizon_overridden": 4,
+  "deadline_uncomputable": 0,
+  "horizon_recount_mismatch": 0,
+  "horizon_recount_skipped": 0,
+  "tob_side_subject_code_missing": 0,
+  "check11_removed": [],
+  "name_match_stage": {
+   "raw": 4,
+   "nfkc": 0,
+   "match_name": 0
+  },
+  "check11_longer_name_check_skipped": 0,
+  "check37_removed": [],
+  "check37_line_ids_trimmed": [],
+  "primary_line_ids_trimmed": [],
+  "corrections_removed": 0,
+  "deprecated_keys_removed": {
+   "direction": 0,
+   "evidence_excerpt": 0,
+   "falsifier": 0
+  },
+  "field_type_invalid_removed": [],
+  "industry_pick_field_type_invalid_removed": [],
+  "published_date_not_found": {
+   "count": 0,
+   "source_ids": [],
+   "reasons": {},
+   "dropped_line_ids": []
+  },
+  "published_timed_date_not_found": {
+   "count": 0,
+   "source_ids": [],
+   "reasons": {},
+   "dropped_line_ids": []
+  },
+  "published_at_unverified_hits": 0,
+  "published_at_unverified_sources": [],
+  "sources_published_at_null": {
+   "count": 0,
+   "source_ids": []
+  },
+  "number_coverage": {
+   "text_number_tokens": 102,
+   "numbers_declared": 45,
+   "gap": 57,
+   "by_mark": {
+    "source_number_match": {
+     "text_number_tokens": 97,
+     "numbers_declared": 45
+    },
+    "explainer": {
+     "text_number_tokens": 5,
+     "numbers_declared": 0
+    }
+   }
+  },
+  "rerun_detected": false,
+  "date_only_number_lines": {
+   "count": 10,
+   "line_ids": [
+    "L-001-01",
+    "L-001-06",
+    "L-004-01",
+    "L-004-02",
+    "L-004-03",
+    "L-004-04",
+    "L-004-05",
+    "L-004-06",
+    "L-004-07",
+    "L-005-01"
+   ]
+  },
+  "self_declared_unverified": {
+   "count": 0,
+   "line_ids": []
+  },
+  "banned_word_hits": [
+   {
+    "word": "代表",
+    "location": "headline",
+    "id": "ART-2026-12-09-004"
+   },
+   {
+    "word": "代表",
+    "location": "line_text",
+    "id": "L-004-01"
+   },
+   {
+    "word": "代表",
+    "location": "line_text",
+    "id": "L-004-02"
+   },
+   {
+    "word": "代表",
+    "location": "line_text",
+    "id": "L-004-03"
+   },
+   {
+    "word": "代表",
+    "location": "line_text",
+    "id": "L-004-04"
+   },
+   {
+    "word": "代表",
+    "location": "line_text",
+    "id": "L-004-05"
+   },
+   {
+    "word": "代表",
+    "location": "line_text",
+    "id": "L-004-06"
+   },
+   {
+    "word": "代表",
+    "location": "line_text",
+    "id": "L-004-07"
+   },
+   {
+    "word": "代表",
+    "location": "line_text",
+    "id": "L-004-08"
+   },
+   {
+    "word": "代表",
+    "location": "inference_text",
+    "id": "ART-2026-12-09-004"
+   },
+   {
+    "word": "主要",
+    "location": "hypothesis_impact_reason",
+    "id": "2026-12-09-evening-2"
+   }
+  ],
+  "speculative_word_counts": {
+   "relation_text": {
+    "恩恵": 0,
+    "見込まれる": 0,
+    "意識される": 0,
+    "なりやすい": 0
+   },
+   "impact_reason": {
+    "恩恵": 0,
+    "見込まれる": 0,
+    "意識される": 0,
+    "なりやすい": 0
+   }
+  },
+  "change_verified_lines_by_section": {
+   "big": 5,
+   "change": 17,
+   "ripple": 5,
+   "deep": 7
+  },
+  "recent_headlines_failed": false,
+  "published_date_only_sources": {
+   "count": 2,
+   "source_ids": [
+    "SRC-EDINET-LIST",
+    "SRC-EDINET-LIST-PREV"
+   ]
+  },
+  "empty_title_or_url_refs": {
+   "count": 0,
+   "line_ids": []
+  },
+  "reported_without_source": {
+   "count": 0,
+   "line_ids": []
+  },
+  "excerpt_spans_lines": {
+   "count": 0,
+   "line_ids": []
+  },
+  "excerpt_line_check_skipped": {
+   "count": 0,
+   "source_ids": []
+  },
+  "excerpt_check_log": {
+   "status": "ok",
+   "problems": {
+    "unreadable_lines": 0,
+    "other_edition_lines": 0
+   },
+   "run_count": 2,
+   "first_run_at": "2026-12-09T17:13:29.879051+09:00",
+   "last_run_at": "2026-12-09T17:13:38.152436+09:00",
+   "edited_after_last_check": false,
+   "removed_line_ids": [],
+   "added_line_ids": [],
+   "changed_marks": [],
+   "numbers_removed": [],
+   "last_counts": {
+    "ok": 34,
+    "spans_lines": 0,
+    "excerpt_not_found": 0,
+    "number_missing": 0,
+    "skipped": 0,
+    "body_check_failed": 0,
+    "reported_source_not_snippet": 0
+   },
+   "last_exit_code": 0
+  },
+  "upper_trading_between": [
+   {
+    "hypothesis_id": "2026-12-09-evening-1",
+    "company_name": "株式会社レオパレス２１",
+    "submitted_at": "2026-12-09T15:52:00+09:00",
+    "baseline_point": "2026-12-10T09:00:00+09:00",
+    "trading_minutes": 0,
+    "reason": null
+   },
+   {
+    "hypothesis_id": "2026-12-09-evening-2",
+    "company_name": "大黒屋ホールディングス株式会社",
+    "submitted_at": "2026-12-09T13:45:00+09:00",
+    "baseline_point": "2026-12-10T09:00:00+09:00",
+    "trading_minutes": 105,
+    "reason": null
+   },
+   {
+    "hypothesis_id": "2026-12-09-evening-3",
+    "company_name": "北陸電気工業株式会社",
+    "submitted_at": "2026-12-09T14:00:00+09:00",
+    "baseline_point": "2026-12-10T09:00:00+09:00",
+    "trading_minutes": 90,
+    "reason": null
+   },
+   {
+    "hypothesis_id": "2026-12-09-evening-4",
+    "company_name": "王子ホールディングス株式会社",
+    "submitted_at": "2026-12-09T14:00:00+09:00",
+    "baseline_point": "2026-12-10T09:00:00+09:00",
+    "trading_minutes": 90,
+    "reason": null
+   }
+  ],
+  "unregistered_numbers": {
+   "lines_with_unregistered": 10,
+   "total_unregistered": 16,
+   "excluded_date_time_tokens": 50,
+   "lines": [
+    {
+     "line_id": "L-001-01",
+     "values": [
+      "21"
+     ]
+    },
+    {
+     "line_id": "L-001-04",
+     "values": [
+      "891",
+      "891",
+      "21"
+     ]
+    },
+    {
+     "line_id": "L-001-05",
+     "values": [
+      "1"
+     ]
+    },
+    {
+     "line_id": "L-001-06",
+     "values": [
+      "21"
+     ]
+    },
+    {
+     "line_id": "L-003-01",
+     "values": [
+      "116",
+      "1"
+     ]
+    },
+    {
+     "line_id": "L-005-02",
+     "values": [
+      "3"
+     ]
+    },
+    {
+     "line_id": "L-005-03",
+     "values": [
+      "3"
+     ]
+    },
+    {
+     "line_id": "L-006-01",
+     "values": [
+      "2"
+     ]
+    },
+    {
+     "line_id": "L-006-03",
+     "values": [
+      "2"
+     ]
+    },
+    {
+     "line_id": "L-006-04",
+     "values": [
+      "1",
+      "0.7",
+      "1.4",
+      "0.6"
+     ]
+    }
+   ]
+  },
+  "short_excerpts": {
+   "threshold": 3,
+   "count": 7,
+   "zero_letter_count": 6,
+   "lines": [
+    {
+     "line_id": "L-006-01",
+     "letters": 0
+    },
+    {
+     "line_id": "L-006-02",
+     "letters": 1
+    },
+    {
+     "line_id": "L-006-03",
+     "letters": 0
+    },
+    {
+     "line_id": "L-006-04",
+     "letters": 0
+    },
+    {
+     "line_id": "L-006-05",
+     "letters": 0
+    },
+    {
+     "line_id": "L-006-06",
+     "letters": 0
+    },
+    {
+     "line_id": "L-006-07",
+     "letters": 0
+    }
+   ]
+  },
+  "reported_name_in_snippet": [],
+  "relation_text_role_mismatch": [
+   {
+    "hypothesis_id": "2026-12-09-evening-3",
+    "company_name": "北陸電気工業株式会社",
+    "word": "公開買付けの対象",
+    "evidence_role": "filer_self",
+    "tob_side": null
+   }
+  ],
+  "industry_picks_not_shown": [],
+  "industries_shown_status": "ok",
+  "source_body_check": {
+   "machine_saved": {
+    "count": 1,
+    "source_ids": [
+     "SRC-009"
+    ]
+   },
+   "not_machine_saved": {
+    "count": 0,
+    "source_ids": []
+   },
+   "reconvert_mismatch": {
+    "count": 0,
+    "source_ids": [],
+    "details": []
+   },
+   "reconvert_skipped": {
+    "count": 0,
+    "source_ids": []
+   }
+  },
+  "source_body_downgraded": {
+   "count": 0,
+   "line_ids": [],
+   "by_reason": {}
+  },
+  "reported_source_not_snippet": {
+   "count": 0,
+   "line_ids": []
+  },
+  "reported_relation_text_mismatch": {
+   "count": 0,
+   "hypothesis_ids": []
+  },
+  "recent_editions_index_unavailable": false,
+  "recent_editions_unreadable": [],
+  "cross_edition_duplicates": {
+   "count": 0,
+   "duplicates": []
+  },
+  "followup_counts": {
+   "followup": 0,
+   "not_followup": 6
+  },
+  "followup_without_new_source": {
+   "count": 0,
+   "article_ids": []
+  },
+  "url_normalized_matches": {
+   "count": 0,
+   "matches": []
+  },
+  "followup_headline_mismatch": {
+   "count": 0,
+   "articles": []
+  },
+  "industry_picks_discarded": 0,
+  "industry_picks_total": 2,
+  "industry_examples_total": 1,
+  "industry_example_violations": {
+   "total": 0,
+   "reasons": {}
+  },
+  "ai_written_examples_discarded": 0,
+  "slot_violations": {
+   "total": 0,
+   "reasons": {}
+  },
+  "short_name_match_count": {
+   "count": 0,
+   "names": []
+  },
+  "allowed_industries_count": 30,
+  "legacy_substring_rule_dropped": {
+   "count": 0,
+   "names": []
+  },
+  "generic_name_dropped": {
+   "count": 0,
+   "names": []
+  }
+ }
+}
